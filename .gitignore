@@ -1,0 +1,25 @@
+# Virtual environment
+.venv/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Jupyter temporary files
+.ipynb_checkpoints/
+
+# Credentials and secrets
+.env
+.env.*
+!.env.example
+
+# Original and cleaned datasets
+data/raw/*.csv
+data/processed/*.csv
+data/processed/*.csv
+# Temporary files
+*.log
+.DS_Store
+
+# VS Code settings
+.vscode/
