@@ -1,0 +1,3001 @@
+delivery_days,is_delayed,weight_category,distance_category,experience_level,delivery_month,delivery_day_of_week,delivery_hour,delay_severity,delivery_year_month
+1.42,1,Medium,Long,Expert,8,Saturday,15,Moderate,2024-08
+1.27,0,Heavy,Medium,Junior,2,Saturday,7,On Time,2025-02
+0.45,1,Medium,Low,Mid,9,Sunday,0,Minor,2024-09
+1.51,1,Very Heavy,Long,Senior,6,Saturday,18,Minor,2024-06
+0.98,1,Heavy,Medium,Mid,7,Thursday,0,Severe,2025-07
+1.51,0,Very Heavy,Long,Senior,8,Saturday,3,On Time,2025-08
+0.73,0,Medium,Medium,Senior,6,Wednesday,19,On Time,2025-06
+0.74,0,Very Heavy,Medium,Expert,11,Sunday,0,On Time,2025-11
+2.44,1,Heavy,Very Long,Expert,8,Monday,5,Severe,2025-08
+2.39,1,Heavy,Very Long,Expert,8,Monday,1,Minor,2025-08
+2.48,0,Medium,Very Long,Mid,9,Tuesday,19,On Time,2024-09
+0.66,0,Heavy,Medium,Mid,11,Tuesday,17,On Time,2024-11
+1.98,1,Very Heavy,Very Long,Senior,4,Sunday,1,Minor,2024-04
+0.54,1,Light,Low,Junior,5,Wednesday,23,Minor,2024-05
+1.61,1,Heavy,Very Long,Junior,10,Saturday,19,Severe,2024-10
+0.74,1,Medium,Medium,Mid,1,Wednesday,14,Severe,2024-01
+0.28,0,Medium,Low,Mid,5,Friday,14,On Time,2024-05
+1.02,1,Heavy,Medium,Mid,10,Sunday,9,Minor,2024-10
+2.36,1,Heavy,Very Long,Expert,12,Sunday,4,Minor,2025-12
+2.03,0,Light,Very Long,Mid,9,Monday,1,On Time,2024-09
+1.89,0,Heavy,Very Long,Mid,1,Saturday,7,On Time,2024-01
+0.3,1,Heavy,Low,Mid,6,Saturday,6,Severe,2024-06
+2.07,1,Heavy,Very Long,Expert,1,Friday,4,Severe,2024-01
+1.55,1,Heavy,Long,Junior,1,Wednesday,7,Minor,2025-01
+1.2,1,Heavy,Long,Expert,2,Tuesday,13,Minor,2024-02
+0.33,0,Very Heavy,Low,Mid,11,Saturday,14,On Time,2025-11
+0.79,1,Medium,Medium,Expert,2,Friday,13,Minor,2025-02
+1.92,1,Medium,Long,Senior,7,Tuesday,10,Moderate,2024-07
+0.65,1,Light,Medium,Mid,11,Monday,14,Minor,2025-11
+1.81,0,Heavy,Long,Senior,12,Saturday,22,On Time,2025-12
+1.41,0,Light,Long,Senior,7,Wednesday,23,On Time,2024-07
+0.58,1,Heavy,Low,Mid,1,Friday,10,Moderate,2024-01
+2.53,1,Very Heavy,Very Long,Senior,3,Thursday,20,Minor,2024-03
+1.7,1,Light,Long,Expert,12,Friday,16,Severe,2024-12
+2.19,1,Very Heavy,Very Long,Mid,9,Monday,5,Moderate,2024-09
+0.51,1,Light,Medium,Senior,3,Sunday,7,Severe,2025-03
+2.56,1,Light,Very Long,Mid,7,Monday,21,Minor,2024-07
+0.84,1,Medium,Medium,Mid,7,Sunday,17,Minor,2025-07
+2.09,1,Very Heavy,Very Long,Mid,3,Thursday,23,Minor,2024-03
+1.45,1,Heavy,Long,Junior,11,Tuesday,13,Severe,2025-11
+2.11,1,Light,Very Long,Mid,11,Saturday,15,Minor,2025-11
+2.29,0,Very Heavy,Very Long,Junior,5,Sunday,13,On Time,2024-05
+1.08,0,Medium,Long,Junior,11,Tuesday,13,On Time,2024-11
+1.37,0,Medium,Long,Junior,8,Sunday,21,On Time,2024-08
+0.88,1,Very Heavy,Medium,Senior,4,Tuesday,11,Severe,2025-04
+1.04,0,Heavy,Medium,Junior,6,Sunday,21,On Time,2024-06
+0.88,0,Light,Long,Senior,4,Saturday,4,On Time,2024-04
+0.09,0,Heavy,Low,Mid,5,Thursday,2,On Time,2024-05
+1.08,0,Medium,Medium,Expert,4,Saturday,14,On Time,2025-04
+2.59,0,Heavy,Very Long,Junior,5,Saturday,2,On Time,2025-05
+0.8,1,Medium,Medium,Mid,3,Wednesday,2,Severe,2025-03
+2.07,0,Light,Very Long,Expert,7,Saturday,8,On Time,2025-07
+1.48,0,Medium,Long,Expert,4,Tuesday,8,On Time,2025-04
+1.74,1,Very Heavy,Very Long,Junior,3,Monday,12,Minor,2025-03
+1.05,0,Light,Long,Mid,4,Wednesday,6,On Time,2025-04
+1.75,1,Heavy,Very Long,Mid,9,Thursday,13,Moderate,2024-09
+2.38,0,Heavy,Very Long,Junior,10,Thursday,23,On Time,2024-10
+0.86,1,Light,Medium,Junior,12,Tuesday,6,Minor,2024-12
+1.71,1,Very Heavy,Very Long,Expert,6,Wednesday,0,Moderate,2024-06
+0.38,1,Very Heavy,Low,Junior,2,Friday,22,Severe,2025-02
+2.72,1,Light,Very Long,Senior,3,Wednesday,23,Minor,2024-03
+0.63,0,Light,Low,Expert,12,Saturday,15,On Time,2025-12
+2.27,0,Heavy,Very Long,Mid,1,Tuesday,17,On Time,2024-01
+1.61,1,Very Heavy,Long,Expert,7,Tuesday,9,Minor,2025-07
+0.55,1,Light,Medium,Expert,10,Monday,2,Minor,2024-10
+0.24,1,Heavy,Low,Mid,11,Sunday,2,Moderate,2025-11
+0.8,1,Very Heavy,Medium,Expert,5,Saturday,14,Minor,2024-05
+0.57,1,Medium,Low,Mid,11,Sunday,13,Moderate,2025-11
+1.36,1,Light,Long,Junior,7,Saturday,9,Minor,2024-07
+0.63,1,Light,Low,Junior,4,Friday,1,Moderate,2025-04
+2.11,0,Medium,Very Long,Expert,9,Tuesday,4,On Time,2024-09
+0.37,1,Light,Low,Junior,12,Tuesday,15,Minor,2024-12
+0.32,0,Heavy,Low,Expert,9,Tuesday,13,On Time,2024-09
+1.52,0,Very Heavy,Long,Senior,9,Monday,16,On Time,2024-09
+0.96,1,Very Heavy,Medium,Expert,4,Tuesday,21,Minor,2025-04
+1.63,0,Very Heavy,Long,Junior,6,Tuesday,0,On Time,2024-06
+0.91,1,Very Heavy,Long,Junior,8,Wednesday,18,Minor,2025-08
+0.25,1,Light,Low,Mid,3,Tuesday,0,Minor,2024-03
+1.68,0,Medium,Very Long,Expert,12,Wednesday,11,On Time,2025-12
+0.51,0,Heavy,Low,Expert,12,Sunday,5,On Time,2024-12
+1.88,1,Heavy,Very Long,Senior,10,Monday,7,Minor,2025-10
+1.39,0,Heavy,Long,Mid,3,Thursday,20,On Time,2025-03
+1.5,1,Very Heavy,Very Long,Junior,7,Monday,10,Moderate,2024-07
+0.95,1,Light,Long,Junior,5,Sunday,12,Minor,2025-05
+0.41,1,Heavy,Low,Senior,3,Friday,17,Minor,2024-03
+0.39,1,Heavy,Low,Junior,8,Thursday,4,Minor,2025-08
+0.09,0,Heavy,Low,Expert,5,Wednesday,12,On Time,2025-05
+1.38,0,Heavy,Long,Junior,9,Sunday,19,On Time,2024-09
+2.47,0,Very Heavy,Very Long,Junior,6,Sunday,17,On Time,2025-06
+1.85,1,Heavy,Long,Mid,7,Thursday,3,Severe,2025-07
+1.25,1,Heavy,Long,Expert,1,Friday,7,Severe,2024-01
+1.71,0,Heavy,Very Long,Expert,11,Monday,14,On Time,2024-11
+0.07,1,Medium,Low,Mid,6,Friday,12,Severe,2025-06
+0.43,1,Light,Low,Senior,12,Sunday,0,Moderate,2025-12
+1.62,1,Heavy,Very Long,Mid,5,Sunday,13,Minor,2024-05
+2.11,0,Very Heavy,Very Long,Senior,12,Tuesday,7,On Time,2025-12
+0.6,1,Light,Low,Junior,8,Wednesday,6,Moderate,2025-08
+0.46,1,Heavy,Low,Senior,10,Wednesday,18,Minor,2024-10
+2.07,1,Light,Very Long,Junior,12,Sunday,18,Severe,2025-12
+2.19,1,Medium,Very Long,Mid,7,Tuesday,13,Minor,2025-07
+0.77,0,Very Heavy,Low,Junior,4,Monday,18,On Time,2024-04
+0.65,1,Light,Low,Senior,3,Friday,1,Minor,2025-03
+0.89,1,Medium,Medium,Expert,4,Friday,23,Severe,2024-04
+0.82,0,Medium,Medium,Expert,10,Tuesday,16,On Time,2025-10
+0.63,0,Medium,Low,Expert,11,Thursday,17,On Time,2024-11
+0.59,1,Medium,Medium,Expert,9,Saturday,9,Severe,2025-09
+1.49,1,Medium,Very Long,Mid,4,Tuesday,1,Severe,2025-04
+1.04,1,Heavy,Long,Senior,9,Sunday,1,Minor,2025-09
+0.52,0,Medium,Low,Senior,9,Saturday,9,On Time,2024-09
+0.65,0,Very Heavy,Low,Junior,7,Saturday,17,On Time,2025-07
+0.49,0,Light,Low,Junior,12,Sunday,6,On Time,2025-12
+0.59,1,Medium,Low,Mid,10,Wednesday,12,Minor,2024-10
+0.86,1,Very Heavy,Medium,Mid,9,Saturday,16,Moderate,2024-09
+0.81,1,Light,Medium,Expert,7,Saturday,2,Moderate,2025-07
+2.22,0,Light,Very Long,Senior,3,Saturday,6,On Time,2024-03
+1.49,1,Heavy,Long,Senior,10,Thursday,1,Minor,2024-10
+1.42,0,Light,Long,Junior,10,Monday,2,On Time,2024-10
+0.1,1,Light,Low,Mid,9,Thursday,3,Minor,2025-09
+1.54,0,Heavy,Long,Expert,1,Sunday,15,On Time,2024-01
+0.25,1,Very Heavy,Low,Expert,11,Wednesday,14,Severe,2025-11
+2.37,0,Heavy,Very Long,Junior,6,Wednesday,4,On Time,2025-06
+0.21,1,Light,Low,Expert,3,Sunday,0,Moderate,2025-03
+1.12,1,Light,Medium,Expert,12,Monday,15,Minor,2024-12
+0.12,0,Light,Low,Junior,12,Tuesday,15,On Time,2024-12
+0.08,0,Light,Low,Junior,7,Thursday,2,On Time,2025-07
+1.02,1,Very Heavy,Long,Mid,11,Thursday,3,Minor,2024-11
+1.01,0,Heavy,Long,Junior,11,Wednesday,17,On Time,2025-11
+0.58,1,Very Heavy,Medium,Junior,6,Sunday,0,Minor,2025-06
+1.29,0,Medium,Long,Mid,2,Friday,12,On Time,2024-02
+1.41,0,Very Heavy,Very Long,Expert,3,Wednesday,7,On Time,2025-03
+1.63,1,Heavy,Very Long,Mid,12,Sunday,20,Moderate,2025-12
+1.89,0,Very Heavy,Very Long,Senior,2,Saturday,23,On Time,2025-02
+1.72,1,Very Heavy,Very Long,Junior,10,Sunday,21,Minor,2025-10
+1.53,0,Very Heavy,Very Long,Mid,3,Monday,3,On Time,2025-03
+0.76,0,Heavy,Medium,Senior,5,Wednesday,6,On Time,2024-05
+1.38,1,Light,Long,Junior,10,Thursday,22,Minor,2024-10
+0.15,0,Medium,Low,Junior,10,Thursday,2,On Time,2024-10
+1.33,1,Heavy,Very Long,Junior,4,Friday,0,Minor,2025-04
+1.96,1,Medium,Very Long,Expert,7,Saturday,10,Moderate,2025-07
+1.54,1,Light,Long,Junior,8,Sunday,1,Moderate,2025-08
+0.14,1,Light,Low,Junior,4,Wednesday,1,Severe,2025-04
+0.79,1,Very Heavy,Medium,Junior,5,Thursday,20,Minor,2025-05
+0.3,1,Very Heavy,Low,Senior,4,Friday,21,Severe,2024-04
+0.28,1,Heavy,Low,Expert,5,Monday,19,Severe,2024-05
+1.27,1,Light,Medium,Senior,9,Sunday,16,Minor,2024-09
+0.65,1,Medium,Low,Mid,11,Saturday,8,Minor,2025-11
+1.04,1,Heavy,Long,Junior,7,Wednesday,1,Severe,2025-07
+0.88,0,Light,Medium,Mid,8,Wednesday,20,On Time,2024-08
+2.2,1,Heavy,Very Long,Junior,4,Tuesday,9,Minor,2025-04
+0.91,1,Medium,Medium,Senior,11,Thursday,22,Minor,2024-11
+1.08,1,Heavy,Long,Junior,5,Thursday,8,Severe,2024-05
+1.97,1,Very Heavy,Very Long,Junior,6,Tuesday,4,Minor,2024-06
+0.22,1,Very Heavy,Low,Junior,5,Saturday,23,Minor,2025-05
+1.38,1,Very Heavy,Long,Senior,4,Wednesday,17,Minor,2025-04
+0.16,1,Light,Low,Mid,11,Monday,20,Severe,2025-11
+1.95,1,Light,Very Long,Mid,8,Tuesday,7,Minor,2025-08
+1.14,1,Light,Long,Expert,11,Wednesday,9,Minor,2024-11
+1.99,1,Light,Very Long,Expert,1,Monday,17,Minor,2025-01
+0.69,0,Heavy,Medium,Junior,1,Wednesday,13,On Time,2024-01
+1.41,1,Light,Long,Junior,12,Friday,8,Minor,2025-12
+0.08,0,Very Heavy,Low,Mid,9,Saturday,12,On Time,2025-09
+1.59,1,Heavy,Long,Mid,11,Thursday,13,Moderate,2025-11
+0.54,1,Light,Low,Senior,10,Sunday,8,Minor,2025-10
+1.35,1,Light,Very Long,Mid,8,Sunday,19,Minor,2025-08
+0.69,1,Medium,Medium,Senior,12,Sunday,15,Minor,2024-12
+0.21,1,Light,Low,Junior,7,Sunday,16,Minor,2025-07
+0.74,1,Heavy,Medium,Junior,9,Saturday,8,Minor,2024-09
+0.38,1,Heavy,Low,Expert,4,Thursday,11,Severe,2025-04
+1.8,1,Very Heavy,Very Long,Senior,1,Friday,21,Severe,2025-01
+1.95,1,Light,Very Long,Expert,7,Saturday,1,Minor,2025-07
+0.24,0,Light,Low,Mid,1,Sunday,1,On Time,2025-01
+1.84,0,Light,Long,Expert,1,Sunday,15,On Time,2024-01
+0.89,1,Heavy,Medium,Senior,10,Saturday,23,Minor,2025-10
+0.87,1,Very Heavy,Medium,Senior,4,Tuesday,0,Moderate,2024-04
+1.27,0,Heavy,Medium,Expert,4,Monday,9,On Time,2024-04
+0.37,0,Heavy,Low,Junior,4,Wednesday,19,On Time,2025-04
+0.52,1,Heavy,Medium,Expert,3,Saturday,8,Minor,2025-03
+0.74,1,Very Heavy,Medium,Expert,10,Sunday,18,Moderate,2024-10
+0.37,1,Light,Low,Junior,3,Monday,15,Moderate,2025-03
+1.82,1,Very Heavy,Very Long,Junior,7,Sunday,15,Minor,2025-07
+1.08,1,Light,Long,Mid,7,Sunday,4,Minor,2024-07
+0.98,0,Heavy,Medium,Expert,10,Monday,19,On Time,2025-10
+0.87,0,Medium,Medium,Junior,9,Saturday,0,On Time,2024-09
+1.02,0,Light,Medium,Senior,7,Tuesday,6,On Time,2025-07
+1.09,1,Medium,Medium,Junior,6,Saturday,21,Moderate,2024-06
+1.59,1,Heavy,Long,Senior,7,Tuesday,22,Minor,2025-07
+1.26,0,Medium,Long,Junior,5,Wednesday,6,On Time,2024-05
+0.67,1,Medium,Low,Senior,1,Wednesday,21,Minor,2024-01
+1.37,1,Heavy,Long,Junior,6,Monday,11,Moderate,2025-06
+1.61,1,Light,Long,Mid,1,Tuesday,6,Minor,2025-01
+1.81,0,Heavy,Very Long,Mid,8,Friday,14,On Time,2024-08
+1.33,1,Medium,Long,Expert,10,Tuesday,7,Moderate,2025-10
+1.79,0,Heavy,Long,Junior,12,Thursday,21,On Time,2025-12
+2.36,0,Light,Very Long,Junior,11,Thursday,3,On Time,2024-11
+0.61,0,Light,Medium,Mid,10,Thursday,10,On Time,2025-10
+0.52,1,Very Heavy,Medium,Mid,9,Thursday,4,Moderate,2025-09
+0.58,1,Heavy,Medium,Mid,4,Friday,11,Moderate,2024-04
+0.08,1,Very Heavy,Low,Junior,4,Monday,8,Minor,2025-04
+1.47,1,Heavy,Very Long,Mid,3,Monday,10,Minor,2025-03
+0.88,1,Heavy,Medium,Expert,11,Thursday,5,Minor,2025-11
+0.26,1,Light,Low,Mid,4,Wednesday,8,Minor,2024-04
+0.98,1,Heavy,Medium,Expert,5,Tuesday,16,Minor,2024-05
+1.84,1,Medium,Very Long,Senior,11,Tuesday,23,Minor,2025-11
+0.75,1,Light,Medium,Senior,10,Tuesday,13,Minor,2024-10
+1.54,0,Light,Very Long,Expert,6,Wednesday,18,On Time,2025-06
+1.12,1,Light,Medium,Senior,12,Wednesday,19,Minor,2024-12
+0.38,0,Heavy,Low,Expert,8,Monday,22,On Time,2024-08
+1.23,1,Medium,Long,Junior,1,Monday,0,Minor,2024-01
+0.57,1,Heavy,Low,Senior,10,Monday,11,Minor,2024-10
+0.14,1,Very Heavy,Low,Junior,1,Sunday,8,Minor,2024-01
+2.57,0,Light,Very Long,Expert,3,Thursday,17,On Time,2024-03
+0.87,1,Heavy,Medium,Mid,8,Friday,8,Minor,2024-08
+0.19,0,Heavy,Low,Expert,1,Monday,13,On Time,2025-01
+1.69,0,Light,Very Long,Senior,2,Saturday,20,On Time,2024-02
+0.69,1,Medium,Medium,Expert,3,Sunday,13,Minor,2025-03
+0.16,1,Medium,Low,Senior,2,Friday,11,Severe,2025-02
+1.73,0,Heavy,Very Long,Expert,3,Monday,20,On Time,2025-03
+0.68,0,Very Heavy,Medium,Junior,2,Friday,23,On Time,2024-02
+0.61,1,Light,Medium,Mid,11,Monday,20,Moderate,2024-11
+0.41,0,Very Heavy,Low,Junior,12,Sunday,12,On Time,2024-12
+0.29,0,Heavy,Low,Junior,5,Sunday,18,On Time,2024-05
+1.47,0,Light,Long,Senior,11,Sunday,22,On Time,2025-11
+0.71,1,Light,Medium,Mid,1,Sunday,7,Minor,2024-01
+0.84,1,Light,Medium,Senior,3,Sunday,14,Minor,2025-03
+2.03,0,Medium,Very Long,Expert,2,Thursday,0,On Time,2025-02
+0.86,0,Light,Long,Mid,12,Monday,7,On Time,2025-12
+2.3,1,Light,Very Long,Senior,3,Tuesday,1,Minor,2025-03
+0.91,1,Medium,Medium,Expert,11,Thursday,20,Minor,2024-11
+0.33,1,Medium,Low,Senior,3,Tuesday,23,Minor,2024-03
+0.67,1,Heavy,Medium,Junior,7,Thursday,3,Minor,2024-07
+0.27,1,Medium,Low,Senior,5,Wednesday,14,Moderate,2024-05
+0.75,0,Very Heavy,Medium,Junior,11,Sunday,20,On Time,2025-11
+1.2,0,Very Heavy,Long,Junior,8,Sunday,18,On Time,2025-08
+0.27,0,Heavy,Low,Junior,10,Saturday,16,On Time,2025-10
+1.57,1,Medium,Long,Junior,3,Sunday,9,Minor,2025-03
+0.58,0,Heavy,Low,Senior,12,Friday,6,On Time,2024-12
+0.69,1,Heavy,Medium,Junior,2,Thursday,17,Minor,2024-02
+1.08,0,Very Heavy,Long,Mid,9,Monday,20,On Time,2025-09
+1.21,1,Light,Medium,Expert,7,Wednesday,4,Minor,2025-07
+0.11,0,Very Heavy,Low,Mid,10,Wednesday,8,On Time,2025-10
+0.55,0,Light,Low,Junior,3,Tuesday,3,On Time,2024-03
+1.86,1,Light,Very Long,Mid,10,Saturday,1,Minor,2025-10
+0.34,0,Medium,Low,Senior,6,Saturday,0,On Time,2025-06
+1.88,1,Light,Very Long,Junior,10,Friday,9,Minor,2024-10
+1.48,1,Medium,Long,Junior,10,Friday,7,Minor,2025-10
+0.1,1,Light,Low,Junior,7,Friday,23,Minor,2025-07
+1.59,1,Very Heavy,Long,Junior,12,Sunday,16,Severe,2024-12
+0.18,1,Medium,Low,Senior,11,Monday,2,Minor,2025-11
+0.22,0,Medium,Low,Mid,11,Wednesday,22,On Time,2024-11
+1.0,1,Heavy,Long,Mid,4,Saturday,19,Minor,2024-04
+1.48,1,Heavy,Long,Senior,1,Saturday,22,Severe,2024-01
+0.92,1,Heavy,Medium,Mid,5,Tuesday,4,Minor,2025-05
+2.26,0,Heavy,Very Long,Junior,10,Thursday,9,On Time,2024-10
+1.38,1,Light,Very Long,Mid,11,Sunday,19,Severe,2025-11
+2.55,1,Light,Very Long,Expert,6,Saturday,18,Moderate,2024-06
+0.84,1,Light,Medium,Junior,2,Tuesday,7,Minor,2025-02
+0.2,1,Heavy,Low,Junior,4,Friday,11,Moderate,2025-04
+0.39,0,Light,Low,Expert,7,Wednesday,20,On Time,2024-07
+0.75,0,Heavy,Medium,Senior,10,Wednesday,5,On Time,2024-10
+1.49,1,Very Heavy,Long,Mid,7,Thursday,6,Minor,2024-07
+0.07,1,Medium,Low,Mid,1,Wednesday,18,Severe,2025-01
+0.45,1,Light,Low,Senior,10,Friday,12,Severe,2024-10
+1.64,0,Light,Long,Mid,6,Tuesday,19,On Time,2025-06
+1.19,1,Medium,Very Long,Expert,4,Monday,15,Minor,2025-04
+1.55,1,Light,Long,Junior,2,Tuesday,5,Moderate,2025-02
+1.04,0,Light,Medium,Mid,1,Sunday,7,On Time,2025-01
+0.86,1,Very Heavy,Medium,Junior,5,Thursday,0,Minor,2024-05
+1.52,1,Light,Very Long,Junior,12,Thursday,3,Moderate,2025-12
+1.99,0,Heavy,Very Long,Expert,9,Saturday,5,On Time,2024-09
+0.18,1,Heavy,Low,Junior,3,Sunday,7,Minor,2025-03
+2.1,1,Heavy,Very Long,Senior,5,Monday,3,Severe,2024-05
+1.84,0,Medium,Very Long,Junior,3,Wednesday,23,On Time,2024-03
+0.93,0,Medium,Medium,Expert,1,Thursday,18,On Time,2024-01
+0.8,1,Medium,Medium,Senior,10,Saturday,8,Minor,2024-10
+1.08,0,Medium,Long,Expert,3,Monday,6,On Time,2025-03
+1.87,0,Very Heavy,Very Long,Junior,3,Tuesday,12,On Time,2024-03
+0.82,1,Light,Medium,Mid,1,Monday,7,Moderate,2024-01
+0.65,0,Very Heavy,Medium,Expert,1,Friday,23,On Time,2025-01
+1.22,1,Very Heavy,Medium,Mid,12,Friday,12,Moderate,2024-12
+0.49,1,Heavy,Low,Junior,5,Thursday,12,Minor,2024-05
+1.44,1,Heavy,Long,Expert,12,Thursday,0,Minor,2025-12
+1.56,1,Light,Very Long,Mid,5,Sunday,15,Minor,2024-05
+1.76,0,Light,Very Long,Mid,7,Friday,19,On Time,2024-07
+0.1,1,Heavy,Low,Junior,11,Wednesday,18,Severe,2024-11
+1.18,1,Very Heavy,Medium,Junior,2,Friday,0,Minor,2024-02
+1.12,0,Medium,Long,Expert,11,Monday,12,On Time,2025-11
+2.45,1,Heavy,Very Long,Mid,2,Sunday,9,Minor,2025-02
+1.05,1,Medium,Medium,Expert,5,Saturday,23,Severe,2025-05
+0.86,1,Very Heavy,Long,Expert,3,Tuesday,19,Minor,2024-03
+0.61,1,Light,Low,Mid,7,Saturday,23,Minor,2025-07
+1.1,0,Heavy,Long,Senior,11,Saturday,11,On Time,2025-11
+1.26,1,Light,Very Long,Junior,6,Friday,4,Minor,2024-06
+1.0,1,Very Heavy,Long,Junior,12,Saturday,19,Minor,2024-12
+1.3,1,Light,Long,Mid,3,Tuesday,4,Severe,2024-03
+2.4,1,Heavy,Very Long,Junior,11,Friday,14,Severe,2025-11
+1.49,1,Medium,Long,Junior,2,Tuesday,15,Minor,2024-02
+0.43,0,Light,Low,Expert,1,Tuesday,4,On Time,2025-01
+0.77,1,Medium,Medium,Mid,1,Thursday,8,Moderate,2025-01
+0.54,0,Light,Medium,Mid,6,Thursday,23,On Time,2025-06
+0.96,1,Medium,Medium,Senior,4,Friday,22,Moderate,2024-04
+1.34,1,Light,Long,Expert,2,Sunday,1,Minor,2025-02
+0.07,0,Heavy,Low,Expert,8,Wednesday,20,On Time,2024-08
+0.74,1,Light,Low,Senior,5,Saturday,19,Minor,2024-05
+2.35,1,Heavy,Very Long,Junior,12,Monday,18,Severe,2025-12
+0.31,1,Very Heavy,Low,Junior,7,Wednesday,16,Severe,2025-07
+0.76,1,Medium,Medium,Expert,1,Monday,10,Minor,2025-01
+0.83,0,Heavy,Medium,Junior,8,Saturday,10,On Time,2024-08
+0.77,0,Light,Low,Mid,1,Monday,8,On Time,2025-01
+2.03,0,Heavy,Long,Expert,3,Sunday,9,On Time,2024-03
+0.11,1,Light,Low,Mid,2,Sunday,20,Moderate,2025-02
+1.98,0,Heavy,Long,Mid,4,Monday,13,On Time,2025-04
+0.87,1,Medium,Medium,Senior,7,Saturday,16,Moderate,2025-07
+0.28,1,Heavy,Low,Expert,5,Thursday,7,Severe,2025-05
+0.15,0,Light,Low,Expert,11,Thursday,8,On Time,2024-11
+1.53,0,Light,Long,Expert,6,Monday,21,On Time,2025-06
+0.19,0,Very Heavy,Low,Mid,10,Sunday,21,On Time,2025-10
+1.64,1,Heavy,Long,Junior,9,Tuesday,8,Moderate,2025-09
+2.16,1,Medium,Very Long,Junior,6,Saturday,8,Severe,2024-06
+1.11,1,Light,Long,Expert,1,Wednesday,4,Moderate,2024-01
+2.28,1,Heavy,Very Long,Expert,8,Sunday,19,Minor,2025-08
+1.56,1,Heavy,Long,Expert,10,Friday,9,Minor,2024-10
+1.69,1,Heavy,Very Long,Junior,11,Saturday,6,Minor,2024-11
+0.92,0,Light,Medium,Mid,3,Sunday,13,On Time,2025-03
+0.96,0,Heavy,Medium,Junior,11,Sunday,21,On Time,2024-11
+1.88,0,Light,Very Long,Mid,1,Thursday,13,On Time,2025-01
+0.89,1,Medium,Medium,Senior,4,Wednesday,0,Minor,2025-04
+0.59,1,Heavy,Low,Mid,4,Tuesday,15,Minor,2024-04
+2.43,1,Heavy,Very Long,Expert,9,Friday,15,Minor,2024-09
+1.43,0,Heavy,Long,Senior,7,Sunday,15,On Time,2024-07
+0.52,1,Heavy,Low,Junior,11,Tuesday,3,Minor,2024-11
+0.82,0,Very Heavy,Medium,Junior,4,Monday,2,On Time,2025-04
+2.33,0,Light,Very Long,Mid,2,Friday,16,On Time,2024-02
+0.74,0,Light,Medium,Mid,1,Tuesday,20,On Time,2024-01
+1.87,0,Very Heavy,Very Long,Mid,2,Tuesday,7,On Time,2025-02
+0.09,1,Light,Low,Mid,7,Tuesday,8,Severe,2025-07
+2.71,1,Light,Very Long,Mid,2,Sunday,8,Moderate,2025-02
+0.42,1,Heavy,Low,Expert,5,Saturday,13,Minor,2024-05
+1.65,0,Heavy,Long,Senior,1,Friday,19,On Time,2025-01
+0.65,0,Heavy,Medium,Mid,2,Sunday,16,On Time,2024-02
+0.41,1,Medium,Low,Senior,6,Sunday,23,Moderate,2025-06
+0.15,1,Medium,Low,Senior,9,Friday,13,Moderate,2025-09
+1.77,1,Heavy,Very Long,Senior,9,Monday,4,Moderate,2025-09
+0.32,1,Very Heavy,Low,Mid,12,Saturday,1,Moderate,2025-12
+1.36,1,Very Heavy,Very Long,Senior,12,Saturday,5,Severe,2024-12
+1.03,1,Light,Long,Mid,12,Saturday,20,Minor,2025-12
+0.77,0,Very Heavy,Low,Senior,8,Friday,1,On Time,2025-08
+1.09,0,Heavy,Long,Junior,6,Monday,18,On Time,2024-06
+1.35,1,Medium,Very Long,Senior,2,Sunday,2,Minor,2024-02
+1.03,1,Heavy,Medium,Expert,3,Friday,10,Moderate,2025-03
+0.77,1,Very Heavy,Medium,Mid,2,Tuesday,10,Severe,2025-02
+0.13,1,Heavy,Low,Expert,6,Sunday,9,Moderate,2025-06
+1.48,1,Heavy,Long,Mid,1,Tuesday,21,Minor,2025-01
+0.93,0,Very Heavy,Long,Expert,7,Monday,9,On Time,2025-07
+1.7,1,Very Heavy,Long,Expert,7,Tuesday,23,Minor,2024-07
+1.72,0,Light,Long,Mid,11,Saturday,2,On Time,2024-11
+0.09,0,Light,Low,Junior,5,Tuesday,13,On Time,2025-05
+0.12,1,Heavy,Low,Junior,8,Sunday,23,Minor,2025-08
+0.11,0,Light,Low,Junior,5,Wednesday,11,On Time,2024-05
+0.93,0,Heavy,Medium,Expert,3,Saturday,18,On Time,2025-03
+0.83,1,Light,Medium,Expert,7,Sunday,4,Minor,2025-07
+0.98,0,Heavy,Medium,Junior,4,Monday,18,On Time,2024-04
+0.65,1,Heavy,Medium,Junior,11,Monday,7,Severe,2025-11
+0.59,0,Light,Medium,Mid,2,Friday,0,On Time,2025-02
+0.71,1,Heavy,Medium,Senior,1,Sunday,10,Moderate,2024-01
+1.27,0,Light,Long,Junior,5,Monday,2,On Time,2025-05
+0.54,0,Heavy,Low,Junior,10,Thursday,13,On Time,2025-10
+0.63,1,Heavy,Low,Senior,7,Wednesday,14,Severe,2025-07
+2.22,0,Medium,Very Long,Senior,7,Monday,6,On Time,2024-07
+2.35,1,Heavy,Very Long,Junior,10,Friday,9,Minor,2024-10
+0.55,1,Heavy,Medium,Junior,12,Monday,22,Minor,2024-12
+1.02,0,Medium,Long,Junior,5,Saturday,16,On Time,2024-05
+1.71,1,Light,Very Long,Mid,12,Thursday,21,Minor,2024-12
+0.69,1,Very Heavy,Low,Junior,1,Tuesday,15,Moderate,2024-01
+1.61,1,Heavy,Long,Mid,6,Sunday,9,Minor,2024-06
+0.58,1,Very Heavy,Medium,Senior,12,Sunday,15,Moderate,2024-12
+0.98,0,Very Heavy,Long,Mid,5,Sunday,9,On Time,2025-05
+0.24,1,Medium,Low,Junior,1,Monday,12,Severe,2025-01
+1.23,1,Light,Long,Senior,8,Thursday,4,Minor,2025-08
+1.67,0,Very Heavy,Very Long,Expert,12,Thursday,23,On Time,2025-12
+1.89,1,Heavy,Very Long,Junior,6,Friday,9,Minor,2024-06
+1.55,0,Light,Very Long,Expert,10,Friday,22,On Time,2025-10
+2.12,0,Heavy,Very Long,Expert,5,Tuesday,6,On Time,2025-05
+1.41,1,Medium,Long,Senior,4,Tuesday,2,Minor,2025-04
+0.6,0,Medium,Medium,Junior,6,Monday,4,On Time,2025-06
+0.62,1,Heavy,Medium,Mid,4,Wednesday,15,Minor,2024-04
+1.6,0,Light,Very Long,Expert,8,Monday,7,On Time,2025-08
+2.26,0,Medium,Very Long,Mid,3,Sunday,9,On Time,2025-03
+0.97,1,Heavy,Medium,Junior,4,Thursday,15,Minor,2024-04
+0.25,1,Very Heavy,Low,Junior,6,Monday,18,Moderate,2025-06
+2.49,1,Heavy,Very Long,Senior,4,Monday,8,Severe,2025-04
+0.1,1,Heavy,Low,Senior,9,Tuesday,2,Minor,2024-09
+0.88,1,Medium,Medium,Junior,2,Saturday,10,Minor,2024-02
+0.94,1,Heavy,Long,Junior,3,Tuesday,13,Moderate,2024-03
+0.98,1,Medium,Medium,Senior,5,Sunday,19,Minor,2024-05
+2.09,1,Medium,Very Long,Expert,4,Sunday,14,Severe,2025-04
+1.5,1,Heavy,Very Long,Senior,11,Saturday,23,Minor,2025-11
+1.86,1,Heavy,Long,Expert,6,Friday,0,Moderate,2025-06
+2.36,1,Heavy,Very Long,Junior,11,Sunday,22,Minor,2024-11
+0.35,1,Heavy,Low,Mid,1,Thursday,15,Minor,2025-01
+0.43,0,Light,Low,Senior,10,Wednesday,16,On Time,2024-10
+0.92,1,Medium,Medium,Mid,9,Sunday,22,Minor,2025-09
+2.31,1,Heavy,Very Long,Senior,9,Tuesday,8,Minor,2025-09
+1.08,1,Light,Long,Junior,2,Sunday,15,Severe,2025-02
+1.34,1,Medium,Long,Junior,5,Saturday,0,Severe,2024-05
+0.31,1,Light,Low,Expert,8,Friday,2,Minor,2025-08
+0.09,1,Heavy,Low,Expert,5,Sunday,23,Severe,2024-05
+1.5,1,Medium,Long,Senior,10,Wednesday,12,Moderate,2024-10
+0.22,1,Light,Low,Junior,7,Wednesday,20,Minor,2025-07
+0.14,1,Medium,Low,Junior,11,Saturday,1,Minor,2024-11
+1.56,0,Heavy,Very Long,Expert,1,Tuesday,18,On Time,2025-01
+1.29,0,Heavy,Long,Junior,8,Monday,15,On Time,2024-08
+1.83,1,Heavy,Very Long,Expert,7,Thursday,8,Minor,2025-07
+1.8,1,Heavy,Long,Mid,2,Monday,2,Minor,2025-02
+1.96,1,Medium,Very Long,Expert,4,Monday,10,Minor,2025-04
+0.85,0,Medium,Long,Expert,10,Wednesday,8,On Time,2024-10
+0.49,1,Very Heavy,Low,Expert,8,Monday,10,Minor,2025-08
+0.9,1,Medium,Long,Senior,8,Friday,7,Minor,2024-08
+1.09,0,Heavy,Medium,Expert,5,Thursday,1,On Time,2024-05
+0.69,1,Light,Medium,Expert,2,Monday,23,Minor,2025-02
+1.58,1,Medium,Long,Senior,4,Thursday,7,Minor,2025-04
+0.92,0,Very Heavy,Medium,Junior,1,Saturday,14,On Time,2025-01
+1.77,1,Light,Very Long,Mid,4,Sunday,4,Minor,2025-04
+1.45,1,Heavy,Very Long,Expert,2,Friday,11,Minor,2025-02
+0.66,0,Very Heavy,Low,Junior,9,Wednesday,8,On Time,2024-09
+1.04,1,Light,Medium,Mid,10,Wednesday,4,Severe,2024-10
+0.2,1,Heavy,Low,Mid,8,Wednesday,11,Minor,2025-08
+0.77,1,Very Heavy,Medium,Expert,5,Friday,17,Minor,2025-05
+2.49,1,Heavy,Very Long,Junior,12,Saturday,16,Severe,2024-12
+0.88,1,Light,Medium,Senior,7,Thursday,17,Minor,2025-07
+0.77,1,Heavy,Medium,Junior,11,Saturday,19,Minor,2025-11
+0.98,1,Very Heavy,Long,Expert,10,Wednesday,6,Minor,2025-10
+1.6,0,Medium,Long,Junior,6,Tuesday,4,On Time,2025-06
+2.21,0,Medium,Very Long,Junior,11,Saturday,20,On Time,2025-11
+2.05,1,Light,Very Long,Senior,2,Thursday,1,Minor,2025-02
+2.53,1,Heavy,Very Long,Mid,10,Tuesday,12,Severe,2024-10
+0.16,0,Heavy,Low,Junior,4,Monday,19,On Time,2024-04
+0.33,1,Light,Low,Senior,9,Sunday,18,Minor,2024-09
+0.16,1,Light,Low,Mid,2,Wednesday,17,Minor,2025-02
+1.45,0,Light,Long,Senior,12,Tuesday,12,On Time,2025-12
+1.58,0,Very Heavy,Long,Mid,1,Saturday,1,On Time,2025-01
+0.99,0,Heavy,Medium,Junior,12,Sunday,4,On Time,2025-12
+1.17,1,Light,Long,Senior,8,Sunday,7,Moderate,2025-08
+1.79,1,Heavy,Very Long,Junior,8,Tuesday,16,Minor,2024-08
+0.67,1,Heavy,Medium,Junior,2,Saturday,18,Minor,2024-02
+1.52,1,Heavy,Long,Mid,11,Wednesday,13,Minor,2025-11
+0.1,1,Medium,Low,Senior,8,Sunday,6,Minor,2025-08
+1.86,0,Light,Very Long,Junior,6,Monday,14,On Time,2024-06
+1.66,1,Light,Long,Mid,12,Saturday,3,Severe,2024-12
+0.75,0,Light,Medium,Mid,12,Friday,19,On Time,2024-12
+0.42,1,Light,Low,Senior,12,Sunday,5,Minor,2024-12
+1.74,0,Heavy,Long,Senior,10,Monday,1,On Time,2025-10
+2.83,1,Very Heavy,Very Long,Mid,1,Thursday,13,Severe,2025-01
+0.1,1,Heavy,Low,Junior,11,Friday,14,Severe,2025-11
+0.3,1,Very Heavy,Low,Junior,3,Monday,15,Minor,2024-03
+2.84,0,Light,Very Long,Mid,2,Wednesday,6,On Time,2025-02
+0.98,1,Light,Medium,Junior,11,Tuesday,13,Minor,2024-11
+0.4,1,Medium,Low,Senior,3,Saturday,14,Minor,2024-03
+0.1,1,Light,Low,Expert,6,Sunday,15,Minor,2025-06
+0.42,0,Light,Low,Expert,7,Monday,12,On Time,2025-07
+1.09,0,Heavy,Long,Expert,10,Saturday,15,On Time,2024-10
+0.67,1,Very Heavy,Medium,Junior,8,Saturday,8,Severe,2025-08
+2.06,1,Heavy,Very Long,Junior,10,Friday,10,Severe,2024-10
+0.94,0,Heavy,Long,Senior,6,Friday,11,On Time,2024-06
+0.99,1,Very Heavy,Medium,Mid,3,Wednesday,10,Severe,2024-03
+2.33,0,Light,Very Long,Mid,9,Wednesday,2,On Time,2025-09
+0.68,0,Very Heavy,Medium,Mid,11,Thursday,16,On Time,2024-11
+2.61,0,Medium,Very Long,Mid,12,Friday,4,On Time,2024-12
+2.04,1,Heavy,Very Long,Mid,11,Tuesday,10,Moderate,2024-11
+1.94,0,Very Heavy,Very Long,Junior,7,Tuesday,10,On Time,2024-07
+2.44,0,Light,Very Long,Junior,8,Thursday,17,On Time,2025-08
+2.08,1,Medium,Very Long,Junior,1,Friday,4,Minor,2025-01
+0.53,0,Medium,Low,Mid,7,Thursday,9,On Time,2024-07
+0.59,1,Medium,Medium,Junior,12,Friday,20,Severe,2025-12
+0.09,1,Heavy,Low,Junior,11,Thursday,17,Minor,2025-11
+0.13,1,Light,Low,Mid,11,Wednesday,7,Severe,2025-11
+1.34,1,Heavy,Very Long,Junior,4,Sunday,3,Minor,2025-04
+1.13,1,Light,Long,Junior,6,Wednesday,1,Severe,2025-06
+0.84,1,Light,Medium,Expert,12,Saturday,13,Minor,2025-12
+2.09,0,Very Heavy,Very Long,Expert,11,Thursday,23,On Time,2025-11
+0.59,0,Heavy,Medium,Mid,7,Thursday,10,On Time,2025-07
+0.36,1,Light,Low,Expert,4,Thursday,8,Moderate,2024-04
+1.76,1,Light,Long,Expert,6,Tuesday,11,Minor,2025-06
+0.16,1,Medium,Low,Junior,1,Saturday,15,Minor,2025-01
+0.19,0,Heavy,Low,Junior,1,Friday,19,On Time,2024-01
+1.42,1,Medium,Long,Junior,4,Tuesday,8,Minor,2024-04
+0.94,0,Heavy,Medium,Expert,4,Saturday,4,On Time,2025-04
+0.83,1,Light,Medium,Senior,4,Wednesday,10,Minor,2024-04
+0.83,1,Heavy,Long,Senior,11,Sunday,20,Minor,2024-11
+0.58,0,Medium,Medium,Expert,10,Saturday,16,On Time,2025-10
+1.65,1,Heavy,Long,Mid,6,Saturday,8,Moderate,2024-06
+1.95,0,Very Heavy,Very Long,Mid,4,Sunday,5,On Time,2025-04
+0.29,0,Heavy,Low,Mid,7,Wednesday,2,On Time,2024-07
+2.2,1,Light,Very Long,Mid,9,Monday,10,Minor,2025-09
+0.5,1,Medium,Medium,Junior,12,Monday,18,Severe,2025-12
+1.52,0,Light,Long,Junior,4,Tuesday,5,On Time,2024-04
+2.48,1,Medium,Very Long,Expert,4,Tuesday,14,Severe,2025-04
+1.24,1,Very Heavy,Medium,Senior,9,Thursday,17,Moderate,2025-09
+0.55,1,Very Heavy,Low,Mid,12,Monday,0,Minor,2024-12
+0.11,0,Very Heavy,Low,Junior,11,Friday,0,On Time,2025-11
+1.94,0,Heavy,Very Long,Expert,11,Friday,2,On Time,2025-11
+1.11,0,Medium,Medium,Junior,4,Tuesday,7,On Time,2024-04
+1.27,1,Light,Very Long,Expert,3,Thursday,1,Moderate,2025-03
+0.46,1,Very Heavy,Low,Expert,7,Wednesday,2,Minor,2024-07
+2.54,1,Heavy,Very Long,Mid,6,Saturday,4,Minor,2024-06
+0.63,0,Medium,Low,Senior,4,Monday,10,On Time,2025-04
+0.57,0,Medium,Low,Mid,5,Sunday,19,On Time,2024-05
+0.54,1,Heavy,Medium,Expert,10,Friday,3,Minor,2025-10
+1.63,1,Heavy,Long,Junior,5,Friday,20,Moderate,2025-05
+1.38,1,Very Heavy,Long,Expert,10,Sunday,10,Minor,2024-10
+0.25,1,Heavy,Low,Junior,6,Friday,20,Minor,2024-06
+0.83,1,Heavy,Medium,Junior,4,Friday,13,Minor,2024-04
+1.38,1,Very Heavy,Long,Junior,7,Thursday,10,Minor,2025-07
+0.63,1,Heavy,Low,Mid,3,Tuesday,18,Moderate,2025-03
+1.69,0,Light,Very Long,Junior,4,Monday,0,On Time,2025-04
+1.29,1,Heavy,Long,Junior,8,Saturday,12,Minor,2024-08
+1.08,1,Light,Medium,Mid,6,Wednesday,21,Minor,2024-06
+1.8,1,Heavy,Very Long,Junior,8,Friday,6,Severe,2025-08
+1.3,1,Light,Medium,Junior,6,Saturday,17,Minor,2024-06
+1.67,0,Medium,Long,Senior,10,Wednesday,8,On Time,2024-10
+0.84,0,Heavy,Medium,Mid,3,Saturday,4,On Time,2024-03
+1.68,1,Heavy,Very Long,Mid,5,Friday,14,Minor,2024-05
+0.58,0,Medium,Low,Junior,5,Sunday,7,On Time,2024-05
+1.53,1,Medium,Long,Junior,1,Tuesday,2,Severe,2025-01
+0.69,0,Very Heavy,Low,Expert,10,Saturday,14,On Time,2024-10
+0.74,0,Heavy,Medium,Junior,12,Monday,11,On Time,2024-12
+1.44,1,Very Heavy,Long,Senior,3,Thursday,3,Minor,2024-03
+2.61,1,Heavy,Very Long,Junior,5,Friday,22,Moderate,2025-05
+0.73,0,Medium,Medium,Expert,8,Thursday,21,On Time,2025-08
+0.06,0,Heavy,Low,Mid,2,Saturday,4,On Time,2024-02
+0.79,1,Heavy,Medium,Junior,6,Tuesday,9,Moderate,2024-06
+1.77,1,Heavy,Very Long,Junior,12,Sunday,22,Minor,2025-12
+0.2,1,Light,Low,Mid,4,Saturday,0,Severe,2024-04
+1.18,1,Heavy,Very Long,Senior,11,Thursday,0,Minor,2025-11
+1.18,0,Light,Long,Junior,12,Thursday,11,On Time,2025-12
+1.3,0,Very Heavy,Long,Mid,8,Wednesday,22,On Time,2024-08
+0.9,1,Light,Long,Senior,6,Monday,18,Severe,2025-06
+0.1,1,Medium,Low,Mid,5,Friday,15,Minor,2024-05
+2.23,1,Light,Very Long,Mid,8,Saturday,17,Minor,2024-08
+0.58,0,Medium,Medium,Junior,1,Saturday,22,On Time,2025-01
+0.14,0,Heavy,Low,Senior,3,Monday,19,On Time,2024-03
+0.12,1,Heavy,Low,Senior,3,Wednesday,13,Moderate,2025-03
+0.62,1,Very Heavy,Low,Junior,2,Wednesday,9,Severe,2025-02
+0.71,0,Very Heavy,Medium,Expert,4,Friday,21,On Time,2024-04
+2.51,0,Heavy,Very Long,Mid,12,Saturday,1,On Time,2024-12
+1.03,0,Medium,Medium,Mid,10,Thursday,2,On Time,2025-10
+0.8,0,Heavy,Medium,Junior,12,Monday,19,On Time,2025-12
+1.63,1,Light,Very Long,Senior,9,Monday,7,Minor,2025-09
+1.05,1,Heavy,Long,Senior,9,Tuesday,16,Moderate,2024-09
+1.35,1,Very Heavy,Long,Senior,10,Friday,3,Minor,2025-10
+1.21,1,Very Heavy,Medium,Junior,11,Thursday,9,Minor,2024-11
+1.62,1,Light,Very Long,Mid,7,Tuesday,11,Severe,2025-07
+1.21,1,Heavy,Very Long,Expert,8,Monday,6,Minor,2025-08
+1.61,0,Very Heavy,Long,Junior,3,Monday,2,On Time,2024-03
+2.55,1,Light,Very Long,Mid,3,Tuesday,2,Severe,2025-03
+1.7,1,Light,Long,Junior,7,Sunday,11,Moderate,2025-07
+2.64,1,Medium,Very Long,Mid,3,Sunday,7,Moderate,2024-03
+0.82,1,Medium,Long,Junior,12,Sunday,7,Severe,2024-12
+0.73,1,Very Heavy,Medium,Junior,9,Sunday,18,Minor,2024-09
+0.52,1,Medium,Low,Junior,4,Thursday,7,Minor,2025-04
+1.12,1,Very Heavy,Medium,Mid,5,Friday,2,Moderate,2024-05
+0.22,1,Light,Low,Mid,5,Friday,16,Minor,2025-05
+0.4,1,Medium,Low,Junior,1,Wednesday,13,Severe,2025-01
+1.63,0,Heavy,Very Long,Senior,12,Wednesday,4,On Time,2024-12
+2.64,1,Heavy,Very Long,Mid,1,Friday,9,Minor,2026-01
+0.15,1,Heavy,Low,Junior,6,Saturday,14,Severe,2025-06
+1.06,1,Heavy,Medium,Mid,1,Sunday,6,Minor,2025-01
+0.49,1,Light,Low,Junior,8,Thursday,10,Moderate,2024-08
+0.13,1,Light,Low,Junior,9,Saturday,4,Moderate,2024-09
+1.21,0,Light,Long,Senior,7,Wednesday,5,On Time,2024-07
+0.69,1,Light,Medium,Mid,9,Thursday,5,Moderate,2024-09
+1.48,1,Very Heavy,Long,Junior,8,Saturday,22,Severe,2025-08
+0.28,1,Medium,Low,Mid,8,Friday,22,Minor,2024-08
+1.8,0,Medium,Very Long,Junior,10,Friday,4,On Time,2024-10
+0.31,1,Very Heavy,Low,Junior,1,Tuesday,18,Minor,2024-01
+0.64,1,Medium,Medium,Expert,9,Monday,22,Minor,2025-09
+0.09,1,Medium,Low,Junior,7,Saturday,1,Minor,2024-07
+0.11,1,Heavy,Low,Junior,1,Sunday,15,Moderate,2024-01
+1.05,1,Medium,Long,Senior,10,Tuesday,23,Minor,2025-10
+1.06,1,Light,Medium,Senior,11,Wednesday,13,Moderate,2025-11
+0.64,1,Heavy,Medium,Expert,6,Thursday,22,Minor,2025-06
+2.52,0,Light,Very Long,Expert,12,Wednesday,20,On Time,2025-12
+0.13,1,Very Heavy,Low,Expert,2,Thursday,1,Moderate,2025-02
+2.12,0,Very Heavy,Very Long,Mid,8,Tuesday,5,On Time,2025-08
+0.86,1,Medium,Medium,Junior,3,Monday,14,Moderate,2024-03
+0.54,0,Very Heavy,Low,Mid,8,Friday,21,On Time,2024-08
+0.84,1,Light,Medium,Junior,11,Friday,10,Minor,2024-11
+0.2,1,Light,Low,Expert,5,Sunday,22,Minor,2024-05
+2.33,1,Heavy,Very Long,Junior,4,Monday,21,Minor,2025-04
+1.72,1,Very Heavy,Very Long,Senior,1,Thursday,23,Minor,2025-01
+1.56,0,Medium,Very Long,Junior,5,Friday,15,On Time,2024-05
+0.71,1,Heavy,Medium,Junior,8,Friday,3,Minor,2024-08
+0.31,1,Light,Low,Junior,2,Sunday,23,Minor,2025-02
+2.14,0,Heavy,Very Long,Senior,2,Saturday,15,On Time,2024-02
+0.09,1,Light,Low,Mid,9,Thursday,5,Minor,2024-09
+1.17,1,Heavy,Long,Expert,1,Sunday,5,Moderate,2024-01
+1.04,0,Very Heavy,Long,Expert,2,Saturday,11,On Time,2025-02
+1.75,1,Light,Long,Mid,3,Monday,17,Minor,2024-03
+1.17,0,Very Heavy,Medium,Expert,4,Friday,13,On Time,2024-04
+0.31,0,Very Heavy,Low,Senior,6,Saturday,1,On Time,2024-06
+1.43,1,Very Heavy,Long,Senior,1,Tuesday,7,Minor,2025-01
+0.53,1,Medium,Low,Senior,7,Wednesday,20,Minor,2024-07
+1.25,0,Light,Long,Mid,9,Monday,0,On Time,2025-09
+0.58,1,Light,Low,Junior,2,Wednesday,6,Minor,2025-02
+0.64,1,Medium,Medium,Mid,1,Monday,19,Minor,2025-01
+0.79,1,Light,Medium,Expert,10,Wednesday,11,Moderate,2025-10
+0.65,0,Heavy,Medium,Expert,5,Wednesday,8,On Time,2025-05
+1.28,0,Very Heavy,Long,Junior,5,Friday,16,On Time,2025-05
+1.85,1,Light,Long,Expert,11,Sunday,15,Minor,2024-11
+0.86,0,Light,Medium,Junior,4,Tuesday,12,On Time,2025-04
+2.12,1,Light,Very Long,Junior,4,Sunday,9,Moderate,2024-04
+0.52,0,Heavy,Low,Mid,2,Tuesday,19,On Time,2024-02
+0.26,0,Heavy,Low,Mid,6,Saturday,13,On Time,2024-06
+0.67,1,Heavy,Medium,Junior,12,Monday,14,Minor,2025-12
+1.46,0,Heavy,Long,Junior,7,Thursday,17,On Time,2025-07
+0.62,1,Medium,Low,Junior,6,Saturday,5,Minor,2024-06
+1.27,0,Medium,Long,Senior,9,Tuesday,13,On Time,2025-09
+1.47,0,Medium,Long,Mid,12,Saturday,6,On Time,2024-12
+0.82,1,Very Heavy,Medium,Junior,11,Wednesday,20,Minor,2024-11
+0.29,1,Medium,Low,Junior,4,Tuesday,22,Minor,2024-04
+0.25,0,Heavy,Low,Senior,12,Tuesday,3,On Time,2025-12
+0.45,1,Very Heavy,Low,Mid,11,Tuesday,14,Severe,2024-11
+0.75,0,Very Heavy,Medium,Expert,10,Monday,3,On Time,2025-10
+2.08,1,Light,Very Long,Senior,8,Sunday,22,Minor,2024-08
+1.34,0,Heavy,Medium,Senior,12,Sunday,17,On Time,2025-12
+1.45,0,Medium,Long,Senior,2,Thursday,4,On Time,2025-02
+1.18,0,Light,Long,Junior,9,Friday,11,On Time,2025-09
+0.16,1,Heavy,Low,Mid,5,Friday,13,Severe,2024-05
+0.96,1,Medium,Medium,Junior,11,Sunday,4,Minor,2024-11
+0.67,1,Heavy,Medium,Mid,4,Wednesday,16,Minor,2025-04
+1.15,0,Very Heavy,Medium,Mid,12,Wednesday,11,On Time,2024-12
+1.21,0,Medium,Long,Senior,1,Friday,18,On Time,2025-01
+0.88,1,Light,Medium,Junior,5,Tuesday,9,Moderate,2025-05
+0.49,1,Heavy,Low,Expert,5,Tuesday,5,Moderate,2025-05
+1.37,1,Light,Long,Expert,3,Sunday,9,Severe,2024-03
+1.0,0,Light,Medium,Expert,4,Thursday,2,On Time,2024-04
+1.36,0,Heavy,Long,Junior,3,Tuesday,1,On Time,2024-03
+0.89,1,Medium,Long,Expert,12,Monday,21,Severe,2025-12
+1.55,1,Heavy,Long,Mid,6,Monday,14,Minor,2024-06
+0.74,1,Light,Medium,Junior,2,Monday,15,Minor,2025-02
+1.12,1,Heavy,Medium,Senior,11,Friday,9,Minor,2024-11
+0.92,1,Medium,Long,Senior,7,Thursday,13,Moderate,2025-07
+1.71,0,Medium,Long,Expert,3,Friday,19,On Time,2025-03
+0.69,0,Light,Medium,Junior,1,Saturday,22,On Time,2024-01
+1.92,1,Heavy,Very Long,Senior,4,Tuesday,7,Minor,2024-04
+2.76,1,Light,Very Long,Junior,11,Monday,2,Moderate,2025-11
+1.95,1,Light,Very Long,Senior,1,Thursday,10,Moderate,2025-01
+0.66,0,Light,Medium,Expert,9,Friday,5,On Time,2024-09
+0.11,1,Light,Low,Senior,7,Thursday,3,Moderate,2025-07
+0.8,1,Heavy,Medium,Junior,7,Wednesday,8,Severe,2025-07
+1.21,0,Heavy,Medium,Expert,2,Saturday,21,On Time,2025-02
+0.63,1,Heavy,Low,Expert,8,Friday,6,Minor,2024-08
+1.38,1,Very Heavy,Very Long,Mid,5,Saturday,3,Moderate,2025-05
+0.85,1,Heavy,Low,Expert,5,Saturday,10,Minor,2024-05
+0.64,0,Heavy,Medium,Expert,5,Thursday,16,On Time,2024-05
+0.57,1,Light,Medium,Expert,10,Saturday,17,Severe,2025-10
+0.35,1,Medium,Low,Senior,3,Saturday,20,Minor,2024-03
+1.5,1,Light,Very Long,Senior,10,Friday,3,Minor,2024-10
+1.83,1,Light,Very Long,Expert,3,Thursday,22,Minor,2025-03
+0.48,1,Light,Medium,Senior,8,Tuesday,5,Moderate,2025-08
+1.73,1,Heavy,Long,Expert,4,Monday,2,Severe,2024-04
+0.75,0,Heavy,Medium,Expert,9,Saturday,6,On Time,2024-09
+0.09,0,Medium,Low,Mid,2,Thursday,7,On Time,2024-02
+1.16,1,Heavy,Medium,Mid,2,Saturday,15,Minor,2024-02
+0.6,0,Heavy,Medium,Expert,5,Thursday,22,On Time,2025-05
+1.51,1,Light,Long,Expert,11,Thursday,21,Severe,2024-11
+0.9,1,Light,Medium,Junior,5,Saturday,6,Minor,2024-05
+0.73,1,Medium,Medium,Junior,3,Monday,12,Severe,2025-03
+0.31,0,Heavy,Low,Expert,8,Sunday,20,On Time,2024-08
+1.31,0,Medium,Long,Senior,2,Wednesday,23,On Time,2024-02
+1.69,1,Heavy,Very Long,Mid,12,Monday,8,Moderate,2025-12
+0.64,1,Medium,Medium,Mid,1,Tuesday,20,Moderate,2024-01
+1.78,0,Medium,Very Long,Junior,2,Monday,8,On Time,2024-02
+0.1,1,Medium,Low,Senior,1,Sunday,16,Minor,2025-01
+1.09,0,Heavy,Long,Expert,11,Saturday,2,On Time,2025-11
+0.15,1,Heavy,Low,Mid,6,Sunday,18,Minor,2024-06
+0.45,1,Light,Low,Junior,6,Sunday,18,Minor,2024-06
+1.35,0,Medium,Long,Expert,1,Friday,9,On Time,2025-01
+0.62,0,Light,Medium,Mid,10,Friday,21,On Time,2025-10
+1.0,0,Heavy,Medium,Senior,6,Tuesday,0,On Time,2025-06
+0.07,1,Light,Low,Senior,10,Friday,6,Moderate,2025-10
+1.62,1,Very Heavy,Very Long,Junior,9,Monday,23,Moderate,2025-09
+0.23,0,Very Heavy,Low,Senior,12,Monday,19,On Time,2024-12
+0.8,1,Very Heavy,Medium,Senior,11,Tuesday,11,Minor,2025-11
+0.61,0,Heavy,Medium,Expert,1,Tuesday,6,On Time,2024-01
+0.73,1,Light,Medium,Expert,11,Saturday,14,Minor,2024-11
+0.11,1,Light,Low,Junior,10,Thursday,22,Minor,2024-10
+1.5,1,Heavy,Long,Junior,7,Friday,16,Minor,2024-07
+1.54,0,Heavy,Long,Mid,11,Saturday,23,On Time,2025-11
+0.88,1,Heavy,Medium,Senior,10,Wednesday,5,Severe,2024-10
+1.17,1,Light,Long,Expert,2,Wednesday,22,Minor,2024-02
+0.99,1,Very Heavy,Medium,Expert,1,Thursday,6,Severe,2026-01
+0.3,0,Light,Low,Junior,11,Tuesday,18,On Time,2025-11
+1.42,0,Medium,Long,Mid,7,Friday,19,On Time,2024-07
+1.41,1,Light,Long,Mid,7,Sunday,14,Moderate,2025-07
+1.17,0,Heavy,Medium,Senior,12,Monday,11,On Time,2024-12
+2.02,1,Heavy,Very Long,Junior,1,Friday,8,Moderate,2025-01
+0.15,1,Medium,Low,Junior,4,Saturday,4,Minor,2025-04
+2.55,1,Light,Very Long,Expert,4,Wednesday,19,Minor,2025-04
+0.7,1,Heavy,Medium,Expert,11,Saturday,5,Minor,2024-11
+1.84,0,Heavy,Very Long,Mid,12,Wednesday,9,On Time,2024-12
+1.8,0,Heavy,Long,Mid,7,Thursday,21,On Time,2024-07
+1.51,0,Light,Very Long,Junior,11,Monday,8,On Time,2024-11
+0.81,0,Heavy,Low,Senior,8,Saturday,0,On Time,2024-08
+1.14,0,Heavy,Long,Mid,5,Monday,22,On Time,2024-05
+0.65,1,Heavy,Medium,Senior,5,Sunday,3,Minor,2025-05
+0.93,1,Medium,Long,Expert,1,Friday,22,Minor,2025-01
+0.12,0,Light,Low,Mid,1,Friday,23,On Time,2024-01
+1.45,1,Very Heavy,Very Long,Mid,11,Saturday,14,Minor,2024-11
+0.73,1,Very Heavy,Medium,Expert,6,Thursday,19,Minor,2024-06
+1.47,1,Heavy,Long,Senior,4,Sunday,10,Moderate,2025-04
+1.54,1,Very Heavy,Long,Expert,12,Friday,16,Moderate,2025-12
+1.01,0,Light,Medium,Junior,6,Tuesday,12,On Time,2024-06
+0.1,1,Heavy,Low,Junior,8,Monday,1,Moderate,2024-08
+0.2,0,Light,Low,Senior,1,Saturday,2,On Time,2025-01
+1.95,0,Light,Long,Senior,7,Thursday,17,On Time,2025-07
+0.68,0,Light,Medium,Senior,2,Tuesday,14,On Time,2024-02
+0.8,0,Medium,Medium,Mid,5,Tuesday,12,On Time,2024-05
+0.56,0,Heavy,Low,Senior,12,Saturday,10,On Time,2025-12
+0.93,0,Light,Medium,Mid,11,Sunday,1,On Time,2025-11
+0.93,0,Light,Medium,Expert,3,Wednesday,1,On Time,2025-03
+1.77,1,Light,Very Long,Mid,4,Saturday,9,Minor,2024-04
+1.02,0,Light,Medium,Junior,7,Friday,11,On Time,2024-07
+1.33,0,Heavy,Medium,Mid,2,Monday,0,On Time,2024-02
+1.29,1,Heavy,Medium,Junior,8,Thursday,6,Moderate,2024-08
+1.01,0,Medium,Medium,Junior,11,Monday,15,On Time,2025-11
+1.96,1,Very Heavy,Very Long,Junior,4,Monday,7,Minor,2024-04
+1.85,0,Heavy,Very Long,Senior,9,Sunday,10,On Time,2024-09
+0.76,0,Medium,Medium,Mid,10,Friday,5,On Time,2024-10
+1.19,1,Very Heavy,Medium,Mid,4,Monday,5,Minor,2024-04
+0.26,1,Light,Low,Junior,1,Wednesday,20,Minor,2025-01
+2.48,1,Very Heavy,Very Long,Mid,12,Wednesday,16,Moderate,2024-12
+0.24,0,Very Heavy,Low,Expert,10,Saturday,17,On Time,2024-10
+0.77,1,Light,Medium,Junior,4,Thursday,22,Severe,2024-04
+0.83,1,Light,Long,Junior,3,Monday,13,Severe,2025-03
+0.28,1,Heavy,Low,Senior,9,Wednesday,18,Minor,2025-09
+0.43,0,Heavy,Low,Mid,12,Tuesday,9,On Time,2025-12
+1.25,1,Medium,Long,Expert,4,Friday,19,Severe,2024-04
+0.71,1,Medium,Medium,Senior,11,Sunday,3,Severe,2025-11
+2.46,0,Medium,Very Long,Junior,8,Tuesday,7,On Time,2024-08
+0.57,0,Very Heavy,Medium,Senior,12,Saturday,11,On Time,2025-12
+0.35,1,Heavy,Low,Mid,5,Thursday,19,Moderate,2025-05
+0.26,1,Medium,Low,Senior,9,Friday,7,Moderate,2025-09
+2.19,0,Light,Very Long,Expert,5,Saturday,9,On Time,2025-05
+1.51,1,Light,Very Long,Junior,12,Thursday,20,Severe,2024-12
+2.43,1,Light,Very Long,Junior,10,Wednesday,22,Moderate,2025-10
+1.28,0,Heavy,Long,Junior,4,Tuesday,0,On Time,2025-04
+1.45,0,Light,Long,Expert,11,Wednesday,13,On Time,2024-11
+0.93,0,Very Heavy,Medium,Mid,2,Wednesday,23,On Time,2025-02
+0.26,1,Heavy,Low,Junior,9,Thursday,1,Minor,2025-09
+1.14,1,Heavy,Medium,Mid,7,Wednesday,23,Moderate,2024-07
+0.24,1,Heavy,Low,Mid,2,Sunday,12,Severe,2024-02
+1.03,0,Light,Medium,Junior,9,Saturday,19,On Time,2025-09
+0.1,0,Light,Low,Junior,4,Tuesday,23,On Time,2024-04
+2.78,1,Medium,Very Long,Mid,10,Monday,3,Minor,2025-10
+2.84,0,Heavy,Very Long,Mid,2,Monday,1,On Time,2024-02
+2.31,1,Heavy,Very Long,Mid,9,Friday,2,Minor,2024-09
+2.4,0,Medium,Very Long,Mid,8,Saturday,23,On Time,2024-08
+1.76,1,Light,Very Long,Expert,3,Saturday,19,Minor,2025-03
+2.92,0,Heavy,Very Long,Mid,11,Saturday,16,On Time,2025-11
+2.89,1,Very Heavy,Very Long,Mid,6,Monday,20,Moderate,2025-06
+0.33,0,Very Heavy,Low,Senior,5,Friday,23,On Time,2025-05
+0.65,0,Heavy,Medium,Expert,5,Saturday,18,On Time,2024-05
+2.67,0,Light,Very Long,Mid,3,Friday,11,On Time,2025-03
+2.09,0,Light,Long,Mid,12,Thursday,11,On Time,2024-12
+2.13,0,Medium,Very Long,Senior,9,Thursday,1,On Time,2025-09
+1.09,0,Very Heavy,Long,Mid,11,Tuesday,0,On Time,2024-11
+0.63,0,Heavy,Medium,Junior,7,Wednesday,21,On Time,2024-07
+1.08,1,Medium,Long,Junior,12,Monday,21,Severe,2025-12
+0.5,0,Heavy,Low,Senior,12,Sunday,14,On Time,2025-12
+1.32,0,Heavy,Long,Senior,8,Thursday,1,On Time,2025-08
+0.85,1,Heavy,Medium,Mid,3,Saturday,20,Minor,2025-03
+0.94,1,Heavy,Medium,Junior,5,Tuesday,23,Minor,2024-05
+1.35,1,Medium,Medium,Mid,6,Friday,17,Moderate,2024-06
+0.58,1,Light,Medium,Junior,12,Monday,22,Moderate,2025-12
+0.3,1,Light,Low,Expert,4,Tuesday,10,Severe,2025-04
+0.8,0,Very Heavy,Medium,Junior,2,Monday,2,On Time,2025-02
+1.98,0,Heavy,Very Long,Mid,2,Sunday,12,On Time,2025-02
+0.53,1,Very Heavy,Medium,Mid,1,Monday,11,Moderate,2024-01
+2.09,1,Very Heavy,Very Long,Expert,8,Tuesday,22,Severe,2024-08
+1.66,0,Light,Long,Mid,9,Wednesday,21,On Time,2025-09
+1.22,0,Very Heavy,Long,Senior,7,Tuesday,2,On Time,2024-07
+0.31,0,Light,Low,Mid,5,Thursday,19,On Time,2024-05
+2.45,1,Light,Very Long,Junior,9,Sunday,14,Minor,2024-09
+0.27,0,Light,Low,Expert,12,Wednesday,20,On Time,2024-12
+0.79,0,Medium,Medium,Junior,11,Wednesday,13,On Time,2024-11
+1.38,1,Medium,Long,Mid,7,Friday,20,Minor,2025-07
+0.41,1,Heavy,Low,Junior,7,Monday,1,Minor,2024-07
+1.0,1,Medium,Long,Junior,7,Friday,17,Minor,2025-07
+1.63,1,Medium,Very Long,Mid,8,Thursday,12,Moderate,2024-08
+1.27,1,Heavy,Long,Mid,8,Tuesday,1,Moderate,2024-08
+1.34,1,Heavy,Long,Senior,4,Monday,5,Moderate,2024-04
+0.71,0,Light,Medium,Expert,2,Sunday,14,On Time,2024-02
+0.72,1,Very Heavy,Medium,Junior,1,Friday,1,Minor,2025-01
+0.68,1,Light,Low,Senior,1,Sunday,8,Minor,2025-01
+1.11,0,Light,Long,Mid,2,Thursday,11,On Time,2024-02
+1.98,0,Heavy,Very Long,Expert,3,Wednesday,2,On Time,2024-03
+0.9,1,Heavy,Medium,Senior,10,Friday,23,Minor,2025-10
+0.25,0,Medium,Low,Mid,7,Monday,22,On Time,2024-07
+0.64,1,Light,Low,Mid,1,Friday,5,Severe,2024-01
+0.17,0,Heavy,Low,Mid,3,Saturday,4,On Time,2024-03
+0.73,1,Very Heavy,Medium,Expert,8,Tuesday,0,Severe,2025-08
+1.86,0,Light,Very Long,Mid,4,Tuesday,16,On Time,2025-04
+2.85,1,Very Heavy,Very Long,Expert,2,Wednesday,17,Minor,2025-02
+1.61,1,Very Heavy,Long,Mid,8,Saturday,15,Severe,2025-08
+0.64,0,Medium,Low,Junior,4,Friday,0,On Time,2024-04
+0.56,1,Heavy,Medium,Senior,10,Wednesday,3,Minor,2024-10
+1.46,0,Medium,Very Long,Mid,6,Tuesday,4,On Time,2024-06
+1.09,1,Light,Long,Junior,10,Wednesday,22,Minor,2024-10
+1.66,0,Light,Very Long,Expert,7,Tuesday,8,On Time,2025-07
+0.18,1,Medium,Low,Expert,8,Saturday,23,Minor,2025-08
+1.25,1,Medium,Long,Junior,11,Saturday,11,Minor,2024-11
+1.78,1,Very Heavy,Long,Senior,10,Saturday,10,Minor,2025-10
+1.87,1,Medium,Very Long,Senior,9,Thursday,4,Minor,2025-09
+0.68,1,Heavy,Medium,Mid,2,Monday,9,Severe,2024-02
+1.07,1,Medium,Long,Senior,11,Wednesday,3,Moderate,2025-11
+0.9,1,Heavy,Medium,Mid,5,Wednesday,7,Minor,2025-05
+0.77,1,Light,Low,Mid,10,Saturday,13,Severe,2024-10
+0.25,1,Heavy,Low,Senior,4,Sunday,15,Minor,2025-04
+0.9,1,Very Heavy,Medium,Mid,8,Sunday,15,Severe,2025-08
+1.51,0,Very Heavy,Very Long,Expert,1,Saturday,22,On Time,2024-01
+0.49,1,Medium,Low,Mid,1,Friday,15,Minor,2025-01
+2.04,0,Heavy,Very Long,Senior,4,Thursday,11,On Time,2025-04
+0.97,1,Light,Medium,Expert,4,Monday,4,Minor,2024-04
+1.9,1,Light,Very Long,Mid,7,Monday,3,Minor,2025-07
+0.92,1,Light,Long,Junior,6,Wednesday,18,Minor,2025-06
+0.99,0,Light,Long,Senior,8,Thursday,5,On Time,2025-08
+2.21,0,Medium,Very Long,Expert,7,Saturday,21,On Time,2025-07
+0.53,1,Medium,Low,Junior,8,Saturday,6,Minor,2024-08
+1.52,0,Light,Long,Senior,5,Friday,4,On Time,2025-05
+0.77,1,Heavy,Medium,Expert,1,Friday,15,Minor,2024-01
+1.25,0,Very Heavy,Very Long,Junior,4,Wednesday,10,On Time,2025-04
+0.56,0,Medium,Low,Expert,5,Sunday,0,On Time,2025-05
+0.77,0,Light,Medium,Junior,3,Wednesday,2,On Time,2024-03
+2.14,1,Heavy,Very Long,Mid,6,Monday,14,Moderate,2025-06
+1.56,0,Heavy,Very Long,Mid,2,Monday,9,On Time,2024-02
+1.47,1,Heavy,Very Long,Junior,9,Saturday,5,Moderate,2024-09
+0.06,1,Heavy,Low,Mid,10,Friday,13,Minor,2025-10
+0.16,1,Medium,Low,Mid,1,Monday,10,Severe,2025-01
+0.86,0,Very Heavy,Medium,Junior,5,Wednesday,11,On Time,2025-05
+0.64,1,Heavy,Low,Mid,3,Wednesday,20,Minor,2025-03
+1.91,1,Medium,Very Long,Senior,8,Tuesday,1,Severe,2024-08
+1.23,0,Medium,Long,Mid,11,Saturday,12,On Time,2025-11
+0.61,1,Heavy,Medium,Mid,11,Sunday,5,Moderate,2025-11
+1.65,1,Light,Long,Mid,10,Sunday,4,Moderate,2025-10
+1.73,1,Medium,Long,Mid,8,Tuesday,11,Moderate,2025-08
+1.51,1,Very Heavy,Long,Junior,2,Monday,6,Severe,2024-02
+1.29,1,Very Heavy,Very Long,Junior,7,Thursday,22,Moderate,2024-07
+0.29,1,Light,Low,Senior,11,Saturday,15,Minor,2025-11
+0.73,1,Light,Medium,Junior,5,Thursday,22,Severe,2025-05
+0.16,1,Light,Low,Senior,8,Tuesday,8,Minor,2025-08
+0.61,0,Heavy,Medium,Mid,12,Thursday,0,On Time,2025-12
+1.58,1,Light,Very Long,Mid,8,Sunday,2,Severe,2024-08
+0.13,1,Light,Low,Junior,7,Friday,19,Moderate,2024-07
+2.43,1,Medium,Very Long,Mid,9,Sunday,13,Minor,2025-09
+1.09,1,Light,Long,Expert,6,Sunday,18,Severe,2025-06
+0.93,1,Heavy,Medium,Junior,11,Friday,2,Severe,2025-11
+1.86,0,Heavy,Long,Expert,6,Friday,9,On Time,2025-06
+0.51,1,Heavy,Medium,Junior,8,Friday,3,Minor,2024-08
+0.56,0,Heavy,Low,Mid,4,Thursday,2,On Time,2024-04
+0.25,0,Very Heavy,Low,Junior,3,Tuesday,15,On Time,2024-03
+1.92,1,Very Heavy,Very Long,Junior,7,Saturday,22,Moderate,2024-07
+2.49,0,Very Heavy,Very Long,Junior,5,Friday,3,On Time,2024-05
+2.04,1,Medium,Very Long,Expert,2,Monday,11,Severe,2025-02
+0.83,1,Heavy,Medium,Expert,9,Tuesday,3,Severe,2024-09
+1.19,1,Very Heavy,Long,Senior,1,Friday,23,Minor,2025-01
+0.29,0,Light,Low,Senior,7,Saturday,23,On Time,2025-07
+0.17,1,Very Heavy,Low,Senior,7,Tuesday,19,Minor,2025-07
+1.58,1,Medium,Long,Mid,12,Thursday,1,Minor,2025-12
+0.23,1,Very Heavy,Low,Senior,4,Thursday,3,Minor,2025-04
+1.86,0,Very Heavy,Very Long,Mid,2,Sunday,6,On Time,2025-02
+1.74,0,Light,Very Long,Junior,6,Saturday,5,On Time,2024-06
+2.07,0,Medium,Very Long,Junior,4,Tuesday,20,On Time,2025-04
+0.1,0,Light,Low,Senior,8,Thursday,13,On Time,2024-08
+1.6,1,Medium,Long,Junior,9,Monday,10,Moderate,2025-09
+0.53,1,Very Heavy,Medium,Junior,6,Saturday,8,Minor,2024-06
+0.27,0,Light,Low,Mid,11,Monday,22,On Time,2025-11
+0.99,1,Light,Long,Expert,6,Friday,21,Moderate,2025-06
+2.16,0,Light,Very Long,Senior,9,Tuesday,23,On Time,2024-09
+0.57,0,Medium,Medium,Senior,2,Friday,0,On Time,2025-02
+2.21,1,Light,Very Long,Junior,6,Monday,5,Minor,2025-06
+0.48,0,Heavy,Low,Expert,10,Saturday,10,On Time,2024-10
+1.53,1,Very Heavy,Long,Mid,12,Sunday,20,Severe,2024-12
+0.54,0,Heavy,Low,Senior,8,Monday,13,On Time,2025-08
+1.44,1,Light,Long,Junior,4,Sunday,3,Minor,2024-04
+0.07,1,Very Heavy,Low,Expert,4,Monday,17,Minor,2024-04
+1.45,1,Heavy,Long,Junior,12,Saturday,0,Minor,2025-12
+0.41,1,Heavy,Low,Mid,12,Friday,23,Severe,2024-12
+1.46,0,Light,Long,Junior,5,Friday,14,On Time,2025-05
+0.09,1,Medium,Low,Mid,11,Tuesday,0,Moderate,2025-11
+1.46,0,Light,Long,Expert,6,Saturday,4,On Time,2025-06
+1.43,1,Light,Very Long,Junior,4,Saturday,22,Moderate,2024-04
+1.05,1,Heavy,Medium,Senior,7,Tuesday,16,Moderate,2024-07
+0.9,0,Medium,Medium,Mid,10,Thursday,2,On Time,2024-10
+1.07,1,Medium,Long,Expert,8,Friday,0,Severe,2024-08
+2.18,1,Heavy,Very Long,Senior,7,Sunday,11,Minor,2024-07
+2.08,0,Very Heavy,Very Long,Junior,5,Saturday,3,On Time,2024-05
+1.47,0,Light,Very Long,Expert,7,Wednesday,12,On Time,2025-07
+0.91,1,Heavy,Long,Junior,5,Tuesday,15,Minor,2025-05
+1.94,1,Medium,Long,Expert,6,Monday,6,Minor,2025-06
+2.61,1,Heavy,Very Long,Mid,2,Wednesday,6,Severe,2024-02
+1.94,1,Very Heavy,Very Long,Senior,2,Monday,14,Severe,2024-02
+1.02,1,Light,Long,Mid,5,Saturday,22,Severe,2024-05
+0.94,1,Very Heavy,Medium,Junior,1,Sunday,19,Moderate,2024-01
+2.31,1,Very Heavy,Very Long,Expert,12,Sunday,18,Moderate,2024-12
+0.88,1,Heavy,Long,Mid,9,Friday,4,Minor,2024-09
+0.5,1,Medium,Low,Mid,1,Thursday,16,Minor,2025-01
+0.63,1,Light,Low,Mid,12,Friday,2,Moderate,2025-12
+0.54,1,Light,Medium,Expert,7,Thursday,6,Minor,2024-07
+1.22,0,Light,Long,Mid,10,Friday,12,On Time,2024-10
+1.27,0,Very Heavy,Long,Mid,5,Friday,5,On Time,2024-05
+2.04,0,Heavy,Very Long,Mid,3,Sunday,15,On Time,2025-03
+1.14,0,Heavy,Medium,Expert,5,Wednesday,12,On Time,2025-05
+1.33,1,Very Heavy,Long,Senior,2,Wednesday,11,Minor,2025-02
+1.09,0,Light,Medium,Senior,9,Wednesday,17,On Time,2024-09
+0.22,1,Light,Low,Expert,9,Monday,16,Severe,2024-09
+1.33,0,Very Heavy,Long,Expert,12,Thursday,7,On Time,2024-12
+0.88,0,Heavy,Medium,Expert,8,Thursday,15,On Time,2025-08
+1.15,0,Medium,Long,Senior,12,Monday,13,On Time,2024-12
+2.06,0,Very Heavy,Very Long,Junior,3,Saturday,13,On Time,2024-03
+1.18,0,Very Heavy,Medium,Junior,6,Saturday,0,On Time,2024-06
+1.49,1,Medium,Long,Senior,2,Wednesday,13,Minor,2025-02
+2.66,1,Light,Very Long,Junior,11,Wednesday,1,Minor,2024-11
+2.21,1,Very Heavy,Very Long,Junior,10,Sunday,18,Moderate,2024-10
+1.81,0,Medium,Long,Senior,4,Tuesday,8,On Time,2025-04
+0.22,1,Very Heavy,Low,Expert,8,Thursday,2,Minor,2024-08
+1.55,1,Heavy,Very Long,Junior,2,Tuesday,16,Minor,2025-02
+0.13,1,Heavy,Low,Senior,2,Sunday,3,Minor,2024-02
+0.93,1,Light,Medium,Expert,4,Wednesday,6,Minor,2024-04
+1.33,1,Light,Long,Junior,11,Wednesday,15,Moderate,2024-11
+0.5,0,Very Heavy,Low,Expert,5,Wednesday,3,On Time,2024-05
+0.39,0,Very Heavy,Low,Expert,11,Monday,20,On Time,2025-11
+2.37,0,Heavy,Very Long,Junior,7,Wednesday,16,On Time,2025-07
+0.51,1,Very Heavy,Medium,Mid,7,Monday,6,Moderate,2024-07
+0.13,0,Heavy,Low,Expert,3,Friday,19,On Time,2025-03
+2.14,0,Light,Very Long,Junior,5,Saturday,20,On Time,2025-05
+1.26,0,Heavy,Long,Expert,1,Friday,19,On Time,2025-01
+0.99,0,Very Heavy,Long,Mid,1,Tuesday,15,On Time,2024-01
+0.16,0,Light,Low,Expert,4,Friday,20,On Time,2025-04
+0.46,1,Heavy,Low,Junior,1,Thursday,0,Moderate,2024-01
+0.28,0,Medium,Low,Mid,1,Monday,23,On Time,2024-01
+1.58,1,Light,Very Long,Senior,3,Tuesday,1,Moderate,2025-03
+1.58,1,Very Heavy,Very Long,Mid,8,Wednesday,21,Minor,2024-08
+2.15,1,Light,Very Long,Junior,6,Sunday,22,Minor,2025-06
+2.44,0,Very Heavy,Very Long,Junior,10,Friday,23,On Time,2024-10
+0.4,1,Very Heavy,Low,Mid,10,Wednesday,12,Minor,2024-10
+1.59,1,Heavy,Long,Expert,10,Monday,12,Moderate,2024-10
+1.48,1,Heavy,Very Long,Expert,1,Sunday,15,Severe,2024-01
+0.96,1,Light,Long,Mid,4,Monday,8,Severe,2024-04
+1.14,1,Heavy,Long,Senior,8,Tuesday,5,Moderate,2024-08
+0.33,1,Light,Low,Junior,12,Monday,20,Moderate,2024-12
+1.71,1,Heavy,Long,Expert,12,Monday,18,Minor,2025-12
+1.44,1,Medium,Long,Junior,9,Monday,22,Severe,2024-09
+0.06,1,Heavy,Low,Junior,7,Monday,9,Minor,2024-07
+0.52,1,Heavy,Low,Junior,9,Thursday,0,Minor,2024-09
+1.37,0,Heavy,Long,Senior,7,Tuesday,22,On Time,2024-07
+0.7,1,Light,Medium,Senior,4,Wednesday,4,Moderate,2025-04
+0.08,1,Heavy,Low,Mid,10,Tuesday,0,Minor,2025-10
+1.58,1,Medium,Long,Junior,9,Wednesday,4,Severe,2024-09
+1.18,1,Heavy,Long,Senior,2,Sunday,1,Severe,2024-02
+1.59,1,Very Heavy,Very Long,Junior,11,Friday,14,Minor,2024-11
+1.01,1,Very Heavy,Medium,Expert,2,Monday,7,Moderate,2025-02
+0.79,0,Light,Medium,Expert,12,Saturday,14,On Time,2025-12
+1.29,0,Medium,Medium,Junior,6,Tuesday,21,On Time,2024-06
+1.87,1,Light,Very Long,Expert,3,Monday,7,Moderate,2024-03
+0.13,0,Heavy,Low,Mid,5,Wednesday,18,On Time,2024-05
+0.94,1,Light,Medium,Expert,3,Wednesday,21,Minor,2025-03
+1.92,1,Very Heavy,Very Long,Expert,5,Sunday,6,Severe,2024-05
+2.3,1,Heavy,Very Long,Expert,7,Monday,16,Severe,2025-07
+2.49,1,Medium,Very Long,Expert,7,Saturday,4,Moderate,2024-07
+0.27,1,Heavy,Low,Junior,9,Friday,23,Minor,2025-09
+0.86,1,Heavy,Medium,Expert,4,Sunday,5,Moderate,2025-04
+2.18,0,Light,Very Long,Junior,4,Friday,4,On Time,2025-04
+1.78,1,Very Heavy,Very Long,Junior,1,Monday,13,Minor,2024-01
+1.27,1,Light,Long,Expert,11,Tuesday,5,Minor,2024-11
+0.79,1,Medium,Medium,Mid,6,Saturday,15,Moderate,2025-06
+1.92,1,Heavy,Long,Expert,11,Thursday,11,Severe,2024-11
+1.13,1,Heavy,Long,Expert,6,Saturday,0,Minor,2025-06
+0.72,1,Medium,Medium,Expert,2,Friday,23,Severe,2024-02
+0.22,1,Heavy,Low,Mid,2,Friday,23,Minor,2024-02
+0.92,1,Heavy,Medium,Mid,10,Wednesday,20,Minor,2025-10
+1.97,1,Heavy,Long,Mid,8,Friday,18,Minor,2024-08
+0.79,1,Heavy,Medium,Expert,11,Monday,9,Minor,2025-11
+1.19,1,Light,Long,Senior,1,Sunday,21,Severe,2025-01
+0.17,1,Heavy,Low,Expert,9,Tuesday,12,Moderate,2025-09
+0.54,1,Light,Low,Senior,3,Wednesday,18,Severe,2024-03
+0.57,0,Medium,Medium,Mid,6,Sunday,1,On Time,2025-06
+0.5,1,Heavy,Low,Expert,8,Thursday,8,Moderate,2025-08
+1.8,1,Very Heavy,Long,Senior,4,Saturday,15,Minor,2024-04
+0.12,1,Medium,Low,Senior,4,Tuesday,7,Moderate,2024-04
+0.67,0,Heavy,Medium,Senior,6,Sunday,2,On Time,2025-06
+1.72,1,Medium,Long,Expert,12,Saturday,3,Severe,2024-12
+1.27,1,Medium,Very Long,Expert,10,Saturday,19,Moderate,2025-10
+0.25,0,Medium,Low,Junior,7,Wednesday,23,On Time,2025-07
+0.48,0,Medium,Low,Senior,1,Saturday,1,On Time,2025-01
+0.26,0,Medium,Low,Mid,10,Saturday,1,On Time,2024-10
+1.89,1,Light,Long,Senior,1,Tuesday,6,Moderate,2024-01
+0.49,1,Very Heavy,Low,Mid,12,Sunday,19,Minor,2025-12
+2.63,0,Light,Very Long,Senior,8,Sunday,9,On Time,2025-08
+2.42,1,Light,Very Long,Expert,1,Wednesday,14,Minor,2025-01
+1.04,1,Light,Medium,Junior,9,Friday,7,Moderate,2024-09
+0.57,1,Medium,Low,Senior,2,Friday,7,Minor,2025-02
+0.15,1,Light,Low,Expert,5,Friday,8,Minor,2025-05
+1.15,1,Light,Long,Expert,2,Saturday,2,Minor,2024-02
+2.52,1,Medium,Very Long,Mid,2,Thursday,22,Minor,2024-02
+0.9,1,Very Heavy,Medium,Senior,8,Wednesday,20,Moderate,2024-08
+2.7,1,Light,Very Long,Expert,2,Wednesday,1,Moderate,2024-02
+0.36,0,Light,Low,Junior,8,Friday,12,On Time,2025-08
+0.75,0,Light,Medium,Senior,2,Thursday,15,On Time,2024-02
+2.36,1,Light,Very Long,Mid,6,Monday,10,Severe,2025-06
+0.81,1,Heavy,Medium,Expert,5,Friday,23,Minor,2024-05
+0.13,1,Light,Low,Expert,2,Tuesday,20,Minor,2024-02
+1.08,0,Heavy,Long,Mid,5,Thursday,14,On Time,2025-05
+1.22,0,Very Heavy,Long,Senior,7,Sunday,11,On Time,2025-07
+1.16,1,Medium,Long,Senior,7,Tuesday,22,Moderate,2025-07
+0.67,1,Light,Medium,Mid,3,Friday,0,Minor,2024-03
+0.81,0,Medium,Medium,Junior,4,Monday,22,On Time,2024-04
+1.06,0,Heavy,Long,Junior,12,Monday,7,On Time,2024-12
+1.4,1,Very Heavy,Very Long,Junior,11,Saturday,14,Minor,2024-11
+0.21,0,Heavy,Low,Junior,3,Thursday,6,On Time,2025-03
+1.73,0,Medium,Very Long,Expert,6,Monday,16,On Time,2024-06
+0.45,0,Light,Low,Junior,9,Friday,5,On Time,2024-09
+0.51,1,Medium,Low,Senior,12,Wednesday,10,Minor,2024-12
+1.37,1,Heavy,Long,Mid,4,Monday,8,Minor,2025-04
+1.02,1,Heavy,Long,Expert,7,Sunday,17,Minor,2024-07
+2.04,1,Light,Very Long,Expert,10,Thursday,0,Minor,2025-10
+0.88,1,Very Heavy,Medium,Mid,11,Tuesday,13,Moderate,2025-11
+0.29,0,Very Heavy,Low,Junior,10,Thursday,12,On Time,2024-10
+1.4,1,Light,Long,Mid,11,Sunday,9,Minor,2025-11
+0.69,1,Light,Medium,Mid,4,Saturday,16,Minor,2024-04
+1.56,1,Heavy,Very Long,Mid,6,Friday,11,Severe,2025-06
+0.23,1,Heavy,Low,Junior,3,Sunday,10,Moderate,2024-03
+2.03,1,Heavy,Very Long,Mid,1,Thursday,0,Severe,2026-01
+0.1,1,Very Heavy,Low,Senior,12,Saturday,17,Minor,2024-12
+1.38,0,Heavy,Long,Junior,12,Tuesday,20,On Time,2025-12
+0.28,1,Light,Low,Mid,10,Wednesday,7,Moderate,2024-10
+1.86,0,Heavy,Very Long,Expert,7,Thursday,4,On Time,2025-07
+1.58,1,Heavy,Long,Junior,11,Tuesday,17,Moderate,2025-11
+1.37,0,Very Heavy,Long,Expert,3,Tuesday,15,On Time,2025-03
+0.76,0,Heavy,Medium,Junior,9,Friday,4,On Time,2025-09
+0.53,0,Medium,Medium,Junior,10,Thursday,16,On Time,2025-10
+0.56,1,Light,Medium,Senior,11,Wednesday,11,Moderate,2024-11
+1.17,1,Heavy,Long,Junior,5,Thursday,0,Minor,2024-05
+1.54,1,Heavy,Long,Expert,3,Tuesday,5,Severe,2024-03
+1.47,1,Very Heavy,Long,Mid,5,Friday,10,Minor,2024-05
+1.08,1,Medium,Long,Junior,11,Thursday,15,Minor,2024-11
+0.84,0,Very Heavy,Medium,Expert,4,Saturday,0,On Time,2024-04
+0.62,1,Medium,Low,Junior,9,Saturday,8,Minor,2025-09
+0.64,0,Light,Low,Senior,8,Sunday,12,On Time,2024-08
+2.18,0,Light,Very Long,Mid,5,Sunday,20,On Time,2024-05
+0.76,0,Heavy,Low,Mid,2,Saturday,9,On Time,2025-02
+1.63,0,Light,Long,Senior,8,Tuesday,16,On Time,2024-08
+1.89,1,Heavy,Very Long,Mid,8,Saturday,20,Severe,2024-08
+2.3,0,Light,Very Long,Expert,7,Tuesday,21,On Time,2024-07
+0.61,1,Medium,Medium,Expert,9,Tuesday,3,Severe,2024-09
+1.83,1,Medium,Very Long,Expert,11,Monday,7,Moderate,2024-11
+2.14,1,Heavy,Very Long,Senior,6,Monday,23,Minor,2025-06
+0.68,0,Heavy,Medium,Expert,4,Tuesday,6,On Time,2025-04
+1.31,0,Heavy,Medium,Expert,7,Saturday,19,On Time,2025-07
+2.1,1,Light,Very Long,Mid,6,Saturday,22,Minor,2025-06
+0.17,0,Very Heavy,Low,Junior,2,Tuesday,13,On Time,2025-02
+0.73,0,Heavy,Medium,Senior,3,Sunday,2,On Time,2025-03
+1.36,0,Heavy,Long,Junior,4,Monday,4,On Time,2025-04
+2.35,1,Medium,Very Long,Junior,7,Saturday,2,Minor,2024-07
+1.47,1,Very Heavy,Very Long,Expert,2,Friday,21,Minor,2025-02
+0.74,1,Very Heavy,Medium,Mid,8,Thursday,15,Moderate,2025-08
+0.73,1,Heavy,Medium,Senior,9,Saturday,3,Minor,2024-09
+0.16,0,Light,Low,Junior,4,Saturday,1,On Time,2024-04
+0.65,1,Very Heavy,Medium,Senior,12,Friday,3,Minor,2025-12
+1.01,0,Very Heavy,Medium,Expert,1,Thursday,17,On Time,2025-01
+1.13,1,Heavy,Very Long,Expert,8,Monday,0,Minor,2025-08
+2.0,1,Very Heavy,Long,Senior,7,Thursday,21,Severe,2024-07
+0.65,1,Heavy,Medium,Senior,4,Wednesday,0,Severe,2025-04
+2.15,0,Very Heavy,Very Long,Mid,7,Sunday,3,On Time,2024-07
+0.61,0,Heavy,Medium,Junior,5,Sunday,5,On Time,2025-05
+0.89,1,Very Heavy,Medium,Mid,9,Sunday,3,Minor,2024-09
+2.0,1,Light,Very Long,Junior,3,Sunday,1,Minor,2025-03
+1.03,1,Very Heavy,Medium,Expert,10,Saturday,19,Minor,2024-10
+1.36,0,Light,Very Long,Junior,7,Tuesday,12,On Time,2024-07
+0.77,1,Light,Low,Junior,2,Sunday,15,Minor,2024-02
+0.95,0,Heavy,Medium,Senior,2,Wednesday,1,On Time,2024-02
+1.78,1,Medium,Long,Expert,9,Friday,15,Minor,2025-09
+0.69,1,Light,Medium,Junior,4,Saturday,15,Moderate,2025-04
+1.57,0,Heavy,Long,Junior,11,Sunday,23,On Time,2024-11
+0.09,1,Medium,Low,Mid,7,Thursday,4,Minor,2025-07
+0.22,1,Heavy,Low,Senior,12,Friday,13,Severe,2025-12
+0.82,1,Light,Medium,Junior,8,Saturday,17,Minor,2024-08
+1.34,0,Heavy,Long,Expert,10,Wednesday,0,On Time,2025-10
+0.22,1,Light,Low,Mid,3,Friday,0,Minor,2025-03
+0.87,0,Very Heavy,Medium,Mid,8,Tuesday,15,On Time,2025-08
+1.48,1,Heavy,Long,Junior,5,Sunday,3,Severe,2025-05
+1.26,1,Medium,Long,Junior,9,Wednesday,13,Severe,2025-09
+0.38,0,Heavy,Low,Expert,5,Wednesday,9,On Time,2024-05
+0.87,0,Heavy,Long,Junior,2,Thursday,21,On Time,2025-02
+0.62,0,Light,Medium,Junior,1,Saturday,10,On Time,2024-01
+2.19,1,Light,Very Long,Mid,11,Wednesday,13,Minor,2024-11
+1.7,1,Light,Very Long,Junior,4,Sunday,13,Minor,2024-04
+1.1,0,Heavy,Medium,Senior,9,Tuesday,2,On Time,2025-09
+2.63,0,Light,Very Long,Mid,12,Sunday,12,On Time,2024-12
+0.99,1,Heavy,Medium,Mid,5,Friday,3,Severe,2025-05
+0.1,1,Heavy,Low,Junior,4,Friday,15,Minor,2025-04
+1.86,1,Heavy,Very Long,Mid,8,Sunday,19,Minor,2025-08
+2.44,1,Heavy,Very Long,Mid,1,Monday,16,Minor,2024-01
+2.34,0,Heavy,Very Long,Expert,6,Monday,16,On Time,2024-06
+1.14,0,Very Heavy,Medium,Expert,10,Saturday,20,On Time,2025-10
+0.37,1,Light,Low,Senior,7,Thursday,3,Minor,2024-07
+0.35,1,Heavy,Low,Junior,10,Saturday,21,Moderate,2024-10
+0.33,1,Heavy,Low,Senior,4,Monday,16,Severe,2025-04
+1.01,1,Heavy,Medium,Senior,4,Thursday,11,Minor,2024-04
+0.33,1,Very Heavy,Low,Expert,3,Sunday,23,Moderate,2025-03
+1.08,1,Heavy,Long,Expert,7,Sunday,11,Minor,2024-07
+0.93,1,Medium,Medium,Senior,12,Monday,2,Severe,2024-12
+1.91,1,Light,Very Long,Mid,7,Wednesday,20,Minor,2024-07
+0.73,0,Light,Low,Expert,4,Sunday,17,On Time,2024-04
+1.59,0,Light,Very Long,Expert,12,Monday,4,On Time,2024-12
+1.82,1,Very Heavy,Long,Expert,11,Friday,18,Minor,2025-11
+0.84,0,Medium,Long,Mid,10,Friday,2,On Time,2025-10
+2.22,1,Heavy,Very Long,Junior,10,Saturday,22,Moderate,2024-10
+0.41,1,Medium,Low,Senior,6,Saturday,14,Minor,2024-06
+2.5,0,Heavy,Very Long,Junior,6,Thursday,14,On Time,2025-06
+1.03,1,Very Heavy,Long,Junior,11,Saturday,8,Minor,2024-11
+0.91,1,Heavy,Medium,Junior,6,Monday,23,Severe,2024-06
+1.9,1,Heavy,Very Long,Mid,2,Friday,1,Severe,2024-02
+1.18,1,Very Heavy,Long,Mid,1,Tuesday,5,Severe,2025-01
+0.88,0,Very Heavy,Medium,Senior,12,Tuesday,16,On Time,2025-12
+1.97,1,Very Heavy,Long,Mid,11,Sunday,9,Minor,2024-11
+1.24,1,Heavy,Long,Junior,4,Tuesday,23,Severe,2025-04
+0.63,0,Medium,Low,Senior,4,Saturday,0,On Time,2025-04
+1.75,1,Medium,Very Long,Expert,8,Sunday,21,Moderate,2024-08
+2.68,1,Light,Very Long,Mid,7,Tuesday,14,Moderate,2024-07
+0.66,1,Medium,Low,Mid,5,Wednesday,15,Minor,2025-05
+0.46,1,Light,Low,Expert,5,Tuesday,0,Moderate,2025-05
+1.18,1,Light,Long,Senior,9,Thursday,22,Severe,2025-09
+2.05,0,Very Heavy,Very Long,Mid,4,Sunday,11,On Time,2024-04
+1.03,1,Heavy,Long,Junior,4,Friday,12,Moderate,2025-04
+0.91,1,Heavy,Long,Mid,7,Wednesday,2,Moderate,2025-07
+2.16,1,Medium,Very Long,Mid,8,Sunday,1,Moderate,2024-08
+0.73,1,Heavy,Medium,Junior,12,Tuesday,10,Moderate,2024-12
+0.54,0,Light,Low,Expert,12,Tuesday,7,On Time,2025-12
+1.63,0,Heavy,Very Long,Junior,12,Sunday,8,On Time,2024-12
+0.91,1,Heavy,Medium,Mid,2,Wednesday,23,Moderate,2025-02
+1.46,1,Light,Long,Junior,12,Tuesday,2,Minor,2024-12
+0.12,1,Light,Low,Junior,5,Wednesday,20,Moderate,2024-05
+0.76,1,Very Heavy,Medium,Mid,4,Wednesday,11,Severe,2025-04
+2.0,0,Very Heavy,Very Long,Mid,4,Friday,6,On Time,2025-04
+0.81,0,Heavy,Low,Mid,11,Thursday,4,On Time,2025-11
+1.8,1,Heavy,Long,Senior,8,Wednesday,19,Minor,2025-08
+1.13,0,Heavy,Long,Mid,10,Tuesday,4,On Time,2024-10
+0.87,1,Heavy,Medium,Senior,12,Monday,13,Moderate,2025-12
+1.86,0,Medium,Long,Senior,2,Saturday,3,On Time,2024-02
+1.94,0,Very Heavy,Very Long,Junior,12,Wednesday,10,On Time,2025-12
+0.96,1,Medium,Long,Mid,8,Monday,19,Moderate,2024-08
+0.35,1,Heavy,Low,Junior,7,Tuesday,20,Minor,2025-07
+0.17,1,Medium,Low,Mid,10,Wednesday,1,Severe,2024-10
+2.59,0,Heavy,Very Long,Expert,10,Monday,14,On Time,2025-10
+1.24,1,Very Heavy,Very Long,Senior,3,Thursday,9,Minor,2024-03
+2.02,1,Very Heavy,Very Long,Senior,10,Thursday,5,Moderate,2025-10
+1.44,1,Very Heavy,Very Long,Expert,4,Sunday,22,Severe,2025-04
+1.59,1,Medium,Long,Junior,9,Friday,14,Minor,2025-09
+0.71,0,Medium,Medium,Junior,10,Thursday,5,On Time,2024-10
+1.38,1,Medium,Long,Expert,2,Monday,10,Moderate,2024-02
+0.16,0,Medium,Low,Expert,8,Sunday,18,On Time,2025-08
+0.49,1,Heavy,Low,Expert,10,Monday,1,Minor,2024-10
+1.85,1,Heavy,Very Long,Mid,9,Tuesday,11,Severe,2024-09
+1.91,1,Heavy,Very Long,Senior,8,Monday,6,Minor,2025-08
+0.73,0,Medium,Medium,Senior,1,Saturday,8,On Time,2024-01
+0.19,1,Light,Low,Junior,12,Thursday,17,Severe,2024-12
+1.34,1,Heavy,Long,Junior,2,Thursday,6,Minor,2024-02
+1.34,1,Very Heavy,Medium,Junior,3,Tuesday,4,Minor,2024-03
+0.57,0,Light,Low,Expert,2,Friday,10,On Time,2024-02
+0.08,1,Light,Low,Mid,3,Monday,5,Severe,2024-03
+0.39,0,Light,Low,Junior,5,Thursday,4,On Time,2024-05
+0.55,1,Light,Low,Expert,4,Thursday,8,Minor,2024-04
+1.47,0,Medium,Long,Junior,6,Saturday,19,On Time,2024-06
+0.36,1,Heavy,Low,Expert,6,Tuesday,9,Minor,2025-06
+2.44,1,Medium,Very Long,Mid,5,Saturday,23,Severe,2025-05
+1.48,1,Heavy,Very Long,Expert,10,Wednesday,16,Minor,2025-10
+0.16,1,Medium,Low,Senior,10,Sunday,11,Minor,2025-10
+1.94,1,Medium,Very Long,Junior,4,Tuesday,10,Moderate,2025-04
+1.34,1,Medium,Very Long,Mid,8,Wednesday,20,Moderate,2024-08
+1.37,1,Very Heavy,Long,Mid,5,Thursday,0,Severe,2024-05
+2.1,1,Heavy,Very Long,Mid,4,Sunday,14,Moderate,2025-04
+1.65,1,Heavy,Very Long,Senior,4,Thursday,8,Minor,2024-04
+2.25,1,Light,Very Long,Senior,12,Wednesday,14,Moderate,2024-12
+0.72,1,Very Heavy,Low,Junior,2,Wednesday,7,Severe,2025-02
+2.38,0,Light,Very Long,Senior,6,Wednesday,19,On Time,2025-06
+2.04,1,Very Heavy,Long,Junior,1,Saturday,21,Minor,2024-01
+1.61,1,Very Heavy,Long,Senior,4,Friday,6,Severe,2024-04
+0.99,1,Heavy,Medium,Senior,10,Friday,7,Minor,2024-10
+0.09,1,Medium,Low,Senior,2,Wednesday,21,Moderate,2024-02
+0.74,1,Light,Medium,Mid,12,Friday,20,Minor,2025-12
+1.31,1,Light,Very Long,Senior,7,Tuesday,10,Minor,2024-07
+1.95,1,Medium,Very Long,Mid,4,Friday,19,Moderate,2025-04
+0.66,1,Light,Medium,Expert,10,Friday,4,Minor,2024-10
+0.99,1,Light,Medium,Junior,3,Sunday,7,Moderate,2024-03
+1.9,1,Very Heavy,Very Long,Expert,12,Saturday,22,Minor,2024-12
+1.7,1,Very Heavy,Very Long,Mid,3,Thursday,7,Moderate,2024-03
+1.73,1,Heavy,Very Long,Mid,7,Wednesday,13,Minor,2024-07
+1.47,1,Light,Long,Mid,3,Tuesday,17,Minor,2025-03
+0.08,1,Very Heavy,Low,Mid,4,Monday,2,Severe,2024-04
+1.05,1,Heavy,Long,Junior,4,Wednesday,1,Moderate,2025-04
+0.87,1,Medium,Medium,Junior,2,Friday,17,Minor,2024-02
+0.69,1,Medium,Low,Senior,2,Wednesday,10,Minor,2025-02
+1.56,1,Heavy,Long,Junior,3,Monday,1,Moderate,2025-03
+1.99,0,Medium,Very Long,Expert,1,Saturday,11,On Time,2024-01
+1.21,0,Heavy,Long,Junior,7,Thursday,16,On Time,2025-07
+1.41,0,Heavy,Long,Junior,10,Saturday,5,On Time,2025-10
+1.89,1,Medium,Long,Junior,3,Monday,11,Minor,2024-03
+1.07,1,Heavy,Medium,Mid,7,Tuesday,2,Minor,2025-07
+0.18,1,Medium,Low,Senior,4,Saturday,0,Severe,2024-04
+1.83,1,Medium,Very Long,Mid,10,Saturday,10,Moderate,2025-10
+1.13,1,Heavy,Medium,Junior,7,Wednesday,3,Minor,2024-07
+1.57,0,Medium,Very Long,Senior,3,Thursday,6,On Time,2024-03
+0.72,1,Very Heavy,Medium,Junior,4,Saturday,17,Minor,2025-04
+2.54,1,Heavy,Very Long,Senior,2,Friday,1,Moderate,2024-02
+0.12,1,Light,Low,Junior,11,Tuesday,19,Minor,2025-11
+0.29,1,Light,Low,Expert,2,Thursday,5,Minor,2024-02
+0.3,1,Very Heavy,Low,Mid,9,Thursday,8,Minor,2025-09
+2.0,0,Light,Very Long,Senior,10,Saturday,0,On Time,2025-10
+0.99,1,Light,Medium,Junior,9,Thursday,4,Minor,2025-09
+0.92,0,Medium,Medium,Expert,5,Sunday,17,On Time,2025-05
+2.27,1,Light,Very Long,Mid,3,Friday,16,Minor,2025-03
+1.42,1,Light,Long,Mid,12,Wednesday,4,Severe,2025-12
+1.86,1,Heavy,Very Long,Mid,2,Sunday,14,Severe,2024-02
+0.35,0,Heavy,Low,Senior,10,Monday,12,On Time,2024-10
+1.72,0,Medium,Very Long,Mid,7,Monday,22,On Time,2025-07
+1.34,1,Medium,Very Long,Junior,5,Friday,11,Minor,2024-05
+0.53,0,Medium,Low,Junior,5,Tuesday,14,On Time,2025-05
+0.78,1,Very Heavy,Medium,Junior,12,Thursday,14,Minor,2025-12
+1.66,1,Medium,Very Long,Junior,12,Wednesday,19,Severe,2025-12
+1.96,1,Very Heavy,Very Long,Junior,6,Saturday,13,Minor,2025-06
+0.61,0,Very Heavy,Low,Junior,9,Tuesday,19,On Time,2025-09
+0.28,1,Very Heavy,Low,Senior,10,Saturday,15,Severe,2025-10
+1.31,1,Light,Long,Senior,8,Friday,13,Moderate,2024-08
+1.61,1,Heavy,Long,Senior,7,Tuesday,6,Severe,2025-07
+0.98,0,Medium,Medium,Senior,10,Friday,0,On Time,2024-10
+0.75,0,Heavy,Medium,Expert,5,Saturday,23,On Time,2025-05
+2.32,0,Medium,Very Long,Mid,10,Sunday,13,On Time,2024-10
+1.44,1,Light,Long,Senior,2,Thursday,13,Minor,2024-02
+0.14,1,Heavy,Low,Senior,6,Monday,3,Severe,2024-06
+0.54,1,Light,Low,Junior,8,Thursday,11,Moderate,2024-08
+0.92,1,Light,Long,Expert,7,Tuesday,21,Minor,2024-07
+0.6,1,Heavy,Medium,Junior,11,Friday,21,Moderate,2024-11
+0.6,1,Heavy,Low,Mid,1,Sunday,21,Moderate,2025-01
+1.62,1,Very Heavy,Very Long,Senior,2,Tuesday,3,Minor,2024-02
+0.8,0,Heavy,Low,Mid,7,Tuesday,7,On Time,2024-07
+1.22,1,Heavy,Long,Mid,10,Friday,16,Minor,2025-10
+2.32,1,Light,Very Long,Junior,2,Monday,5,Minor,2024-02
+0.97,1,Medium,Long,Senior,4,Wednesday,13,Minor,2024-04
+0.92,1,Very Heavy,Medium,Senior,8,Wednesday,7,Moderate,2024-08
+1.43,1,Light,Long,Junior,8,Saturday,3,Severe,2025-08
+0.66,1,Very Heavy,Medium,Senior,6,Thursday,6,Moderate,2025-06
+0.86,1,Heavy,Medium,Mid,4,Saturday,4,Severe,2025-04
+0.12,0,Very Heavy,Low,Expert,12,Sunday,15,On Time,2024-12
+0.33,0,Light,Low,Expert,8,Sunday,7,On Time,2025-08
+0.63,1,Medium,Low,Senior,5,Saturday,16,Severe,2025-05
+0.15,1,Light,Low,Junior,12,Sunday,6,Minor,2025-12
+0.75,0,Light,Medium,Junior,7,Friday,18,On Time,2025-07
+0.47,1,Very Heavy,Low,Junior,1,Thursday,20,Minor,2025-01
+2.64,1,Heavy,Very Long,Mid,11,Wednesday,0,Minor,2025-11
+1.91,0,Heavy,Very Long,Mid,1,Saturday,11,On Time,2024-01
+0.1,1,Heavy,Low,Junior,1,Tuesday,22,Minor,2025-01
+2.2,1,Light,Very Long,Senior,2,Saturday,2,Minor,2025-02
+1.54,1,Heavy,Long,Junior,3,Thursday,20,Minor,2025-03
+1.31,0,Very Heavy,Long,Mid,12,Wednesday,9,On Time,2025-12
+0.72,1,Heavy,Medium,Senior,11,Saturday,4,Minor,2025-11
+1.12,0,Medium,Medium,Expert,1,Friday,16,On Time,2025-01
+0.9,1,Heavy,Medium,Junior,6,Saturday,17,Minor,2024-06
+0.53,1,Medium,Low,Junior,5,Tuesday,22,Minor,2024-05
+0.1,0,Light,Low,Expert,8,Monday,0,On Time,2025-08
+2.1,1,Light,Very Long,Mid,10,Wednesday,18,Moderate,2024-10
+1.15,1,Light,Long,Senior,3,Wednesday,14,Moderate,2024-03
+0.68,0,Heavy,Medium,Expert,6,Monday,19,On Time,2025-06
+1.94,1,Medium,Very Long,Junior,4,Wednesday,17,Minor,2025-04
+0.93,0,Light,Medium,Senior,3,Sunday,0,On Time,2024-03
+1.38,1,Medium,Long,Senior,4,Monday,14,Minor,2024-04
+0.45,1,Light,Low,Expert,6,Monday,16,Minor,2024-06
+0.15,0,Heavy,Low,Mid,11,Saturday,20,On Time,2025-11
+0.9,1,Light,Long,Expert,3,Friday,11,Severe,2025-03
+1.26,1,Medium,Medium,Junior,3,Wednesday,6,Severe,2024-03
+1.89,1,Light,Very Long,Expert,2,Thursday,15,Minor,2025-02
+1.15,1,Heavy,Medium,Junior,7,Wednesday,17,Minor,2025-07
+1.49,1,Light,Long,Expert,11,Sunday,16,Moderate,2024-11
+0.1,1,Heavy,Low,Senior,1,Wednesday,11,Moderate,2025-01
+1.12,1,Heavy,Long,Senior,10,Saturday,16,Moderate,2024-10
+1.42,1,Very Heavy,Long,Expert,7,Saturday,15,Severe,2024-07
+1.81,0,Medium,Very Long,Expert,4,Tuesday,20,On Time,2024-04
+0.58,1,Medium,Low,Mid,9,Tuesday,0,Severe,2024-09
+1.03,0,Light,Long,Junior,11,Thursday,10,On Time,2025-11
+0.95,1,Medium,Long,Junior,7,Monday,3,Minor,2025-07
+1.8,1,Heavy,Long,Junior,2,Thursday,10,Severe,2025-02
+0.94,1,Medium,Medium,Junior,6,Saturday,22,Minor,2024-06
+1.27,1,Light,Medium,Mid,10,Sunday,4,Moderate,2025-10
+0.64,0,Light,Medium,Junior,11,Thursday,19,On Time,2025-11
+0.84,0,Light,Medium,Expert,12,Saturday,23,On Time,2025-12
+0.11,0,Heavy,Low,Senior,11,Tuesday,19,On Time,2025-11
+0.62,0,Light,Low,Senior,9,Wednesday,21,On Time,2025-09
+0.19,1,Medium,Low,Mid,2,Monday,23,Moderate,2024-02
+2.62,1,Light,Very Long,Expert,8,Saturday,22,Minor,2024-08
+1.96,1,Very Heavy,Very Long,Junior,4,Thursday,20,Minor,2025-04
+1.22,0,Heavy,Long,Senior,7,Friday,20,On Time,2024-07
+1.15,0,Medium,Medium,Mid,2,Wednesday,7,On Time,2025-02
+2.16,1,Heavy,Very Long,Junior,1,Saturday,3,Severe,2025-01
+0.43,1,Light,Low,Senior,4,Wednesday,3,Minor,2025-04
+0.93,0,Heavy,Medium,Mid,3,Sunday,7,On Time,2025-03
+0.3,0,Heavy,Low,Junior,8,Monday,2,On Time,2025-08
+1.95,1,Very Heavy,Very Long,Junior,5,Saturday,14,Minor,2025-05
+0.48,0,Very Heavy,Low,Junior,3,Sunday,11,On Time,2024-03
+0.61,1,Medium,Medium,Junior,7,Thursday,4,Moderate,2025-07
+1.51,1,Heavy,Very Long,Mid,7,Thursday,0,Severe,2024-07
+0.58,1,Heavy,Low,Junior,11,Wednesday,7,Minor,2024-11
+1.63,0,Heavy,Very Long,Junior,8,Sunday,15,On Time,2024-08
+1.06,1,Medium,Long,Mid,11,Monday,21,Minor,2024-11
+2.59,0,Heavy,Very Long,Mid,3,Wednesday,19,On Time,2025-03
+1.11,0,Heavy,Long,Junior,10,Friday,17,On Time,2024-10
+0.73,1,Heavy,Medium,Expert,8,Sunday,6,Moderate,2025-08
+1.46,1,Very Heavy,Very Long,Senior,12,Friday,14,Severe,2025-12
+1.34,0,Heavy,Long,Junior,9,Monday,13,On Time,2024-09
+1.82,1,Very Heavy,Very Long,Senior,4,Saturday,17,Severe,2025-04
+0.57,1,Heavy,Medium,Senior,10,Monday,0,Minor,2024-10
+0.75,1,Medium,Low,Mid,10,Saturday,9,Minor,2024-10
+0.19,1,Medium,Low,Senior,10,Sunday,9,Minor,2025-10
+2.17,1,Light,Very Long,Mid,7,Saturday,14,Minor,2025-07
+1.56,1,Light,Very Long,Junior,12,Thursday,11,Minor,2025-12
+0.8,1,Very Heavy,Medium,Junior,8,Sunday,6,Severe,2025-08
+1.4,0,Very Heavy,Long,Expert,6,Sunday,18,On Time,2025-06
+1.07,1,Medium,Long,Expert,6,Sunday,4,Minor,2024-06
+1.98,1,Heavy,Very Long,Senior,7,Saturday,16,Moderate,2024-07
+1.08,0,Heavy,Medium,Mid,12,Sunday,4,On Time,2025-12
+1.5,1,Heavy,Long,Junior,5,Wednesday,12,Minor,2024-05
+0.51,0,Heavy,Low,Mid,5,Thursday,2,On Time,2024-05
+1.13,1,Light,Long,Expert,12,Sunday,12,Moderate,2025-12
+1.61,0,Heavy,Long,Junior,12,Friday,18,On Time,2025-12
+0.86,1,Heavy,Medium,Mid,8,Saturday,0,Minor,2024-08
+1.07,1,Light,Long,Mid,1,Sunday,16,Minor,2024-01
+0.83,1,Very Heavy,Medium,Senior,4,Saturday,20,Moderate,2024-04
+2.43,0,Light,Very Long,Mid,4,Sunday,13,On Time,2025-04
+1.16,1,Heavy,Medium,Senior,11,Wednesday,0,Minor,2024-11
+0.59,1,Very Heavy,Medium,Junior,8,Sunday,20,Minor,2025-08
+0.06,1,Heavy,Low,Junior,5,Thursday,0,Severe,2024-05
+1.45,0,Heavy,Very Long,Junior,6,Saturday,2,On Time,2024-06
+2.45,1,Light,Very Long,Junior,3,Tuesday,13,Minor,2024-03
+1.51,1,Heavy,Very Long,Junior,8,Monday,10,Severe,2024-08
+0.97,1,Heavy,Medium,Senior,1,Saturday,22,Moderate,2024-01
+1.72,0,Light,Very Long,Senior,1,Sunday,15,On Time,2025-01
+1.62,1,Heavy,Long,Mid,7,Saturday,1,Minor,2024-07
+0.21,1,Medium,Low,Mid,8,Wednesday,18,Minor,2024-08
+1.05,1,Medium,Long,Junior,4,Tuesday,17,Severe,2024-04
+0.56,1,Light,Medium,Expert,7,Friday,12,Severe,2025-07
+1.65,1,Medium,Long,Mid,4,Tuesday,3,Severe,2024-04
+0.51,0,Very Heavy,Medium,Mid,12,Friday,2,On Time,2025-12
+0.36,1,Heavy,Low,Junior,3,Friday,14,Minor,2025-03
+2.39,1,Light,Very Long,Expert,7,Thursday,9,Minor,2024-07
+0.93,1,Medium,Medium,Expert,3,Tuesday,14,Minor,2025-03
+2.68,0,Heavy,Very Long,Mid,2,Tuesday,4,On Time,2025-02
+0.98,1,Heavy,Long,Mid,1,Wednesday,5,Minor,2025-01
+0.49,0,Heavy,Low,Mid,5,Sunday,18,On Time,2024-05
+0.85,0,Medium,Medium,Junior,1,Thursday,14,On Time,2026-01
+0.21,0,Heavy,Low,Mid,5,Saturday,2,On Time,2025-05
+0.11,1,Light,Low,Mid,10,Saturday,6,Minor,2024-10
+2.15,1,Heavy,Very Long,Junior,9,Sunday,18,Minor,2024-09
+1.03,1,Heavy,Long,Senior,2,Thursday,3,Minor,2024-02
+0.62,0,Medium,Low,Junior,11,Tuesday,14,On Time,2025-11
+1.81,0,Medium,Very Long,Senior,6,Friday,4,On Time,2024-06
+1.56,0,Heavy,Very Long,Junior,5,Wednesday,3,On Time,2025-05
+2.07,0,Medium,Very Long,Junior,6,Monday,9,On Time,2025-06
+0.67,1,Light,Low,Expert,1,Friday,17,Minor,2024-01
+0.57,1,Light,Low,Mid,11,Tuesday,1,Moderate,2024-11
+2.04,0,Heavy,Very Long,Junior,7,Tuesday,18,On Time,2024-07
+1.09,1,Heavy,Long,Mid,3,Tuesday,6,Severe,2025-03
+0.88,1,Heavy,Medium,Mid,8,Wednesday,18,Moderate,2025-08
+1.24,1,Heavy,Long,Senior,4,Sunday,20,Moderate,2025-04
+0.1,1,Very Heavy,Low,Junior,2,Tuesday,10,Moderate,2025-02
+1.83,0,Very Heavy,Very Long,Expert,10,Sunday,5,On Time,2024-10
+0.91,1,Very Heavy,Long,Junior,5,Sunday,8,Moderate,2024-05
+1.76,0,Heavy,Long,Junior,1,Saturday,21,On Time,2025-01
+1.23,0,Heavy,Long,Mid,12,Thursday,6,On Time,2024-12
+1.25,0,Heavy,Very Long,Expert,10,Sunday,14,On Time,2025-10
+0.46,1,Heavy,Low,Expert,4,Saturday,21,Moderate,2024-04
+1.07,1,Very Heavy,Long,Mid,2,Friday,15,Minor,2024-02
+1.86,1,Heavy,Long,Mid,3,Sunday,4,Moderate,2025-03
+0.79,1,Light,Medium,Mid,11,Thursday,6,Minor,2024-11
+1.43,0,Medium,Long,Mid,4,Friday,1,On Time,2024-04
+0.11,0,Very Heavy,Low,Expert,5,Thursday,23,On Time,2025-05
+0.95,1,Very Heavy,Medium,Junior,1,Wednesday,11,Minor,2025-01
+0.13,1,Heavy,Low,Expert,7,Wednesday,9,Severe,2025-07
+0.69,1,Very Heavy,Medium,Expert,8,Monday,4,Minor,2025-08
+0.82,0,Light,Medium,Junior,8,Friday,22,On Time,2025-08
+0.1,0,Medium,Low,Mid,8,Sunday,18,On Time,2025-08
+0.16,1,Heavy,Low,Junior,3,Tuesday,23,Severe,2024-03
+0.55,0,Heavy,Low,Mid,3,Thursday,10,On Time,2025-03
+2.69,1,Very Heavy,Very Long,Senior,2,Tuesday,0,Moderate,2025-02
+0.62,1,Very Heavy,Medium,Mid,7,Wednesday,14,Minor,2024-07
+2.21,0,Light,Very Long,Senior,5,Wednesday,10,On Time,2025-05
+1.16,0,Very Heavy,Medium,Junior,9,Monday,16,On Time,2025-09
+1.54,0,Heavy,Very Long,Senior,6,Thursday,18,On Time,2025-06
+1.6,0,Very Heavy,Long,Junior,6,Wednesday,13,On Time,2024-06
+1.08,0,Very Heavy,Medium,Mid,11,Saturday,3,On Time,2024-11
+1.21,1,Heavy,Long,Mid,10,Tuesday,0,Moderate,2024-10
+0.36,1,Heavy,Low,Expert,2,Wednesday,15,Moderate,2025-02
+1.5,0,Heavy,Long,Expert,9,Monday,20,On Time,2024-09
+0.58,0,Medium,Medium,Senior,3,Sunday,9,On Time,2025-03
+1.49,0,Light,Very Long,Expert,10,Monday,15,On Time,2024-10
+1.71,1,Very Heavy,Long,Expert,7,Monday,13,Severe,2024-07
+0.75,0,Heavy,Medium,Junior,2,Monday,20,On Time,2024-02
+0.88,0,Light,Medium,Junior,1,Wednesday,18,On Time,2025-01
+1.65,1,Medium,Very Long,Junior,8,Friday,18,Minor,2024-08
+1.25,0,Light,Long,Senior,11,Thursday,0,On Time,2025-11
+1.01,0,Light,Medium,Expert,4,Wednesday,7,On Time,2024-04
+1.07,1,Medium,Long,Junior,8,Saturday,0,Moderate,2025-08
+2.36,1,Light,Very Long,Senior,5,Wednesday,11,Minor,2024-05
+1.59,0,Heavy,Very Long,Junior,2,Sunday,22,On Time,2025-02
+1.65,1,Heavy,Very Long,Mid,1,Monday,13,Minor,2025-01
+1.47,1,Heavy,Long,Junior,5,Saturday,8,Minor,2025-05
+0.55,1,Very Heavy,Low,Senior,5,Friday,11,Severe,2025-05
+2.09,1,Light,Very Long,Junior,11,Tuesday,3,Severe,2025-11
+1.3,1,Heavy,Very Long,Junior,1,Wednesday,16,Moderate,2025-01
+0.21,0,Heavy,Low,Senior,8,Friday,19,On Time,2024-08
+1.35,0,Heavy,Long,Junior,11,Tuesday,10,On Time,2024-11
+0.64,1,Heavy,Low,Mid,6,Friday,5,Minor,2024-06
+1.28,1,Very Heavy,Long,Expert,10,Tuesday,8,Minor,2024-10
+1.13,1,Very Heavy,Long,Senior,12,Sunday,1,Severe,2024-12
+1.66,0,Heavy,Very Long,Senior,6,Tuesday,17,On Time,2025-06
+1.8,0,Heavy,Very Long,Expert,12,Monday,9,On Time,2024-12
+0.08,0,Medium,Low,Mid,10,Tuesday,15,On Time,2025-10
+0.12,0,Very Heavy,Low,Mid,7,Tuesday,22,On Time,2024-07
+1.62,1,Medium,Long,Mid,4,Wednesday,19,Minor,2024-04
+0.41,1,Light,Low,Mid,11,Saturday,23,Minor,2024-11
+1.19,1,Light,Long,Expert,12,Friday,22,Severe,2025-12
+2.17,1,Heavy,Very Long,Senior,3,Friday,17,Severe,2024-03
+1.07,1,Light,Long,Expert,8,Friday,8,Moderate,2025-08
+1.21,1,Heavy,Medium,Expert,4,Tuesday,18,Moderate,2024-04
+0.53,1,Light,Low,Expert,2,Saturday,7,Severe,2025-02
+0.16,0,Light,Low,Expert,1,Saturday,8,On Time,2025-01
+1.8,1,Medium,Long,Junior,3,Sunday,9,Minor,2025-03
+0.55,0,Light,Medium,Junior,12,Wednesday,19,On Time,2025-12
+1.48,1,Medium,Long,Mid,1,Monday,15,Severe,2025-01
+1.1,0,Very Heavy,Long,Mid,10,Friday,1,On Time,2024-10
+1.28,0,Light,Long,Junior,2,Sunday,10,On Time,2025-02
+1.78,1,Light,Very Long,Mid,9,Friday,8,Moderate,2025-09
+0.34,0,Medium,Low,Expert,12,Tuesday,4,On Time,2025-12
+0.85,1,Very Heavy,Medium,Senior,5,Friday,6,Minor,2024-05
+1.88,0,Medium,Long,Mid,12,Sunday,10,On Time,2025-12
+0.25,1,Heavy,Low,Mid,7,Thursday,7,Moderate,2025-07
+0.08,1,Very Heavy,Low,Expert,12,Saturday,20,Minor,2024-12
+0.35,1,Heavy,Low,Junior,6,Sunday,3,Minor,2025-06
+1.08,1,Very Heavy,Long,Junior,5,Thursday,19,Moderate,2024-05
+1.11,0,Very Heavy,Medium,Junior,6,Sunday,18,On Time,2024-06
+0.62,1,Medium,Medium,Senior,4,Tuesday,0,Moderate,2024-04
+1.56,1,Medium,Long,Expert,9,Tuesday,16,Minor,2024-09
+1.35,0,Light,Very Long,Mid,10,Wednesday,7,On Time,2024-10
+0.19,1,Very Heavy,Low,Mid,9,Friday,12,Minor,2025-09
+1.49,1,Medium,Very Long,Expert,11,Thursday,10,Moderate,2024-11
+1.51,1,Light,Long,Senior,2,Sunday,18,Minor,2024-02
+1.04,1,Very Heavy,Long,Senior,2,Wednesday,15,Moderate,2024-02
+0.4,1,Heavy,Low,Junior,4,Monday,0,Severe,2024-04
+0.09,1,Heavy,Low,Senior,5,Sunday,16,Severe,2025-05
+1.12,1,Heavy,Medium,Junior,12,Tuesday,4,Minor,2024-12
+2.8,1,Medium,Very Long,Junior,6,Saturday,3,Minor,2025-06
+0.68,0,Medium,Low,Expert,1,Saturday,8,On Time,2024-01
+1.27,0,Light,Medium,Junior,3,Wednesday,13,On Time,2024-03
+0.27,0,Medium,Low,Expert,1,Saturday,15,On Time,2024-01
+0.27,1,Light,Low,Expert,8,Wednesday,9,Severe,2025-08
+0.88,1,Heavy,Medium,Expert,3,Monday,11,Minor,2024-03
+0.48,1,Light,Low,Mid,9,Monday,8,Minor,2025-09
+1.32,1,Heavy,Long,Junior,11,Saturday,6,Severe,2024-11
+0.15,0,Heavy,Low,Expert,2,Monday,23,On Time,2024-02
+0.17,0,Very Heavy,Low,Junior,7,Monday,22,On Time,2025-07
+1.62,1,Light,Long,Mid,7,Tuesday,21,Severe,2024-07
+0.3,1,Light,Low,Mid,8,Thursday,12,Moderate,2024-08
+0.65,1,Heavy,Medium,Mid,5,Saturday,0,Severe,2024-05
+0.54,0,Very Heavy,Medium,Expert,1,Friday,10,On Time,2025-01
+1.08,0,Heavy,Medium,Mid,5,Saturday,15,On Time,2025-05
+0.36,0,Heavy,Low,Junior,7,Thursday,3,On Time,2025-07
+1.17,0,Light,Very Long,Mid,9,Sunday,9,On Time,2025-09
+0.67,1,Light,Medium,Expert,6,Tuesday,2,Minor,2025-06
+0.63,0,Light,Medium,Senior,6,Tuesday,11,On Time,2025-06
+0.14,1,Very Heavy,Low,Expert,4,Thursday,16,Minor,2025-04
+2.12,1,Heavy,Very Long,Junior,5,Sunday,23,Minor,2024-05
+0.61,0,Medium,Medium,Senior,3,Thursday,23,On Time,2025-03
+1.32,0,Heavy,Long,Senior,2,Saturday,23,On Time,2024-02
+0.09,1,Light,Low,Junior,4,Saturday,16,Minor,2024-04
+0.99,0,Medium,Medium,Junior,9,Wednesday,17,On Time,2024-09
+3.05,1,Medium,Very Long,Senior,11,Tuesday,15,Minor,2025-11
+2.67,1,Light,Very Long,Junior,3,Friday,4,Severe,2024-03
+2.11,1,Light,Very Long,Expert,11,Wednesday,16,Minor,2025-11
+1.27,0,Light,Long,Expert,8,Monday,11,On Time,2024-08
+0.37,1,Heavy,Low,Senior,7,Tuesday,8,Minor,2025-07
+0.42,0,Heavy,Low,Mid,6,Tuesday,6,On Time,2024-06
+0.28,1,Heavy,Low,Junior,11,Thursday,1,Minor,2024-11
+1.21,1,Medium,Long,Senior,3,Sunday,9,Minor,2024-03
+1.26,1,Heavy,Long,Expert,1,Friday,4,Severe,2024-01
+1.76,1,Very Heavy,Very Long,Junior,10,Monday,22,Minor,2025-10
+0.62,1,Heavy,Medium,Senior,7,Sunday,16,Minor,2024-07
+0.74,0,Heavy,Medium,Expert,3,Saturday,17,On Time,2025-03
+0.93,0,Heavy,Long,Senior,5,Monday,13,On Time,2025-05
+1.18,1,Very Heavy,Medium,Senior,7,Friday,13,Severe,2024-07
+0.94,1,Heavy,Medium,Mid,1,Wednesday,1,Minor,2024-01
+2.07,1,Light,Very Long,Mid,8,Sunday,20,Minor,2025-08
+0.65,1,Very Heavy,Low,Senior,5,Thursday,3,Moderate,2025-05
+1.54,0,Heavy,Very Long,Senior,8,Tuesday,10,On Time,2024-08
+0.52,1,Light,Low,Junior,8,Wednesday,22,Severe,2025-08
+1.4,1,Light,Long,Junior,4,Wednesday,12,Moderate,2025-04
+0.15,1,Heavy,Low,Mid,1,Monday,8,Moderate,2024-01
+0.75,0,Very Heavy,Medium,Expert,3,Tuesday,0,On Time,2025-03
+2.3,0,Medium,Very Long,Senior,9,Thursday,5,On Time,2025-09
+1.04,0,Heavy,Medium,Junior,12,Tuesday,13,On Time,2025-12
+1.03,1,Very Heavy,Medium,Junior,9,Monday,6,Moderate,2025-09
+0.56,1,Light,Low,Expert,6,Wednesday,19,Minor,2024-06
+0.67,1,Heavy,Medium,Mid,5,Wednesday,1,Severe,2025-05
+0.81,1,Very Heavy,Medium,Expert,1,Saturday,6,Minor,2024-01
+0.83,1,Heavy,Medium,Junior,6,Friday,12,Severe,2024-06
+1.8,1,Medium,Long,Expert,4,Sunday,14,Minor,2024-04
+0.47,0,Light,Low,Senior,5,Tuesday,19,On Time,2025-05
+0.6,1,Medium,Medium,Senior,9,Monday,18,Minor,2024-09
+1.15,0,Heavy,Long,Junior,12,Thursday,4,On Time,2025-12
+1.68,0,Heavy,Very Long,Mid,4,Saturday,11,On Time,2024-04
+1.52,1,Very Heavy,Long,Expert,6,Wednesday,15,Minor,2025-06
+0.95,0,Heavy,Long,Junior,6,Monday,21,On Time,2024-06
+0.56,1,Heavy,Medium,Junior,4,Thursday,17,Minor,2024-04
+1.32,1,Very Heavy,Long,Senior,5,Monday,13,Severe,2024-05
+0.11,1,Heavy,Low,Junior,4,Wednesday,12,Minor,2025-04
+0.86,1,Medium,Long,Senior,9,Monday,7,Severe,2024-09
+1.63,1,Medium,Long,Junior,6,Thursday,7,Moderate,2024-06
+1.5,1,Heavy,Long,Mid,3,Saturday,0,Minor,2025-03
+0.6,1,Light,Medium,Senior,2,Thursday,4,Minor,2024-02
+0.98,0,Heavy,Long,Mid,3,Thursday,9,On Time,2024-03
+0.67,1,Heavy,Medium,Senior,3,Monday,4,Severe,2024-03
+0.46,1,Light,Low,Mid,3,Friday,7,Minor,2024-03
+2.17,1,Heavy,Very Long,Mid,2,Tuesday,1,Minor,2025-02
+1.21,0,Heavy,Very Long,Junior,12,Thursday,4,On Time,2024-12
+0.61,1,Very Heavy,Medium,Mid,12,Friday,2,Minor,2025-12
+0.3,0,Medium,Low,Mid,12,Monday,18,On Time,2025-12
+1.78,1,Light,Long,Mid,3,Thursday,19,Minor,2024-03
+0.29,1,Light,Low,Senior,6,Monday,23,Moderate,2025-06
+0.83,0,Very Heavy,Medium,Junior,7,Sunday,5,On Time,2025-07
+1.51,0,Very Heavy,Long,Junior,1,Thursday,12,On Time,2024-01
+1.11,1,Medium,Long,Mid,9,Thursday,11,Minor,2024-09
+0.08,1,Very Heavy,Low,Junior,3,Saturday,12,Moderate,2024-03
+0.95,1,Heavy,Medium,Senior,2,Monday,18,Minor,2024-02
+0.58,0,Very Heavy,Medium,Junior,1,Sunday,3,On Time,2024-01
+0.14,1,Heavy,Low,Junior,10,Sunday,0,Severe,2025-10
+2.4,0,Heavy,Very Long,Expert,10,Monday,6,On Time,2024-10
+0.59,1,Light,Medium,Mid,6,Tuesday,13,Moderate,2025-06
+0.97,1,Very Heavy,Medium,Junior,8,Wednesday,5,Severe,2025-08
+0.79,0,Light,Medium,Junior,5,Friday,17,On Time,2024-05
+1.42,1,Light,Long,Mid,3,Tuesday,23,Moderate,2024-03
+0.38,1,Heavy,Low,Senior,4,Tuesday,11,Minor,2025-04
+0.99,1,Heavy,Long,Expert,6,Monday,11,Moderate,2025-06
+1.04,1,Very Heavy,Medium,Expert,10,Tuesday,13,Minor,2025-10
+1.13,1,Very Heavy,Medium,Expert,5,Tuesday,19,Minor,2024-05
+1.07,1,Heavy,Long,Senior,12,Tuesday,17,Moderate,2025-12
+0.33,0,Medium,Low,Senior,4,Friday,22,On Time,2025-04
+2.18,0,Heavy,Very Long,Junior,5,Friday,23,On Time,2024-05
+0.33,0,Heavy,Low,Expert,1,Tuesday,1,On Time,2025-01
+1.31,1,Heavy,Very Long,Expert,5,Wednesday,18,Moderate,2024-05
+0.47,0,Medium,Low,Junior,5,Monday,11,On Time,2025-05
+1.32,1,Medium,Long,Junior,2,Tuesday,16,Severe,2024-02
+0.62,1,Heavy,Medium,Mid,5,Thursday,14,Minor,2025-05
+0.59,0,Very Heavy,Medium,Expert,2,Friday,3,On Time,2024-02
+0.88,1,Medium,Medium,Junior,4,Wednesday,7,Moderate,2025-04
+1.66,0,Light,Long,Mid,5,Thursday,7,On Time,2024-05
+0.74,1,Heavy,Medium,Junior,6,Sunday,16,Minor,2024-06
+2.73,1,Heavy,Very Long,Senior,2,Monday,0,Moderate,2025-02
+0.53,0,Light,Low,Junior,2,Saturday,9,On Time,2024-02
+1.74,0,Medium,Long,Expert,6,Thursday,15,On Time,2024-06
+0.53,0,Light,Low,Expert,7,Tuesday,8,On Time,2025-07
+2.15,0,Heavy,Very Long,Senior,9,Saturday,20,On Time,2025-09
+2.4,1,Medium,Very Long,Expert,7,Monday,0,Severe,2024-07
+1.63,0,Heavy,Long,Mid,7,Thursday,15,On Time,2024-07
+1.63,1,Heavy,Long,Expert,3,Monday,17,Minor,2025-03
+0.95,1,Very Heavy,Long,Expert,2,Sunday,16,Minor,2025-02
+1.87,0,Medium,Long,Expert,3,Tuesday,1,On Time,2025-03
+2.45,0,Light,Very Long,Senior,1,Tuesday,18,On Time,2025-01
+0.6,0,Light,Low,Senior,6,Friday,23,On Time,2024-06
+0.63,1,Very Heavy,Low,Expert,6,Friday,0,Severe,2024-06
+1.31,1,Heavy,Medium,Junior,7,Friday,7,Severe,2024-07
+1.34,0,Light,Long,Junior,4,Friday,18,On Time,2024-04
+0.93,1,Heavy,Long,Mid,1,Monday,1,Moderate,2025-01
+1.14,1,Light,Medium,Junior,5,Tuesday,19,Moderate,2025-05
+0.69,1,Medium,Medium,Senior,10,Wednesday,17,Moderate,2024-10
+0.46,1,Very Heavy,Low,Junior,3,Saturday,2,Minor,2024-03
+0.49,1,Medium,Low,Senior,1,Saturday,19,Minor,2024-01
+1.28,1,Medium,Long,Junior,10,Thursday,10,Severe,2025-10
+0.21,1,Light,Low,Mid,3,Wednesday,0,Severe,2024-03
+1.78,1,Medium,Very Long,Mid,7,Tuesday,23,Minor,2025-07
+0.77,0,Very Heavy,Medium,Junior,7,Wednesday,8,On Time,2025-07
+2.14,0,Heavy,Very Long,Junior,11,Saturday,8,On Time,2025-11
+1.24,1,Very Heavy,Long,Junior,9,Friday,13,Severe,2025-09
+2.29,1,Heavy,Very Long,Expert,8,Sunday,23,Moderate,2025-08
+0.11,1,Medium,Low,Junior,7,Wednesday,4,Moderate,2025-07
+1.64,0,Heavy,Long,Junior,5,Saturday,14,On Time,2024-05
+0.92,1,Heavy,Long,Mid,9,Thursday,14,Minor,2025-09
+0.94,1,Light,Long,Mid,12,Friday,12,Moderate,2025-12
+1.54,1,Very Heavy,Very Long,Mid,8,Monday,2,Minor,2024-08
+1.02,1,Very Heavy,Long,Mid,10,Friday,0,Severe,2025-10
+2.11,1,Very Heavy,Very Long,Expert,11,Friday,7,Severe,2025-11
+0.47,0,Heavy,Low,Mid,7,Saturday,13,On Time,2025-07
+1.95,1,Heavy,Very Long,Expert,11,Thursday,12,Severe,2025-11
+0.1,1,Very Heavy,Low,Senior,9,Sunday,13,Severe,2025-09
+1.16,0,Light,Long,Mid,4,Saturday,14,On Time,2025-04
+0.74,1,Medium,Low,Junior,8,Thursday,16,Severe,2024-08
+0.63,1,Light,Low,Junior,4,Wednesday,10,Minor,2024-04
+1.06,1,Medium,Long,Junior,5,Wednesday,12,Severe,2025-05
+0.61,1,Heavy,Low,Senior,1,Monday,20,Severe,2024-01
+0.53,1,Heavy,Low,Expert,8,Wednesday,4,Minor,2025-08
+2.1,1,Very Heavy,Very Long,Junior,11,Sunday,1,Severe,2025-11
+1.29,1,Heavy,Long,Junior,8,Tuesday,10,Severe,2025-08
+0.83,1,Light,Low,Mid,8,Thursday,2,Minor,2025-08
+0.08,1,Very Heavy,Low,Expert,11,Tuesday,1,Minor,2025-11
+1.35,0,Very Heavy,Long,Mid,11,Sunday,1,On Time,2025-11
+0.68,0,Light,Medium,Senior,10,Sunday,13,On Time,2025-10
+0.82,1,Heavy,Medium,Mid,2,Friday,3,Minor,2025-02
+1.06,1,Light,Medium,Expert,1,Monday,17,Minor,2025-01
+2.49,1,Light,Very Long,Senior,10,Monday,0,Minor,2024-10
+1.11,1,Heavy,Long,Expert,2,Thursday,8,Severe,2025-02
+1.1,1,Heavy,Long,Mid,8,Wednesday,0,Minor,2024-08
+1.12,1,Very Heavy,Long,Junior,6,Tuesday,12,Minor,2024-06
+0.97,1,Very Heavy,Medium,Expert,1,Tuesday,14,Minor,2024-01
+1.43,1,Medium,Long,Mid,9,Saturday,17,Severe,2024-09
+1.47,0,Medium,Very Long,Junior,2,Monday,21,On Time,2024-02
+0.13,1,Heavy,Low,Junior,4,Sunday,23,Moderate,2024-04
+1.71,0,Medium,Long,Mid,3,Monday,17,On Time,2024-03
+0.92,1,Very Heavy,Medium,Junior,3,Tuesday,11,Minor,2024-03
+1.86,0,Light,Very Long,Junior,3,Saturday,23,On Time,2024-03
+2.04,1,Very Heavy,Long,Senior,10,Wednesday,12,Minor,2024-10
+0.82,1,Very Heavy,Medium,Senior,8,Tuesday,14,Minor,2024-08
+0.98,1,Light,Long,Senior,4,Monday,12,Minor,2025-04
+0.74,1,Light,Medium,Mid,4,Thursday,9,Moderate,2025-04
+0.65,0,Very Heavy,Low,Junior,1,Sunday,10,On Time,2024-01
+0.06,0,Light,Low,Senior,8,Saturday,5,On Time,2025-08
+1.25,1,Very Heavy,Long,Junior,3,Saturday,20,Severe,2025-03
+2.87,1,Medium,Very Long,Mid,5,Wednesday,21,Moderate,2024-05
+2.37,1,Heavy,Very Long,Senior,3,Tuesday,0,Minor,2025-03
+0.82,1,Very Heavy,Long,Mid,7,Tuesday,23,Minor,2025-07
+1.81,1,Heavy,Very Long,Mid,10,Sunday,6,Minor,2024-10
+1.35,1,Very Heavy,Very Long,Expert,2,Thursday,15,Severe,2024-02
+1.15,0,Medium,Long,Mid,12,Thursday,9,On Time,2024-12
+1.34,1,Medium,Medium,Senior,7,Sunday,5,Minor,2024-07
+1.33,1,Very Heavy,Medium,Junior,8,Sunday,1,Minor,2025-08
+1.18,1,Heavy,Long,Expert,6,Sunday,7,Moderate,2024-06
+1.45,0,Heavy,Long,Junior,1,Saturday,6,On Time,2024-01
+0.97,0,Light,Medium,Mid,9,Monday,14,On Time,2024-09
+1.7,0,Light,Long,Junior,2,Friday,21,On Time,2025-02
+0.5,1,Medium,Medium,Expert,3,Saturday,23,Moderate,2024-03
+2.33,0,Medium,Very Long,Junior,10,Saturday,21,On Time,2024-10
+1.1,1,Light,Long,Junior,2,Thursday,8,Minor,2024-02
+1.31,1,Medium,Long,Junior,9,Friday,6,Severe,2024-09
+0.92,1,Light,Medium,Senior,7,Tuesday,4,Severe,2024-07
+0.67,1,Medium,Medium,Junior,1,Tuesday,13,Minor,2024-01
+0.29,1,Medium,Low,Junior,8,Saturday,16,Moderate,2024-08
+1.9,1,Heavy,Very Long,Mid,11,Sunday,2,Minor,2025-11
+2.31,0,Heavy,Very Long,Mid,5,Wednesday,11,On Time,2024-05
+1.48,0,Heavy,Long,Mid,1,Friday,9,On Time,2025-01
+1.29,1,Very Heavy,Long,Expert,10,Tuesday,13,Minor,2025-10
+0.82,0,Light,Medium,Expert,7,Thursday,4,On Time,2025-07
+0.35,1,Heavy,Low,Junior,2,Sunday,4,Minor,2024-02
+2.74,1,Heavy,Very Long,Expert,8,Sunday,8,Minor,2025-08
+1.02,0,Medium,Long,Senior,6,Friday,16,On Time,2024-06
+0.18,0,Medium,Low,Expert,6,Sunday,18,On Time,2025-06
+0.91,0,Very Heavy,Medium,Junior,12,Saturday,12,On Time,2025-12
+1.91,1,Light,Long,Junior,8,Wednesday,9,Minor,2025-08
+0.86,1,Heavy,Long,Junior,8,Tuesday,2,Severe,2024-08
+0.83,0,Medium,Medium,Junior,11,Sunday,8,On Time,2024-11
+0.11,1,Medium,Low,Expert,1,Saturday,10,Severe,2025-01
+1.64,1,Light,Very Long,Senior,10,Thursday,5,Moderate,2024-10
+0.56,1,Medium,Low,Junior,2,Tuesday,3,Severe,2024-02
+1.39,1,Heavy,Long,Expert,4,Thursday,22,Severe,2025-04
+0.69,1,Light,Low,Senior,10,Monday,4,Moderate,2024-10
+2.34,0,Light,Very Long,Senior,10,Tuesday,4,On Time,2024-10
+1.19,0,Light,Long,Expert,5,Thursday,20,On Time,2025-05
+1.61,0,Light,Very Long,Junior,4,Thursday,17,On Time,2024-04
+0.25,1,Light,Low,Mid,7,Wednesday,15,Severe,2024-07
+1.23,1,Very Heavy,Long,Mid,12,Monday,13,Severe,2025-12
+1.02,0,Medium,Long,Junior,1,Wednesday,9,On Time,2024-01
+0.12,1,Heavy,Low,Mid,8,Saturday,22,Minor,2025-08
+0.59,0,Very Heavy,Low,Mid,2,Tuesday,21,On Time,2025-02
+0.48,1,Very Heavy,Low,Mid,6,Friday,5,Severe,2025-06
+0.38,1,Very Heavy,Low,Mid,12,Saturday,11,Severe,2024-12
+0.25,1,Very Heavy,Low,Expert,8,Friday,19,Severe,2024-08
+1.44,1,Heavy,Long,Mid,5,Friday,4,Severe,2024-05
+1.88,1,Heavy,Long,Senior,5,Wednesday,18,Severe,2025-05
+0.09,1,Heavy,Low,Mid,3,Wednesday,15,Severe,2025-03
+0.83,0,Light,Medium,Junior,11,Saturday,13,On Time,2024-11
+0.66,1,Heavy,Medium,Expert,6,Friday,1,Moderate,2024-06
+1.16,1,Light,Long,Expert,7,Monday,15,Moderate,2024-07
+0.19,1,Light,Low,Junior,5,Thursday,7,Severe,2025-05
+0.63,1,Heavy,Low,Mid,4,Friday,20,Minor,2024-04
+1.37,1,Heavy,Long,Expert,12,Monday,3,Minor,2025-12
+0.61,0,Light,Medium,Mid,3,Wednesday,2,On Time,2024-03
+0.53,0,Medium,Low,Mid,11,Friday,4,On Time,2025-11
+2.63,0,Medium,Very Long,Expert,6,Monday,15,On Time,2025-06
+0.59,1,Heavy,Low,Expert,6,Sunday,17,Minor,2024-06
+0.77,0,Medium,Medium,Mid,3,Tuesday,6,On Time,2024-03
+0.69,1,Very Heavy,Medium,Mid,11,Thursday,5,Moderate,2024-11
+1.95,1,Very Heavy,Very Long,Junior,11,Friday,16,Severe,2024-11
+0.09,0,Heavy,Low,Senior,7,Thursday,2,On Time,2024-07
+1.94,0,Heavy,Very Long,Mid,9,Saturday,5,On Time,2025-09
+1.11,1,Light,Long,Expert,4,Thursday,16,Minor,2025-04
+0.51,1,Heavy,Low,Junior,10,Friday,2,Severe,2025-10
+0.84,1,Heavy,Medium,Mid,3,Sunday,3,Severe,2025-03
+1.54,0,Light,Very Long,Junior,11,Thursday,17,On Time,2025-11
+1.99,0,Light,Very Long,Senior,12,Thursday,0,On Time,2025-12
+0.96,1,Heavy,Medium,Junior,10,Saturday,19,Moderate,2024-10
+0.68,0,Medium,Medium,Expert,2,Wednesday,9,On Time,2025-02
+0.1,0,Heavy,Low,Senior,5,Saturday,12,On Time,2025-05
+0.14,1,Heavy,Low,Senior,7,Wednesday,19,Minor,2024-07
+1.1,1,Light,Long,Senior,10,Saturday,0,Moderate,2025-10
+0.08,1,Very Heavy,Low,Senior,2,Wednesday,7,Moderate,2025-02
+0.4,0,Light,Low,Mid,4,Sunday,7,On Time,2024-04
+1.49,0,Medium,Long,Expert,5,Tuesday,1,On Time,2025-05
+0.65,0,Light,Medium,Mid,1,Thursday,5,On Time,2026-01
+1.28,0,Medium,Very Long,Senior,6,Monday,6,On Time,2024-06
+0.56,1,Very Heavy,Medium,Senior,5,Wednesday,6,Minor,2024-05
+1.89,0,Heavy,Very Long,Junior,11,Wednesday,21,On Time,2025-11
+1.19,1,Medium,Long,Senior,1,Thursday,9,Minor,2025-01
+1.17,1,Light,Medium,Mid,3,Sunday,2,Moderate,2025-03
+2.48,0,Medium,Very Long,Senior,12,Tuesday,20,On Time,2025-12
+0.24,1,Heavy,Low,Mid,2,Monday,17,Minor,2024-02
+0.47,1,Heavy,Low,Expert,9,Sunday,17,Moderate,2024-09
+1.63,1,Medium,Long,Mid,1,Wednesday,1,Moderate,2024-01
+0.53,1,Light,Low,Expert,4,Tuesday,9,Moderate,2024-04
+0.32,1,Light,Low,Expert,6,Sunday,10,Minor,2025-06
+2.71,1,Heavy,Very Long,Mid,10,Sunday,22,Moderate,2025-10
+0.94,0,Light,Medium,Senior,3,Saturday,1,On Time,2025-03
+0.44,1,Light,Low,Mid,11,Wednesday,15,Minor,2024-11
+0.46,0,Medium,Low,Expert,2,Sunday,17,On Time,2025-02
+1.49,0,Medium,Long,Expert,10,Wednesday,6,On Time,2025-10
+2.52,0,Light,Very Long,Junior,2,Wednesday,21,On Time,2025-02
+0.55,1,Medium,Low,Senior,8,Tuesday,18,Severe,2025-08
+0.45,0,Light,Low,Mid,10,Thursday,8,On Time,2025-10
+0.91,1,Light,Medium,Expert,10,Monday,19,Severe,2025-10
+0.88,0,Light,Medium,Junior,1,Saturday,16,On Time,2024-01
+0.38,0,Very Heavy,Low,Junior,6,Sunday,5,On Time,2025-06
+0.93,0,Heavy,Long,Expert,8,Monday,22,On Time,2024-08
+0.68,1,Light,Medium,Expert,3,Friday,23,Minor,2025-03
+1.72,0,Medium,Very Long,Mid,1,Monday,8,On Time,2025-01
+0.8,1,Medium,Medium,Junior,7,Monday,15,Severe,2024-07
+1.62,0,Light,Very Long,Mid,12,Tuesday,18,On Time,2024-12
+1.64,1,Heavy,Long,Junior,3,Sunday,11,Severe,2025-03
+1.44,0,Heavy,Very Long,Mid,12,Friday,20,On Time,2024-12
+1.02,0,Light,Medium,Expert,11,Wednesday,7,On Time,2025-11
+2.75,0,Medium,Very Long,Junior,6,Friday,4,On Time,2025-06
+0.9,1,Heavy,Medium,Mid,3,Friday,12,Minor,2024-03
+2.31,0,Heavy,Very Long,Senior,7,Tuesday,11,On Time,2024-07
+0.25,0,Light,Low,Expert,7,Sunday,13,On Time,2024-07
+1.45,1,Heavy,Very Long,Mid,11,Friday,15,Severe,2024-11
+0.79,0,Light,Medium,Junior,6,Sunday,13,On Time,2024-06
+2.02,0,Heavy,Long,Junior,4,Sunday,20,On Time,2025-04
+1.4,1,Heavy,Very Long,Expert,1,Saturday,21,Minor,2025-01
+1.49,0,Heavy,Long,Mid,3,Monday,3,On Time,2025-03
+2.2,0,Very Heavy,Very Long,Expert,1,Tuesday,16,On Time,2024-01
+0.95,1,Light,Medium,Senior,6,Thursday,15,Minor,2024-06
+0.23,1,Light,Low,Junior,4,Saturday,14,Moderate,2025-04
+0.29,1,Heavy,Low,Mid,9,Friday,21,Minor,2025-09
+0.46,0,Very Heavy,Low,Mid,7,Friday,15,On Time,2024-07
+1.3,0,Medium,Long,Expert,5,Thursday,6,On Time,2025-05
+2.75,1,Light,Very Long,Expert,3,Tuesday,5,Moderate,2025-03
+2.38,0,Very Heavy,Very Long,Mid,11,Thursday,5,On Time,2024-11
+0.85,1,Very Heavy,Low,Junior,5,Wednesday,8,Minor,2024-05
+2.38,0,Very Heavy,Very Long,Junior,3,Monday,17,On Time,2025-03
+1.31,1,Light,Very Long,Junior,10,Tuesday,5,Minor,2025-10
+0.27,1,Medium,Low,Senior,9,Monday,13,Minor,2024-09
+2.3,0,Light,Very Long,Junior,12,Thursday,4,On Time,2025-12
+1.75,0,Light,Long,Mid,11,Saturday,21,On Time,2025-11
+1.06,1,Light,Medium,Senior,11,Monday,6,Moderate,2025-11
+1.41,0,Heavy,Long,Expert,2,Thursday,7,On Time,2025-02
+0.25,0,Light,Low,Mid,3,Sunday,10,On Time,2025-03
+1.32,1,Very Heavy,Very Long,Junior,5,Thursday,0,Moderate,2025-05
+1.23,0,Light,Medium,Junior,2,Thursday,4,On Time,2025-02
+1.45,0,Heavy,Very Long,Mid,12,Thursday,14,On Time,2024-12
+1.7,1,Very Heavy,Long,Expert,1,Monday,21,Minor,2024-01
+0.8,0,Heavy,Long,Senior,3,Wednesday,17,On Time,2024-03
+1.81,1,Light,Very Long,Expert,3,Wednesday,0,Moderate,2025-03
+0.64,1,Heavy,Low,Junior,7,Monday,6,Moderate,2024-07
+1.09,0,Medium,Long,Mid,8,Monday,8,On Time,2025-08
+2.78,1,Light,Very Long,Junior,7,Thursday,2,Moderate,2024-07
+1.42,0,Light,Very Long,Junior,10,Tuesday,15,On Time,2025-10
+2.63,1,Very Heavy,Very Long,Junior,5,Thursday,23,Moderate,2024-05
+0.91,0,Very Heavy,Medium,Senior,8,Thursday,12,On Time,2024-08
+1.43,1,Light,Long,Junior,9,Monday,10,Minor,2024-09
+2.45,0,Light,Very Long,Junior,8,Wednesday,2,On Time,2024-08
+1.49,1,Light,Long,Junior,10,Tuesday,2,Moderate,2024-10
+1.55,1,Light,Very Long,Junior,12,Thursday,0,Severe,2024-12
+1.3,1,Medium,Long,Junior,1,Monday,4,Minor,2025-01
+1.65,1,Very Heavy,Very Long,Senior,1,Wednesday,1,Minor,2025-01
+0.1,0,Heavy,Low,Mid,12,Tuesday,14,On Time,2025-12
+0.59,0,Medium,Low,Mid,6,Friday,22,On Time,2025-06
+2.07,1,Very Heavy,Long,Mid,9,Saturday,22,Moderate,2025-09
+1.57,1,Very Heavy,Long,Expert,11,Saturday,19,Minor,2025-11
+0.74,1,Light,Low,Junior,2,Saturday,16,Severe,2024-02
+1.18,1,Medium,Long,Expert,2,Saturday,3,Severe,2025-02
+2.12,0,Light,Very Long,Senior,5,Sunday,23,On Time,2025-05
+1.01,1,Heavy,Medium,Junior,9,Sunday,6,Moderate,2025-09
+0.26,1,Light,Low,Junior,5,Saturday,7,Severe,2025-05
+1.15,0,Very Heavy,Long,Senior,11,Friday,20,On Time,2025-11
+1.38,0,Medium,Long,Junior,4,Tuesday,0,On Time,2024-04
+1.36,1,Light,Long,Junior,8,Monday,13,Minor,2024-08
+0.49,0,Light,Low,Expert,1,Tuesday,16,On Time,2024-01
+1.88,0,Heavy,Very Long,Mid,8,Thursday,20,On Time,2024-08
+0.88,1,Light,Medium,Expert,7,Wednesday,17,Severe,2025-07
+1.47,1,Heavy,Very Long,Junior,8,Monday,5,Minor,2024-08
+0.43,1,Very Heavy,Low,Expert,1,Sunday,6,Minor,2025-01
+0.87,0,Light,Long,Junior,8,Saturday,4,On Time,2024-08
+1.09,0,Light,Medium,Mid,4,Tuesday,12,On Time,2024-04
+0.76,1,Light,Medium,Mid,1,Saturday,22,Minor,2025-01
+0.98,1,Medium,Medium,Expert,1,Wednesday,8,Moderate,2024-01
+1.89,0,Medium,Very Long,Junior,3,Tuesday,7,On Time,2025-03
+2.27,0,Light,Very Long,Expert,11,Thursday,1,On Time,2025-11
+1.37,0,Light,Very Long,Mid,1,Friday,1,On Time,2024-01
+0.84,1,Heavy,Medium,Mid,10,Thursday,3,Severe,2024-10
+1.5,0,Heavy,Long,Senior,5,Friday,11,On Time,2024-05
+0.98,1,Light,Medium,Expert,11,Wednesday,15,Severe,2024-11
+0.61,1,Heavy,Medium,Senior,5,Monday,10,Severe,2025-05
+1.63,0,Heavy,Long,Mid,12,Wednesday,3,On Time,2025-12
+0.56,1,Very Heavy,Low,Senior,8,Monday,11,Severe,2024-08
+1.97,1,Very Heavy,Very Long,Senior,2,Friday,8,Minor,2025-02
+1.55,1,Very Heavy,Very Long,Mid,2,Thursday,23,Moderate,2025-02
+0.53,1,Light,Low,Junior,2,Tuesday,14,Minor,2025-02
+1.77,0,Medium,Long,Senior,12,Saturday,11,On Time,2025-12
+0.64,1,Very Heavy,Medium,Junior,8,Sunday,16,Moderate,2025-08
+1.41,1,Light,Very Long,Expert,8,Friday,13,Minor,2025-08
+1.13,0,Heavy,Long,Mid,8,Saturday,9,On Time,2024-08
+1.15,1,Light,Long,Junior,8,Wednesday,6,Minor,2025-08
+0.65,1,Light,Medium,Junior,11,Wednesday,20,Severe,2025-11
+0.68,0,Heavy,Medium,Expert,4,Wednesday,21,On Time,2025-04
+0.46,1,Medium,Low,Mid,8,Saturday,23,Minor,2025-08
+0.39,1,Very Heavy,Low,Expert,5,Wednesday,16,Minor,2024-05
+0.75,1,Very Heavy,Medium,Junior,10,Friday,17,Severe,2025-10
+1.61,1,Medium,Long,Junior,10,Thursday,10,Severe,2024-10
+0.32,1,Heavy,Low,Expert,5,Thursday,10,Minor,2024-05
+0.84,1,Heavy,Low,Expert,8,Sunday,20,Severe,2024-08
+1.33,1,Very Heavy,Long,Senior,10,Wednesday,5,Severe,2024-10
+0.99,1,Medium,Medium,Mid,1,Wednesday,14,Minor,2025-01
+2.67,1,Heavy,Very Long,Junior,5,Friday,19,Minor,2024-05
+2.22,0,Medium,Very Long,Senior,2,Saturday,3,On Time,2025-02
+1.77,0,Heavy,Very Long,Mid,6,Saturday,9,On Time,2025-06
+0.99,1,Heavy,Long,Mid,1,Thursday,19,Minor,2026-01
+1.06,1,Heavy,Long,Junior,9,Saturday,23,Minor,2025-09
+1.02,0,Heavy,Medium,Mid,11,Monday,3,On Time,2024-11
+0.45,1,Light,Low,Expert,10,Thursday,15,Minor,2025-10
+2.31,1,Light,Very Long,Junior,3,Friday,10,Severe,2024-03
+0.11,0,Medium,Low,Junior,6,Monday,15,On Time,2024-06
+0.74,0,Heavy,Medium,Junior,2,Sunday,9,On Time,2024-02
+0.07,0,Medium,Low,Mid,5,Thursday,19,On Time,2024-05
+1.68,0,Light,Very Long,Mid,9,Sunday,9,On Time,2025-09
+0.86,0,Very Heavy,Long,Junior,8,Friday,21,On Time,2024-08
+0.77,1,Very Heavy,Medium,Senior,5,Saturday,13,Minor,2024-05
+1.69,1,Medium,Very Long,Mid,10,Saturday,20,Minor,2024-10
+1.59,1,Heavy,Very Long,Senior,9,Thursday,22,Minor,2024-09
+2.21,0,Medium,Very Long,Mid,3,Thursday,13,On Time,2024-03
+0.79,0,Very Heavy,Low,Junior,7,Saturday,20,On Time,2024-07
+0.96,1,Medium,Medium,Senior,1,Friday,17,Minor,2025-01
+1.67,1,Light,Long,Mid,3,Thursday,20,Severe,2025-03
+1.84,0,Heavy,Very Long,Junior,9,Friday,3,On Time,2025-09
+1.33,1,Medium,Medium,Junior,4,Wednesday,4,Severe,2024-04
+1.86,0,Light,Very Long,Mid,10,Saturday,22,On Time,2025-10
+1.07,0,Light,Long,Senior,8,Tuesday,9,On Time,2024-08
+0.19,1,Light,Low,Expert,1,Wednesday,7,Minor,2025-01
+1.71,1,Light,Very Long,Expert,11,Monday,11,Moderate,2024-11
+1.37,1,Heavy,Very Long,Junior,12,Wednesday,6,Severe,2024-12
+1.63,0,Very Heavy,Long,Senior,9,Monday,18,On Time,2025-09
+1.24,1,Medium,Long,Expert,2,Monday,10,Moderate,2025-02
+1.55,1,Heavy,Long,Expert,5,Monday,7,Severe,2025-05
+2.25,0,Light,Very Long,Mid,1,Friday,9,On Time,2026-01
+0.35,0,Medium,Low,Senior,8,Tuesday,7,On Time,2025-08
+0.86,0,Very Heavy,Long,Senior,12,Friday,3,On Time,2025-12
+1.33,1,Very Heavy,Long,Senior,3,Wednesday,18,Minor,2025-03
+0.72,1,Medium,Low,Junior,10,Thursday,6,Minor,2024-10
+1.18,1,Light,Long,Mid,11,Saturday,17,Moderate,2024-11
+0.6,0,Heavy,Medium,Junior,3,Wednesday,13,On Time,2024-03
+0.93,0,Medium,Medium,Junior,2,Thursday,0,On Time,2024-02
+0.51,1,Medium,Low,Senior,1,Friday,1,Moderate,2024-01
+1.11,1,Light,Long,Expert,5,Sunday,18,Minor,2025-05
+1.65,1,Very Heavy,Very Long,Junior,1,Wednesday,10,Moderate,2024-01
+1.38,1,Medium,Very Long,Senior,12,Friday,16,Minor,2024-12
+0.54,1,Light,Low,Senior,9,Sunday,2,Minor,2025-09
+0.08,0,Very Heavy,Low,Mid,3,Sunday,13,On Time,2024-03
+0.33,1,Very Heavy,Low,Junior,2,Thursday,20,Minor,2024-02
+2.57,1,Very Heavy,Very Long,Mid,4,Saturday,23,Minor,2024-04
+1.45,0,Light,Long,Junior,10,Friday,19,On Time,2024-10
+1.14,1,Light,Long,Junior,1,Friday,2,Moderate,2024-01
+0.54,0,Very Heavy,Low,Senior,11,Saturday,8,On Time,2024-11
+0.09,1,Heavy,Low,Mid,2,Wednesday,13,Minor,2024-02
+0.13,1,Very Heavy,Low,Junior,12,Saturday,6,Minor,2024-12
+1.48,0,Very Heavy,Long,Mid,12,Monday,11,On Time,2024-12
+0.09,1,Heavy,Low,Expert,3,Wednesday,18,Severe,2024-03
+0.27,0,Light,Low,Mid,5,Wednesday,6,On Time,2025-05
+0.96,1,Heavy,Long,Junior,2,Sunday,10,Moderate,2025-02
+0.85,0,Light,Medium,Junior,7,Friday,4,On Time,2025-07
+0.58,0,Heavy,Medium,Mid,5,Friday,1,On Time,2024-05
+1.54,1,Light,Very Long,Mid,12,Sunday,18,Minor,2025-12
+0.97,1,Light,Medium,Mid,5,Friday,11,Minor,2024-05
+0.49,1,Heavy,Low,Junior,11,Thursday,17,Minor,2025-11
+0.08,1,Light,Low,Mid,5,Thursday,18,Moderate,2025-05
+1.42,1,Medium,Long,Mid,5,Friday,9,Minor,2025-05
+1.37,1,Very Heavy,Long,Expert,4,Sunday,8,Minor,2024-04
+1.49,0,Heavy,Long,Senior,1,Tuesday,8,On Time,2024-01
+0.6,0,Heavy,Medium,Mid,9,Thursday,13,On Time,2025-09
+0.27,0,Light,Low,Mid,10,Tuesday,21,On Time,2024-10
+1.38,1,Heavy,Very Long,Junior,6,Sunday,14,Minor,2025-06
+0.67,1,Heavy,Medium,Mid,12,Thursday,23,Severe,2025-12
+1.42,0,Heavy,Long,Junior,12,Thursday,13,On Time,2025-12
+1.83,0,Light,Very Long,Expert,7,Sunday,13,On Time,2024-07
+1.3,1,Medium,Very Long,Junior,5,Thursday,19,Moderate,2024-05
+1.13,1,Light,Very Long,Mid,3,Thursday,3,Minor,2025-03
+0.59,0,Very Heavy,Low,Senior,1,Saturday,3,On Time,2025-01
+0.25,1,Very Heavy,Low,Expert,8,Thursday,16,Minor,2024-08
+0.7,1,Heavy,Medium,Junior,3,Friday,12,Severe,2025-03
+1.52,1,Heavy,Long,Senior,1,Wednesday,20,Severe,2025-01
+1.5,1,Very Heavy,Long,Junior,2,Monday,17,Moderate,2024-02
+0.74,1,Light,Medium,Junior,8,Tuesday,2,Minor,2024-08
+0.71,0,Medium,Medium,Expert,3,Monday,22,On Time,2025-03
+0.92,0,Medium,Medium,Senior,11,Friday,1,On Time,2024-11
+2.75,0,Very Heavy,Very Long,Junior,12,Sunday,4,On Time,2024-12
+2.12,1,Heavy,Very Long,Junior,9,Saturday,13,Moderate,2025-09
+2.6,0,Heavy,Very Long,Mid,1,Thursday,16,On Time,2025-01
+1.24,1,Medium,Long,Mid,2,Tuesday,23,Minor,2024-02
+0.92,1,Heavy,Medium,Junior,4,Friday,0,Severe,2024-04
+1.26,0,Light,Long,Expert,7,Friday,23,On Time,2024-07
+0.17,1,Heavy,Low,Mid,7,Monday,16,Minor,2024-07
+0.97,1,Medium,Medium,Expert,1,Friday,13,Minor,2025-01
+0.14,1,Heavy,Low,Junior,5,Friday,16,Minor,2025-05
+2.48,1,Light,Very Long,Mid,9,Sunday,19,Minor,2025-09
+0.69,1,Medium,Medium,Mid,8,Saturday,17,Severe,2025-08
+0.13,1,Heavy,Low,Senior,12,Tuesday,20,Minor,2025-12
+0.11,1,Light,Low,Expert,3,Monday,18,Moderate,2025-03
+0.69,1,Very Heavy,Medium,Senior,9,Sunday,0,Moderate,2025-09
+1.85,1,Heavy,Very Long,Senior,8,Sunday,2,Severe,2025-08
+0.29,1,Light,Low,Senior,5,Saturday,5,Minor,2025-05
+2.38,1,Heavy,Very Long,Junior,8,Thursday,18,Minor,2024-08
+0.82,1,Heavy,Medium,Expert,6,Tuesday,2,Minor,2024-06
+1.91,0,Medium,Very Long,Junior,2,Monday,17,On Time,2024-02
+0.84,1,Heavy,Medium,Mid,2,Friday,16,Severe,2024-02
+0.14,0,Light,Low,Expert,1,Tuesday,23,On Time,2024-01
+2.03,0,Very Heavy,Very Long,Mid,12,Thursday,17,On Time,2025-12
+1.85,0,Very Heavy,Long,Senior,11,Friday,21,On Time,2024-11
+2.09,0,Medium,Very Long,Expert,10,Tuesday,7,On Time,2024-10
+1.74,1,Light,Very Long,Junior,4,Saturday,16,Minor,2024-04
+0.96,1,Light,Medium,Expert,7,Wednesday,13,Minor,2024-07
+1.54,1,Heavy,Long,Senior,8,Wednesday,9,Minor,2025-08
+1.39,0,Medium,Very Long,Mid,8,Tuesday,8,On Time,2024-08
+2.41,1,Very Heavy,Very Long,Senior,5,Wednesday,11,Minor,2025-05
+0.95,0,Very Heavy,Medium,Expert,6,Sunday,4,On Time,2024-06
+1.22,1,Medium,Long,Senior,1,Tuesday,14,Moderate,2024-01
+2.37,1,Medium,Very Long,Mid,3,Thursday,12,Moderate,2024-03
+0.33,0,Medium,Low,Senior,10,Wednesday,19,On Time,2025-10
+0.83,1,Medium,Long,Mid,9,Tuesday,22,Severe,2025-09
+0.71,1,Medium,Medium,Expert,1,Monday,13,Moderate,2024-01
+1.62,0,Heavy,Very Long,Senior,3,Wednesday,22,On Time,2024-03
+0.64,0,Light,Medium,Junior,7,Thursday,14,On Time,2025-07
+0.97,1,Light,Medium,Junior,5,Thursday,14,Moderate,2024-05
+1.49,1,Medium,Long,Expert,11,Monday,21,Severe,2024-11
+1.71,1,Light,Long,Junior,7,Saturday,14,Minor,2025-07
+0.24,0,Light,Low,Junior,2,Thursday,8,On Time,2024-02
+1.64,1,Medium,Long,Expert,3,Sunday,19,Minor,2025-03
+1.85,0,Light,Long,Senior,3,Saturday,8,On Time,2025-03
+0.66,1,Heavy,Medium,Senior,12,Tuesday,3,Minor,2025-12
+0.73,1,Heavy,Medium,Junior,4,Tuesday,0,Severe,2024-04
+2.12,1,Light,Very Long,Junior,9,Wednesday,12,Minor,2025-09
+1.11,1,Heavy,Medium,Mid,9,Friday,6,Minor,2025-09
+0.21,1,Medium,Low,Mid,9,Saturday,10,Severe,2025-09
+1.03,0,Light,Long,Mid,10,Thursday,9,On Time,2025-10
+1.52,1,Heavy,Long,Expert,11,Sunday,23,Severe,2025-11
+0.93,1,Heavy,Medium,Mid,6,Sunday,18,Severe,2024-06
+1.18,1,Medium,Long,Expert,4,Friday,3,Minor,2025-04
+0.75,1,Heavy,Medium,Junior,8,Friday,7,Minor,2025-08
+1.15,1,Very Heavy,Long,Mid,11,Wednesday,7,Minor,2024-11
+1.11,1,Medium,Medium,Junior,5,Thursday,15,Minor,2025-05
+0.55,1,Light,Low,Mid,5,Wednesday,9,Minor,2024-05
+1.31,1,Heavy,Very Long,Expert,7,Thursday,22,Minor,2025-07
+0.58,1,Very Heavy,Low,Expert,7,Thursday,20,Minor,2025-07
+1.6,1,Light,Long,Expert,6,Wednesday,8,Severe,2025-06
+0.46,0,Medium,Low,Expert,1,Sunday,11,On Time,2025-01
+0.44,0,Very Heavy,Low,Senior,4,Wednesday,14,On Time,2025-04
+2.03,1,Heavy,Very Long,Mid,1,Monday,4,Minor,2025-01
+0.86,1,Very Heavy,Medium,Expert,3,Saturday,3,Minor,2025-03
+1.0,1,Light,Long,Junior,5,Wednesday,21,Minor,2024-05
+1.43,1,Light,Long,Senior,12,Sunday,23,Minor,2025-12
+1.38,0,Heavy,Very Long,Senior,3,Monday,0,On Time,2024-03
+0.44,1,Medium,Low,Mid,1,Thursday,14,Moderate,2025-01
+0.65,1,Very Heavy,Medium,Senior,8,Wednesday,4,Minor,2025-08
+0.5,1,Heavy,Medium,Mid,6,Wednesday,9,Moderate,2025-06
+1.42,0,Light,Long,Senior,4,Tuesday,6,On Time,2025-04
+0.55,0,Light,Low,Senior,6,Saturday,14,On Time,2024-06
+1.79,1,Very Heavy,Very Long,Senior,6,Sunday,0,Moderate,2025-06
+1.47,0,Very Heavy,Long,Expert,7,Wednesday,9,On Time,2025-07
+1.48,1,Medium,Very Long,Mid,11,Monday,9,Minor,2024-11
+0.13,1,Heavy,Low,Mid,4,Thursday,19,Minor,2024-04
+0.22,1,Medium,Low,Senior,9,Thursday,6,Severe,2025-09
+1.77,1,Heavy,Very Long,Senior,9,Friday,20,Severe,2025-09
+1.92,1,Medium,Very Long,Junior,11,Saturday,18,Moderate,2025-11
+2.12,0,Light,Very Long,Mid,1,Friday,22,On Time,2025-01
+1.76,0,Very Heavy,Very Long,Mid,4,Wednesday,20,On Time,2024-04
+1.06,1,Medium,Long,Mid,10,Wednesday,6,Minor,2024-10
+1.74,0,Medium,Very Long,Senior,9,Thursday,17,On Time,2025-09
+0.93,0,Medium,Medium,Senior,7,Friday,18,On Time,2024-07
+1.55,1,Heavy,Long,Expert,3,Saturday,7,Minor,2024-03
+1.59,0,Very Heavy,Long,Junior,2,Saturday,15,On Time,2024-02
+1.9,1,Medium,Very Long,Junior,1,Thursday,6,Minor,2025-01
+1.17,0,Light,Medium,Mid,2,Thursday,3,On Time,2025-02
+0.13,0,Heavy,Low,Senior,2,Saturday,2,On Time,2025-02
+1.84,1,Light,Very Long,Junior,1,Saturday,14,Minor,2024-01
+0.59,1,Light,Medium,Senior,10,Thursday,19,Severe,2024-10
+1.47,1,Very Heavy,Long,Junior,8,Monday,17,Minor,2024-08
+1.85,0,Heavy,Long,Mid,6,Saturday,19,On Time,2025-06
+0.77,0,Very Heavy,Medium,Junior,5,Wednesday,4,On Time,2024-05
+1.67,0,Heavy,Long,Mid,2,Monday,14,On Time,2024-02
+0.97,0,Heavy,Long,Expert,9,Thursday,18,On Time,2025-09
+0.65,0,Medium,Low,Senior,4,Tuesday,15,On Time,2024-04
+2.13,0,Heavy,Very Long,Mid,5,Tuesday,6,On Time,2025-05
+0.08,0,Medium,Low,Expert,6,Friday,3,On Time,2024-06
+0.71,0,Light,Medium,Mid,4,Monday,19,On Time,2024-04
+2.46,0,Light,Very Long,Mid,9,Sunday,1,On Time,2024-09
+0.77,1,Light,Medium,Junior,5,Wednesday,19,Minor,2025-05
+1.53,0,Light,Long,Junior,9,Sunday,9,On Time,2025-09
+0.52,1,Heavy,Low,Expert,10,Wednesday,22,Minor,2025-10
+1.09,0,Very Heavy,Long,Expert,4,Sunday,10,On Time,2025-04
+0.36,1,Very Heavy,Low,Expert,9,Sunday,6,Severe,2024-09
+0.11,0,Very Heavy,Low,Senior,4,Wednesday,11,On Time,2024-04
+0.51,1,Light,Low,Senior,3,Friday,19,Moderate,2024-03
+1.58,1,Very Heavy,Very Long,Expert,4,Thursday,4,Minor,2025-04
+0.76,1,Heavy,Medium,Mid,3,Thursday,23,Moderate,2024-03
+0.82,0,Light,Long,Junior,7,Wednesday,7,On Time,2024-07
+0.5,1,Light,Low,Mid,9,Thursday,2,Minor,2025-09
+1.66,1,Heavy,Very Long,Expert,4,Friday,16,Moderate,2025-04
+0.61,0,Light,Medium,Junior,10,Friday,20,On Time,2025-10
+0.92,0,Heavy,Long,Mid,3,Tuesday,9,On Time,2024-03
+2.13,1,Heavy,Very Long,Expert,2,Tuesday,9,Minor,2024-02
+0.94,1,Heavy,Medium,Expert,9,Monday,18,Moderate,2024-09
+0.41,0,Light,Low,Junior,10,Monday,21,On Time,2024-10
+1.23,0,Heavy,Very Long,Expert,6,Sunday,11,On Time,2025-06
+1.43,1,Very Heavy,Long,Junior,4,Friday,23,Severe,2024-04
+0.82,1,Heavy,Medium,Mid,12,Tuesday,8,Severe,2024-12
+1.0,1,Light,Long,Expert,12,Monday,13,Minor,2025-12
+1.78,1,Heavy,Very Long,Mid,7,Wednesday,13,Moderate,2025-07
+0.1,1,Heavy,Low,Mid,11,Wednesday,23,Minor,2024-11
+0.58,1,Medium,Medium,Mid,4,Monday,17,Moderate,2025-04
+1.51,1,Light,Long,Junior,9,Saturday,4,Minor,2024-09
+2.46,1,Light,Very Long,Junior,10,Tuesday,1,Moderate,2025-10
+0.16,1,Heavy,Low,Senior,8,Monday,2,Moderate,2024-08
+1.45,0,Very Heavy,Long,Junior,9,Monday,22,On Time,2025-09
+1.65,1,Light,Very Long,Expert,11,Friday,9,Moderate,2025-11
+1.98,0,Heavy,Very Long,Expert,11,Thursday,8,On Time,2024-11
+1.19,1,Medium,Long,Senior,2,Friday,17,Moderate,2025-02
+1.57,1,Medium,Long,Senior,6,Friday,23,Minor,2025-06
+0.98,0,Heavy,Long,Senior,1,Saturday,4,On Time,2025-01
+0.67,1,Heavy,Medium,Mid,1,Sunday,1,Moderate,2025-01
+0.78,1,Light,Medium,Senior,12,Saturday,13,Minor,2025-12
+1.35,1,Light,Long,Junior,4,Wednesday,4,Moderate,2024-04
+1.25,0,Heavy,Long,Junior,10,Wednesday,22,On Time,2025-10
+1.92,1,Very Heavy,Long,Senior,2,Monday,19,Severe,2024-02
+0.3,1,Medium,Low,Senior,4,Friday,0,Minor,2025-04
+2.23,1,Heavy,Very Long,Senior,5,Thursday,16,Minor,2024-05
+0.73,1,Very Heavy,Medium,Expert,1,Tuesday,4,Moderate,2024-01
+1.41,1,Very Heavy,Very Long,Senior,10,Thursday,6,Minor,2024-10
+0.24,1,Very Heavy,Low,Senior,1,Friday,18,Minor,2024-01
+0.72,1,Light,Medium,Mid,1,Sunday,9,Moderate,2025-01
+0.57,1,Heavy,Low,Expert,8,Saturday,2,Minor,2025-08
+1.23,1,Very Heavy,Long,Senior,9,Thursday,1,Minor,2025-09
+1.12,1,Heavy,Long,Senior,5,Sunday,22,Severe,2024-05
+1.14,1,Light,Long,Junior,6,Saturday,8,Severe,2025-06
+1.21,1,Heavy,Long,Expert,6,Sunday,8,Severe,2025-06
+0.93,1,Light,Medium,Mid,7,Monday,3,Minor,2025-07
+1.78,1,Heavy,Very Long,Expert,1,Monday,7,Moderate,2024-01
+2.64,1,Medium,Very Long,Expert,3,Sunday,9,Minor,2024-03
+2.11,0,Medium,Very Long,Senior,10,Monday,22,On Time,2025-10
+0.86,0,Heavy,Long,Mid,10,Friday,3,On Time,2025-10
+0.14,1,Light,Low,Senior,1,Wednesday,11,Severe,2025-01
+1.07,1,Light,Long,Junior,5,Tuesday,21,Moderate,2024-05
+0.83,0,Heavy,Medium,Mid,4,Wednesday,14,On Time,2025-04
+0.85,1,Heavy,Long,Mid,9,Thursday,1,Minor,2024-09
+1.36,1,Heavy,Long,Expert,8,Thursday,20,Severe,2024-08
+0.7,0,Very Heavy,Low,Mid,3,Sunday,7,On Time,2024-03
+1.45,1,Very Heavy,Long,Senior,1,Monday,20,Moderate,2025-01
+0.68,0,Very Heavy,Low,Senior,11,Friday,16,On Time,2024-11
+1.93,0,Very Heavy,Very Long,Expert,5,Thursday,8,On Time,2024-05
+0.53,1,Heavy,Low,Mid,1,Saturday,17,Minor,2024-01
+1.72,0,Heavy,Long,Expert,9,Saturday,17,On Time,2025-09
+1.53,1,Heavy,Long,Junior,6,Thursday,18,Minor,2024-06
+1.84,0,Light,Long,Expert,2,Friday,6,On Time,2024-02
+0.62,1,Light,Low,Mid,10,Tuesday,22,Moderate,2024-10
+0.97,0,Very Heavy,Medium,Junior,12,Saturday,16,On Time,2025-12
+0.54,0,Light,Low,Mid,3,Sunday,4,On Time,2025-03
+0.64,1,Light,Medium,Junior,7,Monday,12,Minor,2024-07
+0.47,0,Medium,Low,Expert,8,Thursday,5,On Time,2025-08
+2.05,0,Light,Very Long,Junior,3,Friday,15,On Time,2025-03
+0.11,1,Very Heavy,Low,Mid,9,Saturday,14,Minor,2025-09
+0.13,1,Light,Low,Junior,1,Friday,23,Moderate,2025-01
+1.86,0,Light,Very Long,Junior,2,Tuesday,12,On Time,2024-02
+1.6,0,Heavy,Long,Senior,12,Saturday,2,On Time,2024-12
+1.14,1,Heavy,Long,Mid,3,Sunday,8,Minor,2025-03
+0.09,1,Light,Low,Junior,11,Monday,13,Severe,2025-11
+0.92,0,Medium,Long,Senior,1,Thursday,8,On Time,2024-01
+0.37,1,Light,Low,Expert,4,Tuesday,2,Minor,2025-04
+1.35,1,Heavy,Long,Senior,3,Saturday,20,Minor,2024-03
+0.44,1,Very Heavy,Low,Mid,4,Tuesday,3,Moderate,2024-04
+1.43,1,Medium,Long,Mid,11,Sunday,23,Minor,2025-11
+0.63,1,Light,Low,Expert,2,Wednesday,6,Moderate,2024-02
+0.53,1,Light,Low,Expert,5,Thursday,15,Severe,2024-05
+0.86,1,Medium,Medium,Expert,8,Friday,8,Severe,2025-08
+0.39,1,Very Heavy,Low,Expert,1,Saturday,5,Minor,2024-01
+1.9,1,Light,Very Long,Mid,10,Sunday,1,Minor,2024-10
+0.34,1,Medium,Low,Expert,6,Tuesday,9,Minor,2025-06
+1.43,1,Light,Long,Junior,4,Monday,23,Severe,2024-04
+0.95,0,Light,Medium,Expert,12,Saturday,10,On Time,2024-12
+0.97,1,Very Heavy,Medium,Junior,9,Saturday,0,Minor,2025-09
+0.86,1,Very Heavy,Medium,Expert,10,Saturday,23,Minor,2025-10
+0.5,0,Heavy,Medium,Senior,1,Tuesday,19,On Time,2024-01
+1.01,1,Light,Medium,Mid,11,Wednesday,22,Minor,2024-11
+1.67,1,Heavy,Very Long,Expert,4,Monday,22,Minor,2024-04
+0.73,1,Medium,Medium,Expert,12,Friday,18,Moderate,2025-12
+0.91,0,Very Heavy,Medium,Mid,11,Thursday,23,On Time,2024-11
+1.52,1,Heavy,Very Long,Mid,10,Saturday,10,Minor,2024-10
+1.53,1,Medium,Long,Junior,5,Friday,16,Minor,2024-05
+2.23,0,Heavy,Very Long,Expert,10,Thursday,19,On Time,2025-10
+1.02,0,Light,Long,Expert,9,Wednesday,18,On Time,2024-09
+0.2,1,Light,Low,Expert,5,Friday,11,Minor,2025-05
+0.77,1,Very Heavy,Medium,Mid,12,Saturday,11,Minor,2024-12
+1.42,0,Very Heavy,Long,Senior,3,Tuesday,0,On Time,2024-03
+0.91,1,Light,Long,Expert,4,Friday,9,Severe,2025-04
+2.37,0,Heavy,Very Long,Senior,8,Sunday,2,On Time,2024-08
+2.25,0,Heavy,Very Long,Expert,11,Monday,3,On Time,2024-11
+0.49,1,Light,Low,Junior,5,Monday,18,Severe,2024-05
+0.65,0,Medium,Medium,Mid,9,Sunday,7,On Time,2025-09
+0.59,1,Very Heavy,Medium,Senior,10,Saturday,3,Minor,2024-10
+1.54,0,Heavy,Very Long,Mid,6,Saturday,2,On Time,2024-06
+0.88,0,Very Heavy,Medium,Junior,1,Thursday,11,On Time,2024-01
+1.52,0,Light,Very Long,Senior,11,Monday,4,On Time,2025-11
+0.13,1,Heavy,Low,Mid,7,Thursday,5,Severe,2025-07
+1.2,0,Heavy,Very Long,Senior,2,Tuesday,20,On Time,2025-02
+0.84,0,Very Heavy,Medium,Senior,3,Friday,4,On Time,2025-03
+1.35,1,Heavy,Long,Mid,3,Sunday,14,Moderate,2025-03
+0.51,1,Heavy,Medium,Junior,8,Sunday,20,Severe,2025-08
+1.64,1,Heavy,Long,Mid,4,Tuesday,12,Moderate,2024-04
+0.62,1,Very Heavy,Medium,Senior,4,Saturday,15,Minor,2024-04
+1.19,1,Light,Long,Senior,9,Monday,6,Severe,2024-09
+2.16,0,Heavy,Very Long,Mid,9,Tuesday,1,On Time,2025-09
+0.94,0,Heavy,Medium,Junior,4,Sunday,5,On Time,2024-04
+1.33,1,Medium,Long,Junior,6,Tuesday,13,Minor,2024-06
+0.72,1,Very Heavy,Low,Junior,1,Thursday,20,Minor,2024-01
+0.88,0,Light,Medium,Expert,11,Saturday,19,On Time,2024-11
+0.44,0,Heavy,Low,Mid,6,Wednesday,15,On Time,2024-06
+1.51,1,Very Heavy,Long,Mid,11,Saturday,3,Severe,2025-11
+0.09,1,Light,Low,Senior,9,Friday,4,Minor,2024-09
+0.2,1,Heavy,Low,Expert,4,Wednesday,22,Severe,2025-04
+0.52,1,Very Heavy,Medium,Expert,4,Monday,13,Minor,2024-04
+1.37,1,Heavy,Long,Expert,8,Friday,0,Severe,2024-08
+1.88,1,Light,Very Long,Mid,4,Sunday,6,Minor,2024-04
+0.88,1,Light,Medium,Expert,12,Thursday,14,Minor,2024-12
+1.21,1,Heavy,Medium,Senior,4,Tuesday,5,Minor,2025-04
+1.95,1,Heavy,Very Long,Expert,6,Monday,19,Moderate,2025-06
+2.06,1,Heavy,Long,Expert,12,Friday,17,Minor,2025-12
+0.35,1,Medium,Low,Senior,8,Wednesday,5,Minor,2024-08
+0.9,0,Medium,Medium,Mid,9,Sunday,15,On Time,2024-09
+2.78,1,Very Heavy,Very Long,Junior,4,Thursday,0,Minor,2024-04
+0.2,1,Light,Low,Junior,10,Tuesday,0,Minor,2024-10
+1.54,1,Light,Very Long,Junior,6,Saturday,20,Minor,2024-06
+1.81,1,Medium,Very Long,Senior,8,Thursday,8,Severe,2025-08
+0.08,1,Medium,Low,Junior,8,Saturday,17,Moderate,2025-08
+1.06,1,Light,Long,Junior,3,Thursday,15,Minor,2025-03
+0.15,1,Very Heavy,Low,Junior,1,Tuesday,18,Minor,2024-01
+0.31,0,Heavy,Low,Expert,6,Thursday,16,On Time,2025-06
+1.95,0,Heavy,Very Long,Junior,5,Thursday,7,On Time,2025-05
+2.31,1,Very Heavy,Very Long,Expert,2,Tuesday,13,Minor,2024-02
+0.88,1,Very Heavy,Medium,Senior,11,Saturday,21,Severe,2024-11
+0.24,0,Heavy,Low,Junior,9,Saturday,9,On Time,2024-09
+0.95,0,Medium,Long,Junior,6,Saturday,0,On Time,2024-06
+1.14,1,Light,Long,Expert,3,Wednesday,21,Minor,2025-03
+0.63,1,Heavy,Medium,Senior,2,Saturday,6,Minor,2024-02
+0.19,1,Light,Low,Senior,3,Saturday,16,Minor,2025-03
+1.59,0,Heavy,Long,Junior,9,Thursday,23,On Time,2025-09
+1.99,1,Light,Very Long,Mid,8,Sunday,3,Minor,2025-08
+0.13,0,Light,Low,Junior,3,Sunday,20,On Time,2025-03
+1.35,1,Heavy,Long,Senior,11,Saturday,2,Minor,2024-11
+0.88,0,Heavy,Medium,Mid,1,Monday,10,On Time,2025-01
+0.06,0,Very Heavy,Low,Senior,12,Thursday,11,On Time,2025-12
+0.39,1,Heavy,Low,Junior,3,Thursday,23,Minor,2025-03
+0.62,1,Light,Medium,Senior,7,Saturday,14,Minor,2025-07
+1.28,0,Light,Long,Mid,9,Monday,15,On Time,2025-09
+1.96,0,Medium,Very Long,Junior,1,Sunday,3,On Time,2025-01
+0.48,0,Heavy,Low,Mid,2,Saturday,23,On Time,2024-02
+1.51,0,Light,Long,Senior,6,Monday,2,On Time,2025-06
+1.38,1,Heavy,Long,Mid,10,Saturday,5,Severe,2024-10
+0.07,0,Very Heavy,Low,Mid,10,Thursday,19,On Time,2024-10
+0.63,0,Heavy,Medium,Senior,8,Friday,12,On Time,2025-08
+1.63,1,Medium,Long,Junior,5,Wednesday,8,Severe,2024-05
+1.43,0,Light,Long,Expert,11,Monday,6,On Time,2025-11
+0.79,0,Medium,Medium,Mid,1,Monday,9,On Time,2024-01
+1.88,1,Medium,Long,Expert,1,Wednesday,1,Moderate,2024-01
+0.57,1,Very Heavy,Low,Mid,9,Tuesday,19,Moderate,2024-09
+1.12,1,Heavy,Long,Expert,3,Monday,14,Minor,2025-03
+1.0,1,Very Heavy,Long,Junior,5,Sunday,5,Severe,2025-05
+1.85,0,Heavy,Very Long,Expert,9,Sunday,17,On Time,2025-09
+1.05,1,Heavy,Medium,Junior,10,Tuesday,1,Minor,2025-10
+0.84,0,Medium,Medium,Junior,6,Sunday,19,On Time,2025-06
+0.93,1,Very Heavy,Medium,Senior,5,Wednesday,7,Minor,2025-05
+1.87,1,Light,Very Long,Senior,1,Monday,17,Minor,2025-01
+0.28,1,Heavy,Low,Mid,4,Sunday,19,Minor,2025-04
+1.14,0,Light,Long,Junior,10,Friday,17,On Time,2024-10
+0.06,1,Light,Low,Junior,8,Sunday,10,Minor,2025-08
+1.65,0,Light,Long,Mid,5,Friday,5,On Time,2024-05
+0.49,0,Very Heavy,Low,Junior,6,Tuesday,22,On Time,2024-06
+0.42,1,Heavy,Low,Senior,12,Thursday,2,Minor,2025-12
+2.42,0,Medium,Very Long,Junior,11,Tuesday,13,On Time,2025-11
+0.93,0,Heavy,Medium,Junior,5,Friday,6,On Time,2024-05
+0.82,0,Heavy,Long,Mid,10,Thursday,10,On Time,2025-10
+1.09,1,Heavy,Long,Junior,8,Thursday,0,Moderate,2025-08
+2.45,1,Heavy,Very Long,Junior,5,Wednesday,8,Minor,2024-05
+0.53,1,Very Heavy,Medium,Expert,9,Thursday,0,Moderate,2025-09
+0.76,1,Medium,Medium,Mid,8,Sunday,21,Severe,2024-08
+0.44,1,Light,Low,Junior,11,Wednesday,17,Severe,2024-11
+0.06,1,Very Heavy,Low,Junior,1,Tuesday,14,Severe,2025-01
+0.26,1,Light,Low,Mid,4,Saturday,7,Minor,2024-04
+1.53,0,Heavy,Long,Expert,9,Monday,8,On Time,2025-09
+1.32,0,Medium,Medium,Junior,4,Monday,5,On Time,2024-04
+1.7,1,Heavy,Very Long,Mid,7,Thursday,22,Moderate,2025-07
+1.5,0,Medium,Long,Mid,11,Thursday,21,On Time,2025-11
+1.94,1,Medium,Long,Junior,6,Friday,4,Minor,2025-06
+1.12,1,Very Heavy,Long,Mid,7,Sunday,3,Severe,2024-07
+1.99,0,Medium,Very Long,Mid,2,Sunday,17,On Time,2025-02
+0.86,1,Heavy,Long,Senior,11,Sunday,19,Moderate,2025-11
+0.1,0,Very Heavy,Low,Mid,7,Wednesday,20,On Time,2024-07
+0.65,1,Medium,Medium,Expert,1,Wednesday,10,Minor,2025-01
+2.05,1,Medium,Very Long,Junior,3,Thursday,14,Moderate,2025-03
+0.67,1,Very Heavy,Medium,Mid,3,Thursday,19,Moderate,2024-03
+2.17,1,Heavy,Very Long,Senior,5,Thursday,19,Minor,2024-05
+1.18,1,Light,Medium,Junior,12,Thursday,4,Severe,2024-12
+0.87,1,Light,Medium,Senior,12,Monday,7,Minor,2025-12
+1.3,1,Very Heavy,Long,Mid,7,Thursday,1,Minor,2025-07
+0.81,1,Very Heavy,Long,Junior,11,Saturday,7,Minor,2024-11
+0.39,0,Very Heavy,Low,Expert,8,Wednesday,0,On Time,2025-08
+0.84,1,Light,Medium,Mid,12,Friday,9,Minor,2024-12
+1.42,1,Medium,Long,Mid,5,Thursday,16,Minor,2024-05
+1.8,1,Very Heavy,Very Long,Junior,5,Wednesday,21,Minor,2025-05
+0.47,0,Medium,Low,Expert,12,Friday,13,On Time,2024-12
+2.31,1,Light,Very Long,Expert,5,Tuesday,15,Minor,2024-05
+0.64,1,Very Heavy,Low,Junior,5,Saturday,7,Minor,2025-05
+1.03,0,Heavy,Long,Junior,11,Thursday,7,On Time,2024-11
+1.68,1,Medium,Very Long,Junior,7,Thursday,11,Severe,2025-07
+0.65,1,Heavy,Medium,Junior,5,Thursday,16,Minor,2025-05
+1.77,0,Heavy,Very Long,Mid,12,Sunday,7,On Time,2025-12
+0.59,1,Very Heavy,Low,Expert,5,Wednesday,9,Moderate,2024-05
+0.47,0,Heavy,Low,Junior,12,Wednesday,0,On Time,2024-12
+1.8,0,Very Heavy,Very Long,Junior,4,Saturday,13,On Time,2024-04
+1.81,0,Heavy,Long,Senior,8,Tuesday,20,On Time,2025-08
+1.08,1,Medium,Medium,Junior,3,Wednesday,3,Moderate,2024-03
+0.87,1,Light,Medium,Mid,2,Thursday,6,Minor,2024-02
+0.69,1,Medium,Medium,Expert,9,Saturday,4,Moderate,2025-09
+1.05,1,Heavy,Long,Junior,9,Saturday,18,Minor,2024-09
+0.8,1,Heavy,Medium,Junior,3,Monday,17,Minor,2025-03
+2.34,1,Light,Very Long,Junior,11,Sunday,15,Minor,2025-11
+0.7,1,Very Heavy,Low,Junior,5,Friday,19,Severe,2025-05
+0.38,0,Heavy,Low,Mid,10,Sunday,11,On Time,2024-10
+0.33,0,Heavy,Low,Mid,11,Saturday,6,On Time,2024-11
+0.7,1,Very Heavy,Medium,Junior,5,Saturday,17,Severe,2024-05
+0.57,1,Light,Low,Senior,1,Tuesday,4,Minor,2024-01
+0.39,0,Heavy,Low,Expert,8,Monday,21,On Time,2025-08
+1.06,1,Light,Medium,Expert,9,Wednesday,13,Moderate,2025-09
+2.66,0,Light,Very Long,Mid,4,Tuesday,16,On Time,2025-04
+0.47,0,Medium,Low,Senior,11,Friday,0,On Time,2025-11
+0.54,1,Medium,Medium,Expert,7,Wednesday,0,Minor,2025-07
+1.23,1,Heavy,Long,Expert,9,Thursday,23,Minor,2024-09
+2.31,1,Light,Very Long,Junior,3,Sunday,6,Minor,2025-03
+0.47,1,Heavy,Low,Junior,2,Sunday,10,Moderate,2025-02
+1.23,1,Heavy,Long,Junior,3,Tuesday,23,Minor,2025-03
+0.3,1,Light,Low,Junior,6,Saturday,19,Moderate,2024-06
+2.26,1,Heavy,Very Long,Expert,10,Thursday,3,Severe,2024-10
+1.59,1,Light,Very Long,Senior,10,Thursday,0,Minor,2024-10
+0.5,1,Heavy,Low,Mid,1,Sunday,19,Moderate,2025-01
+1.04,0,Light,Long,Expert,5,Wednesday,10,On Time,2024-05
+0.23,1,Very Heavy,Low,Junior,3,Sunday,19,Minor,2025-03
+0.65,1,Heavy,Medium,Expert,2,Thursday,2,Minor,2024-02
+1.34,1,Very Heavy,Very Long,Junior,3,Saturday,2,Minor,2024-03
+2.48,0,Light,Very Long,Senior,11,Tuesday,13,On Time,2024-11
+0.32,1,Very Heavy,Low,Junior,9,Sunday,22,Severe,2024-09
+0.84,1,Light,Medium,Senior,5,Friday,15,Minor,2024-05
+1.48,1,Light,Long,Junior,11,Sunday,12,Minor,2025-11
+1.19,0,Very Heavy,Long,Junior,11,Thursday,5,On Time,2024-11
+1.85,0,Medium,Very Long,Senior,9,Saturday,20,On Time,2024-09
+0.41,1,Heavy,Low,Mid,9,Saturday,16,Minor,2025-09
+1.08,1,Heavy,Medium,Mid,3,Monday,4,Minor,2025-03
+1.77,0,Heavy,Long,Senior,12,Sunday,12,On Time,2024-12
+1.13,1,Heavy,Long,Expert,10,Thursday,7,Minor,2024-10
+2.07,1,Light,Very Long,Expert,12,Wednesday,14,Severe,2024-12
+0.62,0,Light,Medium,Expert,9,Sunday,14,On Time,2025-09
+1.26,1,Medium,Long,Mid,6,Tuesday,0,Minor,2024-06
+0.12,1,Very Heavy,Low,Senior,11,Saturday,18,Minor,2024-11
+0.13,1,Light,Low,Junior,8,Thursday,15,Severe,2024-08
+0.53,1,Light,Medium,Mid,1,Sunday,8,Severe,2025-01
+1.77,1,Heavy,Very Long,Mid,6,Sunday,12,Severe,2025-06
+0.34,0,Light,Low,Senior,5,Sunday,0,On Time,2024-05
+1.08,1,Light,Medium,Junior,11,Friday,17,Moderate,2025-11
+0.88,1,Heavy,Long,Mid,7,Friday,15,Minor,2024-07
+2.16,1,Heavy,Very Long,Mid,1,Tuesday,10,Minor,2025-01
+1.99,1,Medium,Long,Junior,4,Wednesday,22,Severe,2025-04
+1.51,1,Medium,Long,Mid,12,Saturday,5,Moderate,2024-12
+1.46,0,Light,Very Long,Senior,9,Friday,18,On Time,2025-09
+0.89,0,Very Heavy,Medium,Junior,5,Thursday,14,On Time,2024-05
+2.27,1,Medium,Very Long,Junior,9,Sunday,14,Minor,2025-09
+1.69,0,Heavy,Very Long,Senior,5,Wednesday,18,On Time,2024-05
+2.22,0,Very Heavy,Very Long,Mid,8,Thursday,20,On Time,2025-08
+2.21,0,Light,Very Long,Senior,1,Thursday,9,On Time,2024-01
+0.45,1,Medium,Low,Senior,12,Tuesday,1,Severe,2025-12
+0.99,1,Medium,Medium,Expert,3,Monday,23,Minor,2025-03
+0.09,0,Medium,Low,Mid,6,Wednesday,18,On Time,2025-06
+2.03,0,Medium,Very Long,Expert,5,Sunday,12,On Time,2024-05
+1.97,0,Heavy,Very Long,Junior,5,Friday,9,On Time,2024-05
+0.84,0,Light,Medium,Senior,2,Friday,22,On Time,2024-02
+0.5,1,Light,Low,Mid,10,Wednesday,1,Minor,2025-10
+0.35,1,Very Heavy,Low,Senior,12,Wednesday,12,Severe,2025-12
+0.38,1,Very Heavy,Low,Junior,3,Tuesday,13,Severe,2024-03
+1.41,1,Light,Very Long,Junior,11,Sunday,5,Minor,2025-11
+0.41,1,Light,Low,Junior,6,Sunday,1,Severe,2024-06
+0.99,1,Very Heavy,Medium,Senior,11,Friday,14,Moderate,2024-11
+1.56,1,Light,Long,Mid,6,Monday,7,Severe,2025-06
+1.93,1,Heavy,Very Long,Senior,1,Thursday,8,Severe,2025-01
+2.46,1,Very Heavy,Very Long,Junior,8,Tuesday,0,Severe,2024-08
+0.98,1,Heavy,Long,Expert,4,Friday,10,Minor,2024-04
+1.09,1,Heavy,Long,Expert,10,Tuesday,17,Severe,2024-10
+0.49,0,Light,Low,Mid,9,Monday,6,On Time,2024-09
+0.75,1,Heavy,Medium,Mid,5,Friday,20,Severe,2024-05
+1.61,0,Heavy,Very Long,Expert,1,Wednesday,9,On Time,2024-01
+0.99,0,Medium,Medium,Expert,7,Thursday,23,On Time,2024-07
+1.36,1,Heavy,Long,Junior,10,Thursday,2,Severe,2024-10
+0.61,1,Medium,Medium,Senior,4,Wednesday,23,Minor,2025-04
+0.45,1,Light,Low,Junior,3,Wednesday,1,Minor,2025-03
+0.86,1,Light,Medium,Expert,11,Saturday,23,Minor,2025-11
+2.52,1,Light,Very Long,Mid,12,Monday,17,Moderate,2024-12
+1.71,1,Light,Very Long,Mid,10,Thursday,15,Minor,2025-10
+1.0,1,Light,Long,Mid,3,Thursday,3,Moderate,2025-03
+1.23,0,Very Heavy,Long,Senior,7,Sunday,2,On Time,2025-07
+1.17,1,Light,Long,Junior,9,Monday,8,Minor,2024-09
+1.13,1,Very Heavy,Long,Expert,9,Sunday,18,Minor,2024-09
+1.47,0,Heavy,Long,Junior,10,Thursday,15,On Time,2024-10
+1.69,1,Light,Long,Expert,1,Saturday,5,Minor,2024-01
+1.03,0,Light,Medium,Senior,12,Monday,5,On Time,2025-12
+2.48,1,Light,Very Long,Junior,10,Saturday,5,Minor,2025-10
+0.64,1,Light,Medium,Junior,11,Monday,20,Severe,2025-11
+0.75,1,Medium,Medium,Senior,11,Sunday,9,Moderate,2025-11
+1.09,0,Light,Long,Senior,7,Friday,17,On Time,2025-07
+1.84,1,Heavy,Very Long,Expert,10,Wednesday,9,Severe,2024-10
+0.12,1,Heavy,Low,Mid,4,Sunday,7,Minor,2024-04
+2.13,1,Heavy,Very Long,Mid,12,Tuesday,15,Minor,2025-12
+0.54,1,Medium,Medium,Junior,9,Monday,1,Moderate,2025-09
+0.4,0,Heavy,Low,Junior,10,Wednesday,1,On Time,2024-10
+2.13,1,Very Heavy,Very Long,Mid,11,Thursday,11,Severe,2024-11
+0.59,1,Heavy,Medium,Expert,3,Saturday,3,Severe,2025-03
+2.17,1,Medium,Very Long,Junior,5,Thursday,3,Severe,2025-05
+0.15,1,Very Heavy,Low,Expert,11,Monday,17,Minor,2024-11
+0.96,1,Very Heavy,Medium,Senior,7,Thursday,5,Minor,2025-07
+1.03,1,Heavy,Medium,Expert,5,Monday,19,Minor,2024-05
+2.25,1,Heavy,Very Long,Senior,4,Friday,3,Severe,2024-04
+2.07,1,Medium,Very Long,Mid,11,Monday,2,Minor,2025-11
+1.25,1,Very Heavy,Long,Expert,7,Tuesday,10,Moderate,2024-07
+1.45,1,Heavy,Long,Expert,10,Friday,15,Minor,2024-10
+2.77,1,Heavy,Very Long,Mid,8,Sunday,11,Moderate,2024-08
+0.45,1,Heavy,Low,Junior,1,Monday,2,Moderate,2024-01
+1.59,0,Very Heavy,Long,Junior,2,Wednesday,19,On Time,2024-02
+0.07,0,Light,Low,Senior,10,Wednesday,23,On Time,2025-10
+0.17,0,Light,Low,Mid,1,Wednesday,0,On Time,2025-01
+0.4,1,Very Heavy,Low,Senior,3,Tuesday,11,Severe,2024-03
+1.94,0,Light,Very Long,Expert,7,Thursday,17,On Time,2025-07
+1.22,1,Light,Very Long,Senior,7,Friday,0,Minor,2024-07
+2.11,1,Light,Very Long,Junior,6,Wednesday,1,Moderate,2025-06
+1.38,0,Heavy,Very Long,Expert,7,Saturday,12,On Time,2024-07
+0.24,1,Heavy,Low,Expert,10,Friday,18,Minor,2024-10
+1.36,1,Heavy,Long,Expert,10,Sunday,23,Moderate,2024-10
+2.26,1,Medium,Very Long,Senior,1,Tuesday,6,Moderate,2025-01
+2.21,1,Heavy,Very Long,Expert,4,Monday,19,Minor,2024-04
+1.82,1,Very Heavy,Very Long,Expert,8,Tuesday,9,Minor,2024-08
+0.14,0,Very Heavy,Low,Junior,10,Monday,12,On Time,2025-10
+0.66,0,Heavy,Medium,Mid,4,Monday,8,On Time,2024-04
+1.45,1,Heavy,Very Long,Mid,3,Wednesday,14,Minor,2024-03
+1.17,1,Light,Long,Junior,8,Tuesday,5,Minor,2024-08
+1.46,0,Light,Long,Expert,11,Saturday,10,On Time,2024-11
+0.68,1,Medium,Medium,Junior,12,Sunday,10,Minor,2025-12
+1.9,1,Very Heavy,Very Long,Expert,12,Tuesday,3,Minor,2025-12
+0.53,1,Light,Low,Junior,5,Monday,22,Minor,2025-05
+0.87,0,Light,Medium,Expert,12,Saturday,11,On Time,2025-12
+0.3,1,Medium,Low,Junior,3,Wednesday,5,Minor,2025-03
+1.57,0,Very Heavy,Long,Expert,6,Sunday,5,On Time,2024-06
+0.89,1,Light,Medium,Mid,3,Tuesday,0,Minor,2025-03
+0.54,1,Light,Low,Mid,10,Saturday,5,Minor,2025-10
+2.09,1,Light,Very Long,Expert,2,Friday,2,Minor,2025-02
+0.29,0,Very Heavy,Low,Expert,11,Sunday,15,On Time,2025-11
+2.55,0,Light,Very Long,Junior,8,Sunday,9,On Time,2025-08
+0.09,1,Medium,Low,Expert,12,Tuesday,8,Minor,2025-12
+0.16,1,Medium,Low,Mid,4,Monday,17,Minor,2025-04
+1.51,1,Heavy,Long,Mid,6,Sunday,10,Minor,2025-06
+2.0,1,Medium,Very Long,Mid,3,Tuesday,5,Minor,2025-03
+1.62,0,Light,Very Long,Mid,11,Sunday,12,On Time,2024-11
+0.38,1,Very Heavy,Low,Junior,4,Monday,19,Moderate,2025-04
+0.24,1,Heavy,Low,Junior,8,Sunday,10,Minor,2025-08
+2.2,1,Heavy,Very Long,Senior,8,Wednesday,15,Minor,2024-08
+1.53,1,Medium,Long,Senior,10,Sunday,1,Minor,2024-10
+0.23,1,Medium,Low,Mid,9,Tuesday,22,Minor,2024-09
+1.24,1,Very Heavy,Very Long,Junior,4,Wednesday,4,Minor,2024-04
+1.07,1,Very Heavy,Medium,Mid,8,Friday,4,Minor,2025-08
+0.92,0,Very Heavy,Medium,Junior,12,Thursday,16,On Time,2024-12
+1.06,0,Very Heavy,Medium,Junior,8,Saturday,6,On Time,2024-08
+1.08,1,Very Heavy,Long,Expert,9,Monday,5,Moderate,2025-09
+0.25,0,Medium,Low,Senior,11,Wednesday,7,On Time,2024-11
+0.29,1,Light,Low,Mid,3,Wednesday,19,Moderate,2025-03
+1.86,0,Medium,Very Long,Expert,5,Wednesday,23,On Time,2025-05
+1.8,1,Medium,Very Long,Senior,1,Friday,17,Severe,2025-01
+0.51,0,Medium,Low,Senior,11,Thursday,4,On Time,2024-11
+0.74,1,Heavy,Medium,Mid,12,Monday,21,Moderate,2025-12
+0.34,1,Heavy,Low,Mid,5,Saturday,6,Minor,2025-05
+1.09,1,Very Heavy,Medium,Senior,3,Saturday,22,Moderate,2025-03
+0.38,1,Heavy,Low,Mid,4,Wednesday,6,Minor,2025-04
+1.24,1,Heavy,Long,Senior,7,Monday,17,Minor,2024-07
+1.9,1,Very Heavy,Long,Mid,3,Sunday,8,Minor,2025-03
+1.5,0,Light,Long,Expert,12,Tuesday,14,On Time,2024-12
+0.56,0,Light,Low,Senior,1,Monday,8,On Time,2024-01
+1.43,0,Light,Long,Mid,2,Wednesday,11,On Time,2025-02
+2.68,0,Medium,Very Long,Mid,8,Sunday,16,On Time,2025-08
+1.58,1,Light,Very Long,Junior,5,Sunday,18,Moderate,2025-05
+0.86,1,Very Heavy,Medium,Expert,1,Monday,20,Severe,2025-01
+0.65,1,Medium,Medium,Expert,3,Tuesday,4,Severe,2024-03
+2.32,1,Light,Very Long,Mid,10,Friday,5,Moderate,2025-10
+1.92,1,Medium,Long,Expert,10,Sunday,4,Moderate,2024-10
+0.28,1,Medium,Low,Junior,12,Saturday,11,Moderate,2025-12
+0.83,0,Medium,Low,Junior,11,Wednesday,8,On Time,2025-11
+0.32,0,Light,Low,Junior,5,Wednesday,11,On Time,2025-05
+0.57,1,Heavy,Medium,Mid,3,Sunday,14,Moderate,2025-03
+2.05,0,Very Heavy,Very Long,Junior,6,Friday,21,On Time,2024-06
+1.78,1,Very Heavy,Very Long,Junior,7,Wednesday,5,Minor,2025-07
+0.85,0,Light,Medium,Senior,12,Sunday,22,On Time,2025-12
+1.82,1,Heavy,Long,Junior,4,Thursday,0,Minor,2024-04
+0.92,0,Very Heavy,Long,Expert,8,Friday,18,On Time,2025-08
+1.62,0,Heavy,Very Long,Expert,10,Friday,1,On Time,2025-10
+1.34,0,Medium,Long,Mid,11,Sunday,4,On Time,2025-11
+0.65,1,Heavy,Low,Junior,2,Sunday,3,Minor,2024-02
+1.49,1,Light,Long,Junior,5,Saturday,5,Minor,2024-05
+2.4,1,Light,Very Long,Junior,10,Tuesday,15,Minor,2024-10
+0.96,1,Very Heavy,Medium,Senior,9,Saturday,1,Severe,2024-09
+1.16,1,Heavy,Medium,Senior,12,Tuesday,23,Moderate,2024-12
+1.74,1,Very Heavy,Very Long,Expert,2,Friday,11,Minor,2024-02
+1.42,0,Light,Long,Junior,8,Monday,7,On Time,2024-08
+0.71,0,Light,Medium,Mid,12,Tuesday,15,On Time,2024-12
+1.01,1,Very Heavy,Long,Senior,6,Tuesday,6,Minor,2025-06
+0.53,1,Heavy,Medium,Senior,2,Friday,15,Severe,2024-02
+1.98,0,Heavy,Very Long,Expert,4,Friday,17,On Time,2025-04
+0.76,0,Light,Medium,Senior,11,Thursday,12,On Time,2025-11
+0.42,1,Heavy,Low,Senior,10,Monday,21,Moderate,2025-10
+0.6,1,Heavy,Medium,Senior,5,Friday,0,Severe,2025-05
+1.87,1,Very Heavy,Long,Junior,11,Monday,1,Minor,2024-11
+0.08,1,Light,Low,Expert,3,Tuesday,20,Minor,2025-03
+0.71,0,Medium,Medium,Expert,4,Wednesday,0,On Time,2025-04
+0.46,1,Light,Low,Junior,5,Saturday,8,Minor,2025-05
+0.66,0,Light,Medium,Mid,6,Tuesday,18,On Time,2025-06
+0.21,1,Heavy,Low,Senior,2,Friday,22,Minor,2025-02
+2.33,1,Medium,Very Long,Senior,11,Wednesday,2,Minor,2024-11
+1.06,1,Heavy,Medium,Mid,5,Thursday,5,Moderate,2024-05
+2.3,0,Heavy,Very Long,Junior,11,Thursday,11,On Time,2024-11
+0.38,1,Medium,Low,Junior,6,Tuesday,23,Minor,2024-06
+1.25,1,Light,Medium,Senior,11,Tuesday,15,Minor,2024-11
+0.28,1,Heavy,Low,Mid,3,Sunday,8,Minor,2025-03
+0.71,1,Very Heavy,Medium,Senior,1,Saturday,17,Minor,2025-01
+0.35,1,Very Heavy,Low,Senior,4,Monday,1,Moderate,2025-04
+1.84,0,Heavy,Long,Senior,11,Monday,8,On Time,2025-11
+0.63,1,Heavy,Low,Mid,1,Friday,19,Minor,2025-01
+2.17,0,Medium,Very Long,Mid,10,Saturday,1,On Time,2024-10
+0.99,1,Heavy,Long,Expert,7,Tuesday,1,Minor,2025-07
+1.32,1,Medium,Long,Junior,8,Saturday,2,Minor,2024-08
+2.11,0,Very Heavy,Very Long,Junior,12,Monday,18,On Time,2024-12
+1.33,1,Medium,Long,Mid,3,Friday,3,Severe,2024-03
+0.85,1,Light,Medium,Mid,2,Friday,2,Severe,2024-02
+0.84,1,Heavy,Medium,Mid,1,Wednesday,16,Minor,2025-01
+0.89,0,Light,Long,Expert,11,Friday,9,On Time,2024-11
+1.74,0,Medium,Very Long,Senior,3,Saturday,22,On Time,2025-03
+0.36,1,Very Heavy,Low,Senior,4,Monday,10,Minor,2025-04
+0.74,1,Heavy,Medium,Expert,6,Friday,3,Moderate,2024-06
+1.24,1,Very Heavy,Very Long,Expert,12,Thursday,19,Moderate,2025-12
+1.12,1,Very Heavy,Medium,Expert,2,Monday,11,Moderate,2024-02
+0.81,1,Very Heavy,Medium,Expert,9,Thursday,9,Moderate,2025-09
+1.76,1,Medium,Very Long,Senior,7,Thursday,5,Minor,2025-07
+0.78,1,Very Heavy,Medium,Expert,1,Tuesday,15,Moderate,2025-01
+2.21,1,Heavy,Very Long,Mid,12,Saturday,23,Moderate,2025-12
+0.06,1,Light,Low,Junior,3,Friday,2,Minor,2025-03
+0.47,0,Medium,Low,Senior,5,Saturday,1,On Time,2025-05
+2.78,0,Heavy,Very Long,Junior,9,Wednesday,7,On Time,2024-09
+1.52,1,Medium,Very Long,Senior,10,Tuesday,17,Severe,2024-10
+1.39,1,Heavy,Long,Senior,4,Thursday,19,Moderate,2025-04
+0.77,0,Heavy,Medium,Expert,1,Wednesday,17,On Time,2025-01
+1.83,1,Heavy,Very Long,Senior,6,Saturday,21,Minor,2024-06
+2.42,1,Heavy,Very Long,Junior,10,Monday,1,Minor,2025-10
+2.23,1,Medium,Very Long,Senior,12,Tuesday,0,Moderate,2025-12
+1.93,0,Light,Very Long,Expert,2,Tuesday,0,On Time,2024-02
+1.12,1,Light,Long,Senior,9,Wednesday,1,Moderate,2025-09
+0.11,0,Very Heavy,Low,Junior,3,Thursday,12,On Time,2024-03
+0.55,1,Light,Medium,Mid,1,Tuesday,18,Severe,2024-01
+1.42,1,Very Heavy,Long,Expert,4,Tuesday,16,Severe,2024-04
+0.84,1,Medium,Medium,Senior,7,Monday,3,Minor,2025-07
+1.78,1,Light,Very Long,Mid,5,Thursday,0,Minor,2025-05
+0.09,1,Heavy,Low,Expert,10,Thursday,18,Minor,2024-10
+0.83,1,Heavy,Medium,Junior,7,Friday,16,Minor,2024-07
+1.92,1,Medium,Very Long,Senior,8,Thursday,21,Minor,2024-08
+1.55,1,Light,Long,Mid,10,Wednesday,3,Minor,2024-10
+2.89,0,Light,Very Long,Expert,8,Tuesday,21,On Time,2024-08
+0.58,1,Very Heavy,Low,Mid,9,Thursday,22,Minor,2025-09
+0.75,0,Light,Medium,Junior,10,Monday,12,On Time,2025-10
+0.13,0,Light,Low,Junior,7,Friday,3,On Time,2025-07
+1.99,1,Heavy,Very Long,Junior,4,Wednesday,3,Minor,2025-04
+0.88,0,Light,Long,Mid,12,Tuesday,2,On Time,2025-12
+0.77,1,Light,Low,Expert,2,Sunday,15,Minor,2024-02
+0.54,0,Medium,Low,Mid,7,Monday,23,On Time,2025-07
+0.38,1,Light,Low,Mid,11,Thursday,18,Severe,2024-11
+0.08,1,Very Heavy,Low,Junior,1,Wednesday,5,Moderate,2024-01
+0.34,1,Light,Low,Expert,8,Friday,21,Minor,2025-08
+2.06,1,Medium,Very Long,Expert,5,Monday,8,Minor,2025-05
+1.17,1,Very Heavy,Long,Senior,9,Sunday,7,Moderate,2025-09
+0.11,0,Very Heavy,Low,Senior,4,Tuesday,20,On Time,2024-04
+0.69,1,Medium,Low,Senior,7,Friday,5,Moderate,2025-07
+1.74,1,Very Heavy,Long,Mid,11,Monday,4,Minor,2024-11
+1.39,1,Light,Long,Senior,5,Saturday,2,Minor,2025-05
+1.45,1,Medium,Long,Senior,5,Friday,0,Moderate,2025-05
+0.46,0,Heavy,Low,Expert,2,Thursday,19,On Time,2025-02
+1.09,0,Light,Long,Senior,11,Monday,7,On Time,2025-11
+0.41,1,Heavy,Low,Junior,10,Thursday,22,Minor,2025-10
+1.02,1,Light,Medium,Junior,9,Friday,7,Severe,2025-09
+2.05,0,Very Heavy,Very Long,Mid,2,Monday,1,On Time,2025-02
+1.46,0,Medium,Long,Junior,10,Saturday,2,On Time,2025-10
+0.77,1,Heavy,Low,Mid,9,Monday,14,Minor,2025-09
+0.23,1,Heavy,Low,Junior,6,Friday,19,Severe,2024-06
+2.36,1,Light,Very Long,Mid,1,Thursday,14,Severe,2026-01
+1.44,1,Very Heavy,Long,Senior,2,Friday,16,Moderate,2024-02
+0.47,1,Heavy,Low,Junior,12,Tuesday,6,Moderate,2025-12
+0.91,1,Heavy,Long,Mid,5,Wednesday,17,Minor,2025-05
+0.92,0,Light,Medium,Junior,4,Saturday,21,On Time,2025-04
+0.61,1,Heavy,Low,Mid,6,Tuesday,5,Severe,2025-06
+1.4,1,Medium,Very Long,Expert,9,Wednesday,7,Minor,2024-09
+2.07,1,Light,Very Long,Junior,1,Saturday,15,Minor,2024-01
+2.31,1,Very Heavy,Very Long,Senior,2,Monday,18,Minor,2024-02
+1.52,1,Light,Long,Junior,3,Saturday,15,Moderate,2025-03
+0.53,1,Very Heavy,Medium,Junior,4,Thursday,11,Minor,2024-04
+1.4,0,Medium,Very Long,Expert,5,Sunday,16,On Time,2024-05
+2.41,0,Medium,Very Long,Mid,4,Thursday,19,On Time,2024-04
+0.84,1,Light,Medium,Junior,9,Sunday,4,Moderate,2024-09
+1.64,1,Light,Very Long,Junior,4,Tuesday,13,Minor,2025-04
+1.28,1,Medium,Long,Junior,5,Friday,10,Severe,2024-05
+0.78,1,Medium,Medium,Junior,1,Wednesday,12,Moderate,2025-01
+1.84,1,Light,Very Long,Mid,8,Wednesday,16,Minor,2025-08
+0.78,1,Heavy,Medium,Mid,6,Saturday,17,Minor,2024-06
+1.15,1,Very Heavy,Long,Junior,1,Wednesday,11,Moderate,2025-01
+1.25,0,Heavy,Long,Junior,8,Thursday,15,On Time,2025-08
+0.73,0,Very Heavy,Low,Mid,1,Wednesday,16,On Time,2025-01
+1.67,1,Medium,Long,Expert,9,Friday,21,Minor,2025-09
+0.73,1,Heavy,Medium,Junior,11,Monday,9,Minor,2024-11
+0.33,0,Light,Low,Expert,6,Saturday,22,On Time,2025-06
+0.77,1,Very Heavy,Medium,Expert,11,Saturday,20,Moderate,2025-11
+0.57,0,Medium,Medium,Expert,8,Saturday,17,On Time,2024-08
+1.07,1,Heavy,Long,Senior,5,Monday,15,Minor,2025-05
+0.83,1,Medium,Medium,Senior,7,Saturday,6,Minor,2024-07
+1.65,1,Medium,Very Long,Junior,12,Thursday,7,Minor,2024-12
+1.45,0,Light,Very Long,Junior,7,Saturday,12,On Time,2025-07
+0.87,1,Very Heavy,Long,Mid,6,Friday,3,Moderate,2025-06
+1.32,1,Very Heavy,Very Long,Mid,8,Friday,5,Moderate,2024-08
+1.27,1,Light,Long,Junior,9,Tuesday,14,Minor,2025-09
+1.57,1,Very Heavy,Long,Junior,3,Thursday,17,Minor,2024-03
+0.44,0,Heavy,Low,Junior,8,Wednesday,17,On Time,2024-08
+0.11,1,Light,Low,Senior,4,Wednesday,19,Severe,2024-04
+0.86,1,Light,Medium,Junior,7,Sunday,11,Severe,2024-07
+0.55,1,Medium,Low,Senior,7,Sunday,16,Minor,2024-07
+1.06,1,Medium,Long,Junior,11,Monday,19,Moderate,2024-11
+0.06,1,Medium,Low,Mid,3,Saturday,21,Moderate,2025-03
+1.62,1,Very Heavy,Long,Junior,2,Saturday,9,Minor,2025-02
+0.1,1,Light,Low,Senior,12,Monday,18,Minor,2024-12
+0.3,0,Light,Low,Junior,9,Saturday,0,On Time,2024-09
+1.12,1,Light,Long,Junior,5,Saturday,11,Minor,2025-05
+0.56,1,Heavy,Medium,Senior,5,Wednesday,13,Minor,2025-05
+1.67,1,Medium,Long,Mid,6,Monday,21,Minor,2024-06
+0.62,1,Heavy,Low,Expert,3,Sunday,0,Moderate,2025-03
+1.2,0,Very Heavy,Very Long,Senior,4,Monday,11,On Time,2024-04
+1.56,1,Heavy,Long,Mid,11,Monday,5,Minor,2024-11
+0.81,1,Heavy,Low,Expert,8,Friday,16,Moderate,2025-08
+0.55,1,Very Heavy,Medium,Senior,2,Sunday,18,Moderate,2025-02
+1.03,1,Light,Long,Senior,11,Saturday,16,Moderate,2024-11
+1.24,1,Medium,Very Long,Junior,9,Friday,20,Minor,2024-09
+0.65,1,Light,Low,Senior,11,Sunday,1,Severe,2024-11
+1.94,1,Very Heavy,Very Long,Senior,11,Wednesday,11,Minor,2024-11
+1.72,1,Light,Very Long,Senior,2,Tuesday,18,Minor,2025-02
+0.18,1,Heavy,Low,Mid,10,Monday,4,Severe,2024-10
+1.02,0,Very Heavy,Medium,Expert,10,Tuesday,11,On Time,2024-10
+1.21,1,Heavy,Long,Mid,11,Saturday,22,Moderate,2024-11
+1.02,1,Medium,Medium,Mid,3,Thursday,8,Moderate,2025-03
+0.89,1,Light,Medium,Mid,11,Saturday,20,Severe,2024-11
+1.36,1,Light,Very Long,Mid,12,Sunday,6,Minor,2025-12
+1.91,1,Light,Very Long,Junior,3,Sunday,0,Severe,2024-03
+0.23,1,Heavy,Low,Junior,1,Monday,19,Minor,2025-01
+0.14,1,Light,Low,Expert,5,Saturday,2,Minor,2024-05
+0.36,0,Light,Low,Expert,6,Tuesday,2,On Time,2024-06
+2.04,1,Very Heavy,Very Long,Expert,4,Tuesday,14,Severe,2024-04
+1.9,0,Light,Long,Senior,11,Sunday,5,On Time,2025-11
+1.03,1,Medium,Long,Mid,5,Friday,2,Moderate,2024-05
+2.81,1,Light,Very Long,Senior,8,Saturday,0,Minor,2024-08
+1.79,0,Light,Long,Expert,1,Tuesday,4,On Time,2025-01
+1.82,1,Heavy,Very Long,Junior,5,Friday,22,Minor,2024-05
+1.37,0,Heavy,Long,Senior,5,Wednesday,9,On Time,2025-05
+0.59,1,Light,Low,Mid,1,Friday,14,Minor,2025-01
+0.92,1,Heavy,Medium,Junior,12,Sunday,15,Moderate,2024-12
+0.79,0,Very Heavy,Medium,Mid,10,Saturday,20,On Time,2025-10
+0.52,1,Medium,Low,Senior,7,Friday,15,Moderate,2025-07
+0.59,1,Light,Medium,Mid,8,Monday,4,Minor,2025-08
+0.15,1,Heavy,Low,Expert,10,Thursday,17,Minor,2024-10
+2.05,1,Very Heavy,Very Long,Junior,7,Sunday,21,Severe,2024-07
+0.14,1,Heavy,Low,Mid,12,Thursday,2,Moderate,2025-12
+0.96,0,Medium,Long,Mid,8,Tuesday,8,On Time,2025-08
+1.48,0,Light,Long,Expert,8,Monday,21,On Time,2024-08
+2.71,1,Heavy,Very Long,Expert,8,Sunday,14,Moderate,2025-08
+0.68,1,Medium,Medium,Expert,11,Saturday,13,Moderate,2025-11
+1.85,1,Heavy,Very Long,Junior,6,Friday,2,Minor,2024-06
+1.72,0,Medium,Very Long,Expert,7,Friday,20,On Time,2024-07
+1.86,0,Light,Very Long,Junior,5,Sunday,13,On Time,2024-05
+0.71,1,Very Heavy,Medium,Mid,8,Saturday,13,Minor,2024-08
+1.14,0,Very Heavy,Long,Senior,3,Tuesday,11,On Time,2025-03
+0.81,1,Very Heavy,Medium,Junior,5,Tuesday,9,Severe,2024-05
+0.13,1,Light,Low,Senior,8,Thursday,15,Severe,2024-08
+0.09,1,Very Heavy,Low,Junior,7,Monday,8,Minor,2024-07
+0.07,1,Heavy,Low,Junior,4,Friday,6,Moderate,2024-04
+0.94,1,Medium,Medium,Expert,6,Sunday,4,Minor,2024-06
+0.36,0,Light,Low,Mid,11,Wednesday,21,On Time,2024-11
+1.5,0,Medium,Very Long,Senior,1,Sunday,2,On Time,2025-01
+0.57,1,Heavy,Medium,Senior,1,Wednesday,13,Moderate,2024-01
+0.11,1,Light,Low,Junior,12,Sunday,13,Severe,2024-12
+1.69,0,Very Heavy,Very Long,Mid,8,Saturday,14,On Time,2024-08
+0.92,1,Light,Medium,Expert,10,Wednesday,21,Minor,2024-10
+0.96,1,Medium,Medium,Senior,9,Thursday,4,Minor,2024-09
+0.9,1,Light,Medium,Mid,6,Sunday,1,Severe,2024-06
+0.62,1,Medium,Low,Junior,9,Tuesday,20,Moderate,2025-09
+0.15,1,Heavy,Low,Senior,6,Monday,16,Severe,2024-06
+0.44,1,Medium,Low,Senior,11,Saturday,15,Moderate,2025-11
+0.26,0,Very Heavy,Low,Mid,5,Saturday,12,On Time,2025-05
+1.05,1,Heavy,Medium,Expert,9,Sunday,20,Minor,2024-09
+1.98,1,Very Heavy,Very Long,Junior,2,Thursday,14,Moderate,2024-02
+0.6,0,Heavy,Medium,Senior,7,Monday,2,On Time,2025-07
+0.64,1,Light,Low,Expert,4,Friday,15,Moderate,2024-04
+2.23,0,Very Heavy,Very Long,Senior,3,Sunday,8,On Time,2024-03
+0.96,0,Heavy,Medium,Junior,3,Thursday,2,On Time,2025-03
+1.12,1,Medium,Medium,Expert,4,Saturday,10,Minor,2025-04
+0.59,1,Very Heavy,Medium,Senior,9,Sunday,11,Moderate,2025-09
+0.93,1,Light,Medium,Expert,8,Friday,4,Severe,2025-08
+1.44,1,Light,Long,Expert,5,Monday,17,Minor,2024-05
+0.07,0,Light,Low,Mid,10,Wednesday,20,On Time,2024-10
+0.6,1,Medium,Low,Junior,7,Tuesday,13,Minor,2024-07
+0.94,1,Heavy,Medium,Mid,11,Sunday,16,Moderate,2025-11
+1.35,0,Heavy,Long,Expert,5,Wednesday,18,On Time,2024-05
+0.86,1,Very Heavy,Medium,Mid,2,Tuesday,19,Minor,2024-02
+0.53,1,Heavy,Low,Junior,7,Sunday,17,Minor,2024-07
+1.09,1,Very Heavy,Medium,Expert,9,Sunday,7,Minor,2024-09
+0.66,1,Medium,Medium,Junior,5,Thursday,6,Minor,2025-05
+1.54,1,Very Heavy,Very Long,Mid,2,Friday,2,Moderate,2025-02
+0.48,0,Very Heavy,Medium,Junior,7,Sunday,1,On Time,2025-07
+1.59,0,Medium,Very Long,Junior,12,Thursday,19,On Time,2024-12
+1.23,1,Light,Very Long,Junior,4,Monday,2,Moderate,2025-04
+1.85,0,Heavy,Long,Expert,3,Thursday,7,On Time,2024-03
+1.7,0,Heavy,Very Long,Senior,4,Sunday,23,On Time,2024-04
+0.52,0,Heavy,Low,Junior,12,Tuesday,21,On Time,2025-12
+2.59,0,Very Heavy,Very Long,Junior,3,Tuesday,7,On Time,2025-03
+1.27,1,Heavy,Long,Expert,6,Sunday,12,Minor,2025-06
+2.32,1,Light,Very Long,Expert,12,Monday,23,Moderate,2024-12
+2.05,1,Light,Very Long,Expert,6,Monday,2,Moderate,2025-06
+0.54,0,Light,Medium,Expert,8,Saturday,10,On Time,2024-08
+2.66,0,Medium,Very Long,Expert,4,Monday,12,On Time,2024-04
+0.78,1,Light,Medium,Mid,9,Wednesday,7,Minor,2025-09
+0.66,1,Very Heavy,Medium,Mid,2,Saturday,0,Minor,2025-02
+0.99,1,Medium,Medium,Junior,4,Friday,9,Moderate,2025-04
+0.99,0,Very Heavy,Medium,Senior,9,Sunday,21,On Time,2024-09
+0.86,1,Medium,Medium,Junior,3,Saturday,9,Minor,2024-03
+2.77,0,Heavy,Very Long,Senior,9,Sunday,6,On Time,2024-09
+1.84,0,Heavy,Long,Junior,8,Saturday,2,On Time,2025-08
+2.72,1,Medium,Very Long,Mid,10,Friday,21,Minor,2024-10
+1.68,1,Heavy,Very Long,Junior,11,Thursday,20,Moderate,2025-11
+1.65,1,Light,Long,Expert,12,Monday,15,Moderate,2024-12
+1.86,1,Light,Very Long,Mid,6,Saturday,23,Minor,2025-06
+0.1,1,Heavy,Low,Mid,11,Friday,5,Minor,2024-11
+1.24,0,Light,Long,Junior,12,Monday,13,On Time,2024-12
+0.48,1,Medium,Low,Junior,10,Saturday,1,Minor,2025-10
+1.2,1,Light,Long,Mid,10,Saturday,11,Minor,2024-10
+1.32,0,Very Heavy,Long,Mid,9,Friday,4,On Time,2024-09
+0.08,0,Light,Low,Junior,10,Wednesday,4,On Time,2025-10
+0.92,1,Light,Medium,Senior,10,Saturday,14,Minor,2025-10
+2.04,0,Heavy,Very Long,Expert,3,Thursday,0,On Time,2024-03
+0.62,1,Light,Medium,Mid,5,Wednesday,21,Minor,2025-05
+0.55,0,Light,Medium,Junior,12,Saturday,4,On Time,2025-12
+0.79,1,Heavy,Medium,Mid,11,Saturday,7,Minor,2025-11
+1.64,0,Medium,Long,Junior,8,Wednesday,18,On Time,2025-08
+1.2,0,Very Heavy,Very Long,Senior,11,Friday,2,On Time,2025-11
+1.31,0,Very Heavy,Medium,Junior,12,Monday,3,On Time,2024-12
+0.91,1,Very Heavy,Long,Mid,6,Thursday,22,Severe,2025-06
+0.55,1,Light,Medium,Mid,8,Sunday,18,Severe,2025-08
+0.93,0,Light,Medium,Mid,2,Wednesday,22,On Time,2025-02
+1.56,1,Light,Long,Mid,12,Tuesday,0,Minor,2025-12
+1.78,1,Very Heavy,Long,Expert,2,Tuesday,4,Minor,2024-02
+0.62,0,Medium,Low,Expert,7,Saturday,7,On Time,2025-07
+0.06,1,Medium,Low,Junior,6,Tuesday,16,Severe,2024-06
+1.5,1,Light,Very Long,Junior,9,Thursday,4,Severe,2025-09
+1.69,0,Light,Long,Mid,4,Monday,15,On Time,2024-04
+1.46,1,Medium,Very Long,Junior,10,Friday,15,Minor,2025-10
+1.4,0,Light,Long,Junior,12,Saturday,0,On Time,2025-12
+1.17,0,Heavy,Long,Expert,6,Thursday,9,On Time,2024-06
+1.34,0,Light,Very Long,Junior,8,Tuesday,17,On Time,2025-08
+0.63,1,Very Heavy,Medium,Senior,7,Monday,8,Minor,2025-07
+1.68,1,Light,Very Long,Mid,7,Tuesday,18,Moderate,2024-07
+0.71,1,Heavy,Medium,Senior,12,Sunday,9,Minor,2024-12
+2.07,0,Very Heavy,Very Long,Junior,4,Friday,0,On Time,2024-04
+1.53,0,Light,Long,Junior,3,Tuesday,22,On Time,2024-03
+0.85,1,Light,Medium,Junior,7,Wednesday,0,Minor,2025-07
+1.55,1,Light,Very Long,Mid,8,Monday,11,Severe,2024-08
+1.31,1,Light,Long,Senior,10,Sunday,13,Severe,2025-10
+0.32,0,Medium,Low,Junior,1,Tuesday,2,On Time,2024-01
+0.82,0,Very Heavy,Medium,Junior,7,Saturday,13,On Time,2025-07
+1.45,1,Light,Long,Expert,8,Monday,22,Severe,2025-08
+0.39,1,Medium,Low,Expert,12,Wednesday,20,Minor,2025-12
+0.85,1,Heavy,Medium,Junior,1,Thursday,3,Moderate,2025-01
+1.75,1,Very Heavy,Long,Mid,12,Thursday,22,Moderate,2025-12
+2.66,1,Heavy,Very Long,Junior,5,Monday,18,Minor,2024-05
+1.82,1,Heavy,Very Long,Junior,11,Monday,22,Severe,2024-11
+1.77,1,Medium,Very Long,Expert,8,Monday,8,Moderate,2024-08
+0.79,0,Heavy,Medium,Mid,9,Friday,9,On Time,2025-09
+0.13,0,Medium,Low,Expert,1,Tuesday,20,On Time,2024-01
+3.1,0,Heavy,Very Long,Junior,5,Wednesday,0,On Time,2025-05
+2.61,0,Medium,Very Long,Expert,10,Saturday,8,On Time,2024-10
+1.34,0,Heavy,Long,Mid,3,Wednesday,6,On Time,2025-03
+0.73,1,Heavy,Medium,Expert,11,Sunday,7,Minor,2025-11
+0.87,1,Heavy,Medium,Senior,8,Tuesday,14,Minor,2024-08
+1.49,1,Very Heavy,Very Long,Mid,7,Tuesday,8,Minor,2025-07
+2.24,1,Heavy,Very Long,Expert,1,Thursday,16,Severe,2026-01
+0.91,1,Heavy,Medium,Senior,6,Friday,10,Minor,2025-06
+0.97,1,Heavy,Medium,Senior,9,Monday,4,Minor,2025-09
+1.08,1,Heavy,Medium,Senior,5,Friday,11,Minor,2024-05
+0.87,0,Light,Medium,Junior,12,Friday,17,On Time,2025-12
+0.07,1,Heavy,Low,Senior,5,Tuesday,11,Minor,2024-05
+0.65,1,Heavy,Medium,Mid,7,Monday,13,Moderate,2024-07
+0.45,1,Light,Low,Mid,7,Sunday,18,Severe,2024-07
+1.8,1,Light,Long,Junior,10,Sunday,15,Moderate,2025-10
+0.87,0,Medium,Medium,Junior,6,Saturday,4,On Time,2025-06
+2.82,1,Heavy,Very Long,Expert,12,Wednesday,6,Moderate,2025-12
+0.47,0,Medium,Low,Mid,1,Saturday,11,On Time,2024-01
+1.47,1,Heavy,Long,Junior,8,Wednesday,5,Minor,2025-08
+0.93,0,Medium,Long,Senior,10,Tuesday,17,On Time,2025-10
+0.2,1,Medium,Low,Expert,12,Thursday,7,Minor,2024-12
+0.49,1,Heavy,Low,Junior,8,Sunday,16,Severe,2025-08
+2.1,1,Very Heavy,Very Long,Senior,6,Monday,16,Minor,2024-06
+0.72,1,Very Heavy,Medium,Junior,11,Saturday,2,Moderate,2024-11
+0.3,1,Heavy,Low,Mid,6,Thursday,10,Severe,2024-06
+1.4,1,Light,Long,Mid,9,Saturday,19,Minor,2025-09
+0.62,0,Heavy,Medium,Junior,4,Tuesday,11,On Time,2024-04
+1.23,0,Medium,Long,Expert,1,Friday,9,On Time,2025-01
+0.59,1,Very Heavy,Medium,Expert,2,Tuesday,1,Minor,2024-02
+0.82,1,Medium,Medium,Expert,6,Monday,21,Moderate,2025-06
+2.39,0,Heavy,Very Long,Mid,8,Thursday,7,On Time,2025-08
+1.77,0,Medium,Long,Expert,10,Wednesday,0,On Time,2025-10
+1.49,0,Medium,Long,Mid,7,Monday,20,On Time,2024-07
+0.88,1,Heavy,Medium,Expert,1,Tuesday,23,Severe,2025-01
+1.61,1,Light,Long,Mid,11,Wednesday,7,Minor,2024-11
+1.86,1,Heavy,Very Long,Junior,10,Wednesday,17,Minor,2024-10
+0.36,1,Medium,Low,Expert,7,Thursday,10,Minor,2024-07
+0.38,1,Very Heavy,Low,Senior,10,Saturday,19,Minor,2025-10
+2.47,1,Very Heavy,Very Long,Mid,2,Tuesday,20,Minor,2024-02
+0.22,1,Medium,Low,Mid,2,Saturday,2,Minor,2024-02
+0.95,1,Heavy,Medium,Expert,7,Tuesday,14,Moderate,2024-07
+0.15,1,Light,Low,Expert,4,Sunday,8,Moderate,2025-04
+0.36,1,Heavy,Low,Expert,7,Saturday,23,Moderate,2024-07
+2.46,1,Light,Very Long,Senior,2,Sunday,22,Minor,2024-02
+1.04,0,Medium,Medium,Mid,9,Wednesday,21,On Time,2024-09
+0.33,1,Light,Low,Mid,8,Wednesday,18,Severe,2024-08
+1.06,0,Very Heavy,Medium,Expert,5,Sunday,20,On Time,2024-05
+0.74,0,Light,Medium,Mid,12,Monday,13,On Time,2025-12
+0.59,0,Light,Low,Junior,12,Sunday,14,On Time,2025-12
+2.04,1,Very Heavy,Very Long,Senior,7,Monday,15,Severe,2024-07
+1.21,1,Medium,Long,Senior,2,Wednesday,3,Minor,2024-02
+1.47,1,Medium,Very Long,Senior,3,Friday,7,Minor,2024-03
+0.24,1,Heavy,Low,Expert,3,Saturday,10,Minor,2024-03
+2.12,1,Light,Very Long,Senior,12,Monday,0,Minor,2025-12
+2.41,1,Light,Very Long,Junior,10,Tuesday,18,Minor,2024-10
+0.34,0,Light,Low,Mid,5,Thursday,20,On Time,2024-05
+0.28,1,Light,Low,Mid,5,Saturday,12,Moderate,2025-05
+1.03,1,Light,Medium,Junior,5,Tuesday,3,Severe,2025-05
+1.28,0,Heavy,Long,Junior,7,Monday,8,On Time,2024-07
+1.35,1,Light,Very Long,Junior,9,Tuesday,19,Minor,2025-09
+1.08,0,Heavy,Long,Mid,11,Monday,17,On Time,2025-11
+0.08,0,Medium,Low,Expert,2,Wednesday,19,On Time,2024-02
+2.78,1,Heavy,Very Long,Mid,7,Monday,5,Severe,2024-07
+1.29,0,Light,Long,Junior,1,Saturday,10,On Time,2025-01
+1.04,0,Light,Long,Mid,7,Monday,20,On Time,2024-07
+2.2,1,Medium,Very Long,Mid,3,Saturday,6,Minor,2025-03
+1.21,0,Heavy,Long,Junior,10,Tuesday,22,On Time,2024-10
+0.81,0,Heavy,Medium,Junior,2,Wednesday,22,On Time,2024-02
+0.5,0,Light,Low,Expert,7,Tuesday,11,On Time,2025-07
+2.29,1,Light,Very Long,Mid,2,Sunday,10,Moderate,2024-02
+2.01,1,Light,Very Long,Junior,1,Monday,0,Minor,2025-01
+1.71,1,Heavy,Very Long,Senior,5,Saturday,0,Minor,2024-05
+1.09,0,Light,Medium,Mid,3,Sunday,2,On Time,2024-03
+1.69,1,Light,Long,Mid,10,Friday,13,Moderate,2024-10
+2.01,1,Medium,Very Long,Mid,12,Tuesday,15,Minor,2025-12
+1.59,0,Medium,Long,Expert,5,Tuesday,18,On Time,2025-05
+0.25,0,Light,Low,Senior,5,Monday,14,On Time,2024-05
+0.12,0,Heavy,Low,Expert,6,Thursday,13,On Time,2024-06
+1.65,0,Very Heavy,Long,Junior,5,Tuesday,16,On Time,2024-05
+1.37,0,Heavy,Long,Senior,2,Sunday,12,On Time,2025-02
+1.05,0,Light,Medium,Senior,3,Saturday,14,On Time,2025-03
+1.51,1,Heavy,Very Long,Expert,4,Sunday,23,Severe,2025-04
+2.28,1,Heavy,Very Long,Senior,6,Saturday,12,Severe,2025-06
+1.95,0,Heavy,Very Long,Junior,7,Saturday,21,On Time,2024-07
+1.52,0,Heavy,Very Long,Senior,2,Sunday,23,On Time,2025-02
+0.13,1,Light,Low,Junior,5,Friday,18,Minor,2024-05
+0.69,1,Heavy,Medium,Mid,10,Wednesday,5,Minor,2025-10
+0.65,1,Medium,Medium,Mid,7,Friday,20,Moderate,2025-07
+1.95,1,Light,Very Long,Mid,7,Friday,12,Severe,2024-07
+0.08,1,Light,Low,Junior,11,Friday,6,Minor,2025-11
+0.27,1,Light,Low,Junior,8,Monday,12,Minor,2025-08
+2.35,1,Light,Very Long,Expert,9,Wednesday,7,Minor,2024-09
+0.18,1,Medium,Low,Senior,10,Sunday,5,Moderate,2025-10
+0.74,1,Medium,Medium,Senior,1,Monday,17,Moderate,2024-01
+1.89,1,Heavy,Very Long,Expert,11,Monday,8,Severe,2024-11
+1.21,0,Very Heavy,Long,Mid,3,Saturday,16,On Time,2024-03
+0.24,1,Light,Low,Senior,5,Thursday,15,Minor,2025-05
+0.51,1,Heavy,Low,Expert,4,Sunday,5,Minor,2024-04
+0.29,0,Medium,Low,Junior,5,Thursday,0,On Time,2024-05
+0.85,1,Light,Medium,Junior,7,Sunday,16,Severe,2025-07
+1.52,1,Light,Very Long,Junior,11,Tuesday,16,Moderate,2025-11
+0.81,1,Heavy,Medium,Junior,5,Sunday,7,Minor,2024-05
+2.18,1,Light,Very Long,Junior,1,Tuesday,22,Minor,2024-01
+2.42,1,Light,Very Long,Expert,8,Sunday,15,Minor,2025-08
+1.77,0,Heavy,Long,Expert,12,Friday,4,On Time,2024-12
+1.43,0,Heavy,Long,Senior,5,Monday,5,On Time,2024-05
+0.14,0,Light,Low,Expert,11,Saturday,9,On Time,2025-11
+0.5,1,Heavy,Low,Junior,12,Monday,7,Moderate,2024-12
+1.38,1,Light,Long,Mid,6,Sunday,20,Moderate,2024-06
+1.86,1,Heavy,Long,Expert,10,Tuesday,12,Minor,2024-10
+2.05,1,Very Heavy,Very Long,Junior,6,Friday,2,Moderate,2024-06
+2.32,1,Light,Very Long,Expert,4,Sunday,20,Moderate,2025-04
+0.77,1,Light,Medium,Mid,11,Thursday,20,Severe,2025-11
+0.29,1,Very Heavy,Low,Expert,10,Wednesday,6,Minor,2025-10
+0.72,1,Light,Medium,Mid,1,Friday,23,Severe,2025-01
+0.93,0,Light,Medium,Junior,2,Wednesday,20,On Time,2024-02
+1.16,1,Heavy,Long,Mid,1,Saturday,19,Moderate,2025-01
+0.85,0,Medium,Low,Expert,5,Thursday,7,On Time,2024-05
+0.14,1,Light,Low,Expert,5,Thursday,12,Moderate,2025-05
+1.89,1,Heavy,Long,Senior,11,Saturday,7,Moderate,2025-11
+0.26,0,Heavy,Low,Mid,5,Saturday,9,On Time,2024-05
+0.75,1,Light,Medium,Junior,3,Thursday,21,Severe,2024-03
+0.16,1,Very Heavy,Low,Junior,1,Thursday,2,Moderate,2024-01
+1.15,0,Heavy,Medium,Mid,6,Sunday,21,On Time,2024-06
+0.93,1,Very Heavy,Medium,Expert,11,Wednesday,1,Minor,2025-11
+0.65,1,Light,Medium,Expert,7,Wednesday,14,Minor,2024-07
+1.06,1,Light,Medium,Junior,4,Thursday,1,Minor,2024-04
+0.69,1,Medium,Medium,Senior,3,Saturday,4,Severe,2024-03
+1.14,0,Heavy,Long,Senior,7,Tuesday,1,On Time,2024-07
+1.6,1,Light,Very Long,Junior,11,Tuesday,8,Severe,2025-11
+1.25,0,Heavy,Very Long,Senior,6,Wednesday,6,On Time,2025-06
+0.63,1,Medium,Medium,Mid,5,Tuesday,8,Minor,2024-05
+1.04,0,Light,Medium,Expert,7,Friday,6,On Time,2024-07
+2.01,0,Medium,Long,Junior,2,Monday,20,On Time,2025-02
+0.06,1,Heavy,Low,Senior,6,Monday,21,Moderate,2025-06
+0.09,1,Very Heavy,Low,Senior,12,Friday,1,Moderate,2024-12
+0.86,1,Medium,Medium,Junior,10,Wednesday,1,Minor,2024-10
+1.36,0,Light,Long,Mid,12,Friday,7,On Time,2024-12
+0.92,1,Light,Long,Junior,1,Sunday,20,Minor,2024-01
+1.43,1,Very Heavy,Very Long,Junior,12,Wednesday,7,Severe,2025-12
+1.3,1,Medium,Long,Expert,11,Saturday,21,Minor,2024-11
+1.48,1,Medium,Long,Junior,11,Tuesday,2,Minor,2024-11
+0.3,0,Heavy,Low,Senior,8,Sunday,12,On Time,2025-08
+0.36,1,Heavy,Low,Mid,4,Thursday,18,Moderate,2025-04
+1.25,1,Very Heavy,Long,Mid,4,Wednesday,9,Severe,2025-04
+1.18,1,Heavy,Medium,Expert,5,Thursday,14,Minor,2024-05
+2.47,1,Heavy,Very Long,Senior,1,Thursday,0,Moderate,2024-01
+0.1,1,Heavy,Low,Senior,8,Saturday,5,Minor,2024-08
+2.42,0,Very Heavy,Very Long,Expert,10,Sunday,20,On Time,2024-10
+1.76,0,Light,Long,Mid,6,Thursday,3,On Time,2024-06
+1.18,1,Very Heavy,Long,Junior,7,Sunday,19,Severe,2024-07
+2.3,1,Light,Very Long,Junior,6,Friday,22,Minor,2024-06
+0.76,1,Heavy,Medium,Expert,3,Sunday,4,Minor,2024-03
+0.56,0,Heavy,Low,Junior,5,Friday,20,On Time,2024-05
+1.16,1,Heavy,Long,Senior,5,Sunday,3,Minor,2025-05
+0.87,1,Medium,Medium,Expert,12,Tuesday,15,Moderate,2025-12
+0.45,1,Heavy,Low,Expert,6,Thursday,19,Minor,2025-06
+0.38,0,Light,Low,Expert,8,Saturday,0,On Time,2025-08
+2.13,0,Light,Very Long,Expert,3,Wednesday,10,On Time,2025-03
+0.99,1,Heavy,Long,Junior,10,Sunday,14,Moderate,2025-10
+1.1,1,Heavy,Long,Mid,8,Friday,12,Minor,2025-08
+1.14,1,Heavy,Long,Junior,10,Friday,21,Minor,2025-10
+2.32,1,Very Heavy,Very Long,Mid,9,Saturday,22,Minor,2024-09
+1.19,1,Very Heavy,Long,Junior,6,Sunday,7,Minor,2025-06
+0.67,0,Heavy,Medium,Senior,3,Monday,7,On Time,2024-03
+0.61,1,Light,Medium,Mid,3,Sunday,4,Minor,2024-03
+1.49,0,Light,Long,Mid,1,Wednesday,12,On Time,2025-01
+1.7,1,Heavy,Very Long,Expert,12,Tuesday,3,Minor,2024-12
+1.49,1,Medium,Very Long,Mid,10,Monday,21,Minor,2024-10
+1.36,1,Light,Medium,Expert,7,Thursday,4,Minor,2024-07
+0.92,0,Light,Medium,Junior,7,Friday,14,On Time,2024-07
+1.24,1,Heavy,Long,Senior,1,Tuesday,18,Minor,2025-01
+0.46,0,Medium,Low,Expert,7,Sunday,15,On Time,2024-07
+0.76,1,Light,Medium,Junior,3,Friday,5,Minor,2024-03
+2.11,1,Light,Very Long,Junior,7,Thursday,7,Minor,2025-07
+2.15,1,Medium,Very Long,Mid,10,Wednesday,17,Minor,2024-10
+1.74,1,Light,Very Long,Mid,10,Saturday,22,Severe,2024-10
+0.69,1,Heavy,Low,Expert,5,Monday,17,Minor,2024-05
+1.39,0,Heavy,Long,Junior,1,Monday,13,On Time,2025-01
+1.37,1,Heavy,Long,Expert,10,Monday,21,Minor,2025-10
+1.57,1,Light,Long,Senior,12,Monday,8,Moderate,2024-12
+0.7,0,Heavy,Medium,Senior,8,Sunday,10,On Time,2025-08
+0.12,0,Light,Low,Junior,5,Friday,4,On Time,2025-05
+1.51,1,Light,Long,Junior,4,Tuesday,4,Minor,2024-04
+0.65,1,Heavy,Medium,Junior,1,Wednesday,1,Moderate,2025-01
+0.58,1,Medium,Low,Junior,5,Tuesday,1,Severe,2025-05
+0.53,1,Medium,Low,Expert,10,Monday,0,Minor,2025-10
+1.53,1,Light,Long,Senior,8,Friday,2,Moderate,2024-08
+1.24,1,Very Heavy,Very Long,Expert,9,Tuesday,6,Minor,2024-09
+1.41,1,Light,Very Long,Expert,10,Wednesday,7,Minor,2025-10
+1.33,0,Medium,Long,Mid,8,Tuesday,14,On Time,2024-08
+0.33,1,Heavy,Low,Senior,11,Tuesday,19,Minor,2024-11
+0.56,0,Light,Medium,Senior,10,Thursday,4,On Time,2024-10
+1.11,1,Heavy,Long,Senior,2,Monday,8,Minor,2024-02
+1.4,1,Light,Long,Junior,8,Thursday,0,Moderate,2025-08
+0.86,0,Heavy,Long,Expert,1,Sunday,12,On Time,2025-01
+0.35,1,Light,Low,Junior,6,Wednesday,1,Moderate,2024-06
+0.23,0,Medium,Low,Senior,1,Saturday,21,On Time,2025-01
+2.63,1,Very Heavy,Very Long,Expert,12,Tuesday,21,Minor,2024-12
+1.58,1,Light,Long,Expert,10,Wednesday,22,Minor,2025-10
+0.76,0,Light,Medium,Senior,2,Thursday,0,On Time,2025-02
+2.33,0,Light,Very Long,Mid,4,Monday,6,On Time,2024-04
+0.17,1,Heavy,Low,Senior,11,Saturday,2,Minor,2024-11
+0.06,1,Medium,Low,Junior,1,Saturday,15,Moderate,2025-01
+0.93,1,Heavy,Long,Senior,8,Sunday,14,Minor,2024-08
+0.41,0,Light,Low,Junior,7,Thursday,19,On Time,2024-07
+0.6,0,Very Heavy,Low,Expert,4,Monday,2,On Time,2025-04
+2.27,1,Medium,Very Long,Mid,7,Thursday,1,Severe,2025-07
+2.51,1,Very Heavy,Very Long,Senior,1,Wednesday,12,Minor,2024-01
+0.84,1,Heavy,Medium,Junior,1,Tuesday,5,Severe,2024-01
+1.23,1,Medium,Very Long,Senior,4,Wednesday,6,Minor,2024-04
+0.09,1,Heavy,Low,Senior,1,Thursday,4,Minor,2025-01
+2.18,0,Light,Very Long,Junior,2,Wednesday,7,On Time,2024-02
+0.44,1,Heavy,Low,Expert,7,Sunday,13,Moderate,2024-07
+1.43,1,Very Heavy,Long,Junior,1,Tuesday,13,Minor,2024-01
+0.49,0,Very Heavy,Medium,Junior,12,Saturday,4,On Time,2025-12
+1.82,1,Heavy,Very Long,Expert,5,Wednesday,21,Minor,2025-05
+1.56,1,Light,Long,Expert,2,Thursday,10,Minor,2025-02
+0.8,1,Heavy,Medium,Senior,3,Wednesday,9,Minor,2025-03
+0.71,1,Light,Low,Junior,2,Friday,14,Moderate,2024-02
+1.45,0,Medium,Long,Junior,7,Saturday,18,On Time,2024-07
+0.78,1,Light,Medium,Junior,12,Monday,8,Minor,2025-12
+0.85,0,Light,Medium,Expert,3,Saturday,13,On Time,2025-03
+0.24,1,Very Heavy,Low,Expert,10,Sunday,16,Moderate,2024-10
+2.75,0,Medium,Very Long,Expert,7,Sunday,22,On Time,2025-07
+0.34,0,Very Heavy,Low,Junior,5,Wednesday,18,On Time,2024-05
+0.84,1,Very Heavy,Medium,Senior,8,Monday,8,Moderate,2025-08
+0.85,1,Light,Medium,Junior,6,Saturday,17,Moderate,2024-06
+0.88,0,Medium,Medium,Mid,1,Saturday,10,On Time,2025-01
+0.21,0,Heavy,Low,Senior,1,Friday,1,On Time,2025-01
+1.22,0,Heavy,Long,Junior,2,Wednesday,15,On Time,2024-02
+0.57,1,Very Heavy,Medium,Senior,7,Tuesday,9,Minor,2025-07
+1.21,1,Medium,Long,Expert,7,Wednesday,3,Minor,2024-07
+0.5,1,Light,Medium,Mid,5,Thursday,4,Severe,2025-05
+1.51,0,Heavy,Long,Mid,1,Saturday,20,On Time,2024-01
+1.1,1,Heavy,Medium,Mid,12,Wednesday,0,Moderate,2025-12
+2.21,1,Medium,Very Long,Expert,12,Monday,3,Minor,2024-12
+0.57,1,Light,Medium,Senior,6,Friday,10,Severe,2025-06
+2.42,0,Light,Very Long,Mid,12,Saturday,9,On Time,2024-12
+0.44,1,Medium,Low,Mid,6,Sunday,8,Severe,2024-06
+1.71,0,Very Heavy,Very Long,Mid,4,Monday,7,On Time,2024-04
+1.48,1,Medium,Long,Mid,2,Thursday,20,Moderate,2025-02
+1.66,1,Light,Very Long,Expert,7,Monday,15,Severe,2024-07
+0.1,1,Heavy,Low,Mid,7,Wednesday,7,Minor,2024-07
+0.99,1,Medium,Long,Senior,4,Wednesday,2,Moderate,2025-04
+0.31,1,Light,Low,Junior,12,Tuesday,2,Minor,2025-12
+1.26,1,Very Heavy,Very Long,Expert,8,Friday,15,Severe,2024-08
+0.57,1,Light,Low,Junior,11,Thursday,4,Minor,2025-11
+1.68,1,Light,Very Long,Mid,2,Saturday,0,Severe,2024-02
+1.43,1,Medium,Long,Junior,4,Thursday,23,Minor,2024-04
+0.07,1,Heavy,Low,Junior,1,Friday,2,Severe,2025-01
+1.82,1,Very Heavy,Long,Mid,7,Friday,21,Minor,2025-07
+0.29,0,Medium,Low,Junior,4,Thursday,18,On Time,2025-04
+0.92,0,Light,Long,Mid,2,Tuesday,8,On Time,2024-02
+0.38,1,Light,Low,Senior,9,Saturday,22,Moderate,2025-09
+0.52,1,Very Heavy,Low,Junior,6,Tuesday,2,Severe,2025-06
+0.94,1,Heavy,Medium,Mid,10,Wednesday,20,Moderate,2024-10
+0.43,1,Heavy,Low,Mid,9,Tuesday,4,Minor,2024-09
+0.91,1,Light,Medium,Senior,4,Tuesday,6,Severe,2025-04
+0.81,1,Heavy,Medium,Senior,9,Monday,5,Minor,2025-09
+1.3,1,Very Heavy,Medium,Mid,7,Tuesday,22,Moderate,2024-07
+0.24,1,Light,Low,Junior,10,Friday,10,Severe,2025-10
+1.35,1,Heavy,Long,Junior,7,Sunday,15,Severe,2024-07
+0.2,1,Light,Low,Senior,12,Wednesday,18,Moderate,2025-12
+1.69,1,Heavy,Very Long,Junior,5,Thursday,20,Minor,2024-05
+0.16,0,Heavy,Low,Mid,5,Friday,14,On Time,2025-05
+0.42,1,Light,Low,Junior,12,Thursday,21,Moderate,2025-12
+2.08,1,Heavy,Very Long,Mid,5,Friday,2,Minor,2025-05
+1.0,0,Heavy,Medium,Expert,3,Sunday,2,On Time,2024-03
+2.55,1,Medium,Very Long,Mid,2,Monday,5,Minor,2025-02
+1.16,1,Heavy,Long,Expert,1,Friday,8,Minor,2024-01
+1.99,1,Heavy,Very Long,Expert,4,Thursday,20,Moderate,2025-04
+1.54,1,Heavy,Long,Senior,5,Monday,14,Minor,2025-05
+1.29,0,Heavy,Very Long,Junior,4,Tuesday,0,On Time,2024-04
+0.38,1,Very Heavy,Low,Senior,11,Sunday,13,Severe,2024-11
+0.22,1,Medium,Low,Senior,3,Saturday,21,Moderate,2024-03
+0.26,0,Very Heavy,Low,Senior,11,Wednesday,14,On Time,2025-11
+1.19,0,Heavy,Long,Mid,5,Tuesday,14,On Time,2024-05
+1.45,1,Medium,Long,Expert,7,Sunday,7,Minor,2024-07
