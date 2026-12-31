@@ -81,7 +81,7 @@ FROM
     delivery AS d ON s.shipment_id = d.shipment_id
 GROUP BY dr.driver_id , dr.name , dr.experience , dr.rating
 ORDER BY dr.rating DESC , `Delivered Shipments` DESC
-LIMIT 10
+LIMIT 10;
 
 -- =====================================================
  # Q4 – DELIVERY PERFORMANCE BY WAREHOUSE

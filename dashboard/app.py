@@ -25,8 +25,8 @@ st.title("LogiTrack - Supply Chain & Logistics Performance Analytics")
 
 # 4. Display introduction
 st.markdown(
-    "Monitor real-time delivery KPIs, driver efficiency, "
-    "route performance, and customer satisfaction."
+    "*Monitor real-time delivery KPIs, driver efficiency " \
+    "route performance, and customer satisfaction.*"
 )
 
 # --------------------------------------------------
@@ -489,13 +489,58 @@ with tab1:
         else 0
     )
 
+    st.markdown("""
+<style>
+
+/* KPI Card Design */
+div[data-testid="stMetric"] {
+    background-color: #FFFFFF;
+    border: 1px solid #DCE5EA;
+    border-left: 6px solid #168C8C;
+    padding: 30px 28px;
+    border-radius: 15px;
+    min-height: 100px;
+    box-shadow: 0 4px 12px rgba(30, 50, 70, 0.08);
+}
+
+/* KPI Label */
+div[data-testid="stMetricLabel"] {
+    font-size: 500px;
+    font-weight: 2600;
+    color: #40566B;
+}
+
+/* KPI Number */
+div[data-testid="stMetricValue"] {
+    font-size: 200px;
+    font-weight: 1800;
+    color: #173B57;
+}
+
+/* Space between KPI rows */
+div[data-testid="stHorizontalBlock"] {
+    gap: 5px;
+}
+
+</style>
+""", unsafe_allow_html=True)
+    
     # Display KPI cards
-    col1, col2, col3, col4, col5 = st.columns([1, 1, 1, 1, 1.15])
-    col1.metric(label="Total Deliveries", value=f"{total_deliveries:,}")
-    col2.metric(label="Total Shipments", value=f"{total_shipments:,}")
-    col3.metric(label="Average Delay", value=f"{average_delay:.2f} hrs")
-    col4.metric(label="Average Rating", value=f"{average_rating:.2f} / 5")
-    col5.metric(label="Delivery Success", value=f"{delivery_success_rate:.2f}%")
+    # Display KPI cards – 2 columns and 3 rows
+
+    col1, col2 = st.columns(2)
+
+    col1.metric("Total Deliveries", f"{total_deliveries:,}")
+    col2.metric("Total Shipments", f"{total_shipments:,}")
+
+    col3, col4 = st.columns(2)
+
+    col3.metric("Average Delay", f"{average_delay:.2f} hrs")
+    col4.metric("Average Rating", f"{average_rating:.2f} / 5")
+
+    col5, col6 = st.columns(2)
+
+    col5.metric("Delivery Success", f"{delivery_success_rate:.2f}%")
 
 # ------------------------------------------------------------------------------
 # 3. Organise the Delivery Analysis section (TAB 2)
@@ -518,7 +563,7 @@ with tab2:
         title="<b>Delivery Status Distribution</b>",
         text="Total Deliveries",
     )
-
+    
     fig1.update_layout(
         title_x=0.40,
         xaxis_title="<b>Delivery Status</b>",
@@ -546,8 +591,21 @@ with tab2:
         values="Average Delay (Hours)",
         hole=0.5,
         color="Route Type",
-        title="<b>Delivery Delay Severity Distribution",
+        title="<b>Average Delay by Route Type",
     )
+    fig2.update_traces(
+    textinfo="label+value",
+    texttemplate="%{value:.2f} ",
+    textposition="inside",
+    marker=dict(
+        line=dict(width=1, color="white")
+    ),
+    hovertemplate=(
+        "Route Type: %{label}<br>"
+        "Average Delay: %{value:.2f} hours"
+        "<extra></extra>"
+    ),
+)
 
     fig2.update_layout(
         title_x=0.45,
@@ -720,16 +778,26 @@ with tab2:
         x="warehouse_name",
         y="delay_hours",
         color="delay_hours",
-        text_auto=".2f",
         title="<b>Average Delay by Warehouse</b>",
         color_continuous_scale="Blues",
     )
-
+    fig7.update_traces(
+    texttemplate="%{value:.2f} ",
+    textposition="inside",
+    marker=dict(
+        line=dict(width=1, color="white")
+    ),
+    hovertemplate=(
+        "warehouse_name: %{label}<br>"
+        "Average Delay: %{value:.2f} hours"
+        "<extra></extra>"
+    ),
+)
     fig7.update_layout(
-        title_x=0.5,
+        title_x=0.35,
         template="logitrack",
         xaxis_title="<b>Warehouse</b>",
-        yaxis_title="<b>Average Delay (Hours)</b>",
+        yaxis_title="<b>Average Delay (Hours)</b>",showlegend=False
     )
 
     st.plotly_chart(fig7, use_container_width=True)
@@ -769,10 +837,22 @@ with tab3:
         title="<b>Top 10 Drivers by Average Rating</b>",
         color_continuous_scale="Viridis",
     )
+    fig7.update_traces(
+        texttemplate="%{value:.2f} ",
+        textposition="inside",
+        marker=dict(
+            line=dict(width=1, color="white")
+        ),
+        hovertemplate=(
+            "Driver: %{label}<br>"
+            "Average Rating: %{value:.2f} hours"
+            "<extra></extra>"
+        ),
+    )
 
     fig7.update_layout(
         title_x=0.35,
-        template="logitrack",
+        template="logitrack",showlegend=False,
         xaxis_title="<b>Average Rating</b>",
         yaxis_title="<b>Driver</b>",
     )
@@ -817,21 +897,26 @@ with tab3:
 
     # Step 4: Create bar chart
     fig8 = px.bar(
-        experience_summary,
-        x="Experience_Level",
-        y="Average_Rating",
-        color="Average_Rating",
-        text="Average_Rating",
-        hover_data=["Total_Drivers", "Total_Deliveries"],
-        title="<b>Average Customer Rating by Driver Experience Level</b>",
-            )
+    experience_summary,
+    x="Experience_Level",
+    y="Average_Rating",
+    text="Average_Rating",
+    hover_data=["Total_Drivers", "Total_Deliveries"],
+    title="<b>Average Customer Rating by Driver Experience Level</b>",
+    color_discrete_sequence=["#6D850B"],
+)
 
     # Step 5: Improve chart appearance
     fig8.update_traces(
-        texttemplate="%{text:.2f}",
+        texttemplate="%{y:.2f}",
         textposition="outside",
-        marker_line_color="#3BB91C",
+        marker_line_color="white",
         marker_line_width=1,
+        hovertemplate=(
+            "Experience Level: %{x}<br>"
+            "Average Rating: %{y:.2f}<br>"
+            "<extra></extra>"
+        ),
     )
 
     fig8.update_layout(
@@ -848,7 +933,6 @@ with tab3:
     st.plotly_chart(fig8, use_container_width=True)
 
 
-    
 # --------------------------------------------------
 # Chart 3: Driver Workload Distribution
 # --------------------------------------------------
@@ -902,7 +986,8 @@ with tab3:
     # Step 5: Display chart
     st.plotly_chart(fig9, use_container_width=True)
 
-
+# ------------------------------------------------------------------------------
+# 4. Organise the Vehicle section (TAB 4)
 with tab4:
     # Chart 1: Vehicle Utilization
 
@@ -1034,7 +1119,8 @@ with tab4:
 
     st.plotly_chart(fig12, use_container_width=True, key="distance_delay_scatter")
 
-
+# ------------------------------------------------------------------------------
+# 5. Organise the Rating Distribution section (TAB 5)
 with tab5:
     # Chart 1: Rating Distribution
 
@@ -1126,9 +1212,8 @@ with tab5:
     st.plotly_chart(
         fig15, use_container_width=True, key="monthly_customer_rating_trend"
     )
-
+# ------------------------------------------------------------------------------
 # TAB 6: SQL QUERIES
-
 
 def display_professional_table(df):
 
